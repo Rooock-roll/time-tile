@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-28T22:45:43.568929+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-11-28T23:01:15.549034+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
     "Thanksgiving in a Cost-of-Living Crisis",
     "I’m a Doctor With Stage 4 Cancer. Even I Struggled to Get My Insurance to Pay",
     "Why the Russian Exclave of Kaliningrad Is at the Center of a NATO Row",
-    "Denis Villeneuve on Drastic Changes in His Dune: Part 3 Movie: ‘When You Adapt, You Kill’",
-    "How to Have a More Sustainable Black Friday, According to Experts"
+    "Denis Villeneuve on Drastic Changes in His Dune: Part 3 Movie: ‘When You Adapt, You Kill’"
   ],
   "articles": [
+    {
+      "title": "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
+      "summary": "SpaceX announced Wednesday that it would give one share of its stock to every “currently active” Trump Account and that CEO Elon Musk would personally match the donation. The promise builds on a pledge Musk made in October to “give one of my SpaceX shares to every kid in America.” After the announcement, questions remained about who would qualify to receive the shares, the timeline for distribution, and the motives behind the donations. Musk framed the pledge as a way for future generations to share in SpaceX’s pot",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6d17b8e3705995ee/6b0b41911b16e9db0e182165/GettyImages-2297775036.jpg?branch=production"
+    },
     {
       "title": "Thanksgiving in a Cost-of-Living Crisis",
       "summary": "This Thanksgiving, Marni Charnow, a 32-year-old tech consultant, drove 21 hours to her family’s home in Southern Florida to celebrate Thanksgiving. She started from her house in Birmingham, Michigan, with her cats in the back seat, all to save on the now-astronomical cost of airfare for herself and her pets. She’d budgeted for the hotel and gas costs for her travel, yet she still has to work all of next week and the weekends to be able to pay for the voyage back and other expenses. If only she could host Thanksgivi",
@@ -29,11 +34,6 @@
       "title": "Denis Villeneuve on Drastic Changes in His Dune: Part 3 Movie: ‘When You Adapt, You Kill’",
       "summary": "Denis Villeneuve is finally done wandering the desert. The writer-director has spent nearly a decade adapting Frank Herbert’s Dune and Dune Messiah, the saga of Paul Atreides ( Timothée Chalamet ), a young duke stranded on the desert planet of Arrakis, the only source of the universe’s most precious commodity, spice. Embraced as a messiah by the native Fremen thanks to the machinations of a religious order called the Bene Gesserit, Paul ends Dune: Part Two by avenging his father, seizing the throne, and launching a",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7f9ffa7028e21195/6b04a5390378a6fe022706af/rev-1-DUN3-34479_High_Res_JPEG.jpeg?branch=production"
-    },
-    {
-      "title": "How to Have a More Sustainable Black Friday, According to Experts",
-      "summary": "Black Friday is here—holding the promise of good deals and the unofficial start of the holiday shopping season. But if you plan to shop the sales, take the time to think about what you really need —and what you plan to give. Americans spent $10 billion dollars on unwanted gifts in 2024. And last year, 65% of consumers reported returning a holiday gift, while 54% admitted to regifting an unwanted item. So, being more intentional about your holiday shopping can benefit both your wallet and the planet. “We are in an e",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt14a2a58334f1e57b/6b0735c1bdb22beec2cb6d2c/black-friday-sustainable.jpg?branch=production"
     }
   ]
 }
