@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T15:31:07.433077+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-11-30T15:45:57.976043+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Why Some People Get a Fever After a Vaccine",
     "We Don’t Know How AI Systems Work. Mathematics Can Help",
     "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
     "Thanksgiving in a Cost of Living Crisis",
-    "Is the Affordability Crisis Widening America’s Giving Gap?",
-    "We Can Still End AIDS in America"
+    "Is the Affordability Crisis Widening America’s Giving Gap?"
   ],
   "articles": [
+    {
+      "title": "Why Some People Get a Fever After a Vaccine",
+      "summary": "When Ruth Ley and her colleagues decided to study the gut microbiomes of people getting COVID shots in 2021 and 2022, they had a hypothesis in mind: They thought that people who spiked a fever might also have a change in their gut microbiome. That’s the collection of bacteria, fungi, and viruses that live within us, helping process our food and prime our immune systems. These microbes can be sensitive to changes in their environment—i.e. us. When COVID shots became available, “we thought, what a cool opportunity to",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef8d93aaef7e6123/6b070c9b6465591b57994ebb/GettyImages-2271436971.jpg?branch=production"
+    },
     {
       "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
       "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
@@ -29,11 +34,6 @@
       "title": "Is the Affordability Crisis Widening America’s Giving Gap?",
       "summary": "As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on the day’s donations to help meet their year-end fundraising goals. But even as charities are raising more money overall, there’s growing concern about what they stand to lose as small-dollar donors fall away. That decline predates current affordability pressures, but researchers say the cost of living is making it harder for some Americans to give. Read",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt334c15f7372172f7/6b0cb6d8729e01d185ccc73a/AP20330819499442.jpg?branch=production"
-    },
-    {
-      "title": "We Can Still End AIDS in America",
-      "summary": "The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well as preventable infections of his liver, lungs, brain, and blood. Despite being a member of a community with elevated HIV risk, he had never been tested. Stigma, spotty health insurance, and concerns about money and food made medical care a lower priority. By the time he came to the hospital, his HIV had advanced to AIDS. As we mark World AIDS Day in 2026,",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0edd55e8fe28991f/6b00924fede4c3e81f6cd4fc/world-aids-day.jpg?branch=production"
     }
   ]
 }
