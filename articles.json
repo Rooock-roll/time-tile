@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T11:45:47.054020+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-11-30T12:01:21.260375+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "We Don’t Know How AI Systems Work. Mathematics Can Help",
     "Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez",
     "Thanksgiving in a Cost of Living Crisis",
     "Is the Affordability Crisis Widening America’s Giving Gap?",
-    "We Can Still End AIDS in America",
-    "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?"
+    "We Can Still End AIDS in America"
   ],
   "articles": [
+    {
+      "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
+      "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production"
+    },
     {
       "title": "Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez",
       "summary": "Spain’s conservative and far-right camps have won a combined parliamentary majority, paving the way for a far-right party to form the national government for the first time in half a century. Spain’s center-right People’s Party (PP) won the most seats in Sunday’s election, with 132 seats and 32.5% of the vote, with more than 99% of votes counted. Together with the far-right Vox, which won 52 seats and 16% of the vote, the two parties secured 184 seats, enough for an outright majority in the 350-seat lower house of ",
@@ -29,11 +34,6 @@
       "title": "We Can Still End AIDS in America",
       "summary": "The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well as preventable infections of his liver, lungs, brain, and blood. Despite being a member of a community with elevated HIV risk, he had never been tested. Stigma, spotty health insurance, and concerns about money and food made medical care a lower priority. By the time he came to the hospital, his HIV had advanced to AIDS. As we mark World AIDS Day in 2026,",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0edd55e8fe28991f/6b00924fede4c3e81f6cd4fc/world-aids-day.jpg?branch=production"
-    },
-    {
-      "title": "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
-      "summary": "SpaceX announced Wednesday that it would give one share of its stock to every “currently active” Trump Account and that CEO Elon Musk would personally match the donation. The promise builds on a pledge Musk made in October to “give one of my SpaceX shares to every kid in America.” After the announcement, questions remained about who would qualify to receive the shares, the timeline for distribution, and the motives behind the donations. Musk framed the pledge as a way for future generations to share in SpaceX’s pot",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6d17b8e3705995ee/6b0b41911b16e9db0e182165/GettyImages-2297775036.jpg?branch=production"
     }
   ]
 }

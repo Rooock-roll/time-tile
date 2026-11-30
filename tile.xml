@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@21fd2389360662c96f5818e45bed7f4d48bcd925/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@9daabd1aa0d365b840ec2b323297c42b68d9bc68/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@21fd2389360662c96f5818e45bed7f4d48bcd925/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Spain’s conservative and far-right camps have won a combined parliamentary majority, paving the way for a far-right party to form the national government for the fi…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@9daabd1aa0d365b840ec2b323297c42b68d9bc68/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trad…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@21fd2389360662c96f5818e45bed7f4d48bcd925/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Spain’s conservative and far-right camps have won a combined parliamentary majority, paving the way for a far-right party to form the national government for the first time in half a century. Spain’s center-right People’s Party (PP) won the most seats in Sunday’s election, with 132 seats and 32.5% of the vote, with more than 99% of votes counted. Together with the far-right Vox, which won 52 seats and 16% of the vote, the two parties secured 184 seats, enough for a…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@9daabd1aa0d365b840ec2b323297c42b68d9bc68/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop A…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Spain’s Conservatives a…</text>
+      <text hint-style="caption">We Don’t Know How AI Sy…</text>
     </binding>
   </visual>
 </tile>
