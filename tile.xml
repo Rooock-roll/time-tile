@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@30d51c0094bfbe4af57086eedb2b210da65cd387/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@e5b46ff9af91894a6a228b37fd2d0d2a6419dcc8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Some People Get a Fever After a Vaccine</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@30d51c0094bfbe4af57086eedb2b210da65cd387/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@e5b46ff9af91894a6a228b37fd2d0d2a6419dcc8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Some People Get a Fever After a Vaccine</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">When Ruth Ley and her colleagues decided to study the gut microbiomes of people getting COVID shots in 2021 and 2022, they had a hypothesis in mind: They thought th…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@30d51c0094bfbe4af57086eedb2b210da65cd387/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on the day’s donations to help meet their year-end fundraising goals. But even as charities are raising more money overall, there’s growing concern about what they stand to lose as small-dollar donors fall away. That decline predates current affordability pressures, but researchers say the cost of living i…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@e5b46ff9af91894a6a228b37fd2d0d2a6419dcc8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Some People Get a Fever After a Vaccine</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">When Ruth Ley and her colleagues decided to study the gut microbiomes of people getting COVID shots in 2021 and 2022, they had a hypothesis in mind: They thought that people who spiked a fever might also have a change in their gut microbiome. That’s the collection of bacteria, fungi, and viruses that live within us, helping process our food and prime our immune systems. These microbes can be sensitive to changes in their environment—i.e. us. When COVID shots became…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Is the Affordability Cr…</text>
+      <text hint-style="caption">Why Some People Get a F…</text>
     </binding>
   </visual>
 </tile>
