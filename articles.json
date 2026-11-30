@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T20:01:41.106193+00:00",
+  "updated": "2026-11-30T20:15:45.695976+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
     "Higher Grocery Prices Are Linked to Anxiety",
     "Why Some People Get a Fever After a Vaccine",
     "We Don’t Know How AI Systems Work. Mathematics Can Help",
-    "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
-    "Thanksgiving in a Cost of Living Crisis"
+    "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat"
   ],
   "articles": [
+    {
+      "title": "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
+      "summary": "President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Claiming Age Clarity Act, which Trump signed on Nov. 20, will require the Social Security Administration (SSA) to change certain terminology in an effort to help recipients understand that they can receive larger monthly payments if they wait longer to begin claiming their retirement benefits. It will not, however, make any changes to Social Security eligibi",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90e020eca963810a/6b0dd3606465590b84997c2a/GettyImages-2206443388.jpg?branch=production"
+    },
     {
       "title": "Higher Grocery Prices Are Linked to Anxiety",
       "summary": "The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s 4.24% inflation rate , which itself had been juiced by the pandemic. According to a recent study in the journal Applied Economic Perspectives and Policy , that development may have had an adverse impact not just on consumers’ pocketbooks and menu choices, but on their mental health as well. The findings come from a survey conducted by researchers from P",
@@ -29,11 +34,6 @@
       "title": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
       "summary": "Spanish Prime Minister Pedro Sánchez resigned as leader of the Socialist Party on Monday, a day after losing a national election which saw Spain’s conservative and far-right camps win a combined parliamentary majority. \"We have been at the helm of the government for eight years, and it has been a true honor,\" Sánchez said in a televised address. \"I honestly believe we are leaving behind a better Spain than the one we found. The election result is unequivocal, which is why I have tendered my resignation as secretary",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt171526315ffd7005/6b0d740564655947ee99755d/GettyImages-2307494726.jpg?branch=production"
-    },
-    {
-      "title": "Thanksgiving in a Cost of Living Crisis",
-      "summary": "This Thanksgiving, Marni Charnow, a 32-year-old tech consultant, drove 21 hours to her family’s home in Southern Florida to celebrate Thanksgiving. She started from her house in Birmingham, Michigan, with her cats in the back seat, all to save on the now-astronomical cost of airfare for herself and her pets. She’d budgeted for the hotel and gas costs for her travel, yet she still has to work all of next week and the weekends to be able to pay for the voyage back and other expenses. If only she could host Thanksgivi",
-      "image": ""
     }
   ]
 }
