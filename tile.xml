@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@6471f6b244f78448dd12acee79d46dbdd479a7b5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f4c4d2c1c3721dee74dc29d4a37007550cb8f3b7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@6471f6b244f78448dd12acee79d46dbdd479a7b5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Clai…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f4c4d2c1c3721dee74dc29d4a37007550cb8f3b7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@6471f6b244f78448dd12acee79d46dbdd479a7b5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Claiming Age Clarity Act, which Trump signed on Nov. 20, will require the Social Security Administration (SSA) to change certain terminology in an effort to help recipients understand that they can receive larger monthly payments if they wait longer to begin claiming their retirement benefits. It will not, h…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f4c4d2c1c3721dee74dc29d4a37007550cb8f3b7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s 4.24% inflation rate , which itself had been juiced by the pandemic. According to a recent study in the journal Applied Economic Perspectives and Policy , that development may have had an adverse impact not just on consumers’ pocketbooks and menu choices, but on their mental health as well. The findings…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What Workers and Retire…</text>
+      <text hint-style="caption">Higher Grocery Prices A…</text>
     </binding>
   </visual>
 </tile>
