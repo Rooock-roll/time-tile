@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@76e18bec763d925aaf2ee256195d7ad1e32ad689/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1575b4e5e690cf67cd4b9d2e5c1b5ca70a004792/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Can Still End AIDS in America</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@76e18bec763d925aaf2ee256195d7ad1e32ad689/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1575b4e5e690cf67cd4b9d2e5c1b5ca70a004792/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Can Still End AIDS in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@76e18bec763d925aaf2ee256195d7ad1e32ad689/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on the day’s donations to help meet their year-end fundraising goals. But even as charities are raising more money overall, there’s growing concern about what they stand to lose as small-dollar donors fall away. That decline predates current affordability pressures, but researchers say the cost of living i…</text>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1575b4e5e690cf67cd4b9d2e5c1b5ca70a004792/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Can Still End AIDS in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well as preventable infections of his liver, lungs, brain, and blood. Despite being a member of a community with elevated HIV risk, he had never been tested. Stigma, spotty health insurance, and concerns about money and food made medical care a lower priority. By the time he came to the hospital, his HIV had a…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Is the Affordability Cr…</text>
+      <text hint-style="caption">We Can Still End AIDS i…</text>
     </binding>
   </visual>
 </tile>
