@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@b79386fa2421b304289b2f710f26881b40459a12/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@577904652ed85f1b6496cd418232845a893dfdab/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@b79386fa2421b304289b2f710f26881b40459a12/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@577904652ed85f1b6496cd418232845a893dfdab/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Spanish Prime Minister Pedro Sánchez resigned as leader of the Socialist Party on Monday, a day after losing a national election which saw Spain’s conservative and …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@b79386fa2421b304289b2f710f26881b40459a12/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@577904652ed85f1b6496cd418232845a893dfdab/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Spanish Prime Minister Pedro Sánchez resigned as leader of the Socialist Party on Monday, a day after losing a national election which saw Spain’s conservative and far-right camps win a combined parliamentary majority. &quot;We have been at the helm of the government for eight years, and it has been a true honor,&quot; Sánchez said in a televised address. &quot;I honestly believe we are leaving behind a better Spain than the one we found. The election result is unequivocal, which…</text>
     </binding>
