@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f5573cfc64130a172bd3a9053ce10409dbfd4c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@52a7d167ae26afdc95bfdcd22b7aacd134983574/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f5573cfc64130a172bd3a9053ce10409dbfd4c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@52a7d167ae26afdc95bfdcd22b7aacd134983574/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f5573cfc64130a172bd3a9053ce10409dbfd4c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@52a7d167ae26afdc95bfdcd22b7aacd134983574/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Is the Affordability Crisis Widening America’s Giving Gap?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As the year’s most charitable season kicks off this week with Giving Tuesday, nonprofits across the country will ask Americans to give what they can . Many count on the day’s donations to help meet their year-end fundraising goals. But even as charities are raising more money overall, there’s growing concern about what they stand to lose as small-dollar donors fall away. That decline predates current affordability pressures, but researchers say the cost of living i…</text>
     </binding>
