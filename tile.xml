@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f9d9892e25d906c2a73fa4d93ce08023dc751fc/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@5a6b832d7e5ffb28f49a5ed7a798ad4e7e64079c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f9d9892e25d906c2a73fa4d93ce08023dc751fc/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@5a6b832d7e5ffb28f49a5ed7a798ad4e7e64079c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">SpaceX announced Wednesday that it would give one share of its stock to every “currently active” Trump Account and that CEO Elon Musk would personally match the don…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@1f9d9892e25d906c2a73fa4d93ce08023dc751fc/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@5a6b832d7e5ffb28f49a5ed7a798ad4e7e64079c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">SpaceX announced Wednesday that it would give one share of its stock to every “currently active” Trump Account and that CEO Elon Musk would personally match the donation. The promise builds on a pledge Musk made in October to “give one of my SpaceX shares to every kid in America.” After the announcement, questions remained about who would qualify to receive the shares, the timeline for distribution, and the motives behind the donations. Musk framed the pledge as a …</text>
     </binding>
