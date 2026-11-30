@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@7c1abaf3a9efa0b8d0065691fdd652f64003bc12/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@584ab1357f5b5a0d848ddefd2d306bf18b783820/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Can Still End AIDS in America</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@7c1abaf3a9efa0b8d0065691fdd652f64003bc12/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@584ab1357f5b5a0d848ddefd2d306bf18b783820/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Can Still End AIDS in America</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@7c1abaf3a9efa0b8d0065691fdd652f64003bc12/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@584ab1357f5b5a0d848ddefd2d306bf18b783820/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Can Still End AIDS in America</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The new patient one of us met in an Atlanta clinic appeared young and healthy, a few years shy of 40. His placid demeanor belied his recent diagnoses: HIV as well as preventable infections of his liver, lungs, brain, and blood. Despite being a member of a community with elevated HIV risk, he had never been tested. Stigma, spotty health insurance, and concerns about money and food made medical care a lower priority. By the time he came to the hospital, his HIV had a…</text>
     </binding>
