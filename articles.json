@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T21:45:45.664438+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-11-30T22:01:43.081063+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
     "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
     "Higher Grocery Prices Are Linked to Anxiety",
     "Why Some People Get a Fever After a Vaccine",
-    "We Don’t Know How AI Systems Work. Mathematics Can Help",
-    "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat"
+    "We Don’t Know How AI Systems Work. Mathematics Can Help"
   ],
   "articles": [
+    {
+      "title": "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
+      "summary": "You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest reading ever recorded. It marks a significant moment as the world continues to try and limit global warming from rising beyond 2°C (3.6°F), as set by the COP21 Paris Climate Agreement in 2015. Worse, today, Nov. 30, marks the tenth consecutive day on which the 2°C benchmark was breached, another global record that easily exceeds the previous record set ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt59c36f60627f2454/6b0dd1744377b51a284374d1/climate-change-2c-november-2026.jpg?branch=production"
+    },
     {
       "title": "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
       "summary": "President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Claiming Age Clarity Act, which Trump signed on Nov. 20, will require the Social Security Administration (SSA) to change certain terminology in an effort to help recipients understand that they can receive larger monthly payments if they wait longer to begin claiming their retirement benefits. It will not, however, make any changes to Social Security eligibi",
@@ -29,11 +34,6 @@
       "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
       "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production"
-    },
-    {
-      "title": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
-      "summary": "Spanish Prime Minister Pedro Sánchez resigned as leader of the Socialist Party on Monday, a day after losing a national election which saw Spain’s conservative and far-right camps win a combined parliamentary majority. \"We have been at the helm of the government for eight years, and it has been a true honor,\" Sánchez said in a televised address. \"I honestly believe we are leaving behind a better Spain than the one we found. The election result is unequivocal, which is why I have tendered my resignation as secretary",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt171526315ffd7005/6b0d740564655947ee99755d/GettyImages-2307494726.jpg?branch=production"
     }
   ]
 }
