@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T22:31:30.693651+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-11-30T22:46:12.161143+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "How Canada's New Border Entry Rules Will Impact Americans",
     "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
     "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
     "Higher Grocery Prices Are Linked to Anxiety",
-    "Why Some People Get a Fever After a Vaccine",
-    "We Don’t Know How AI Systems Work. Mathematics Can Help"
+    "Why Some People Get a Fever After a Vaccine"
   ],
   "articles": [
+    {
+      "title": "How Canada's New Border Entry Rules Will Impact Americans",
+      "summary": "Canada is introducing new border entry rules, bringing an end to its Remote Area Border Crossing (RABC) program that is primarily used by Americans. The RABC permit has long allowed approved people to enter Canada via remote areas of the country without physically reporting to a staffed border post. From Dec. 1 onwards, travelers will instead be required to report their arrival to the Canada Border Services Agency (CBSA) through designated telephone reporting sites. “Canada's border spans thousands of kilometres, i",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7941dce7330921a0/6b0df00d4377b56a57437586/GettyImages-2242716200.jpg?branch=production"
+    },
     {
       "title": "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
       "summary": "You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest reading ever recorded. It marks a significant moment as the world continues to try and limit global warming from rising beyond 2°C (3.6°F), as set by the COP21 Paris Climate Agreement in 2015. Worse, today, Nov. 30, marks the tenth consecutive day on which the 2°C benchmark was breached, another global record that easily exceeds the previous record set ",
@@ -29,11 +34,6 @@
       "title": "Why Some People Get a Fever After a Vaccine",
       "summary": "When Ruth Ley and her colleagues decided to study the gut microbiomes of people getting COVID shots in 2021 and 2022, they had a hypothesis in mind: They thought that people who spiked a fever might also have a change in their gut microbiome. That’s the collection of bacteria, fungi, and viruses that live within us, helping process our food and prime our immune systems. These microbes can be sensitive to changes in their environment—i.e. us. When COVID shots became available, “we thought, what a cool opportunity to",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef8d93aaef7e6123/6b070c9b6465591b57994ebb/GettyImages-2271436971.jpg?branch=production"
-    },
-    {
-      "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
-      "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production"
     }
   ]
 }
