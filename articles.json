@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-30T10:31:05.421406+00:00",
+  "updated": "2026-11-30T10:45:44.532687+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez",
     "Thanksgiving in a Cost of Living Crisis",
     "Is the Affordability Crisis Widening America’s Giving Gap?",
     "We Can Still End AIDS in America",
-    "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
-    "I’m a Doctor With Stage 4 Cancer. Even I Struggled to Get My Insurance to Pay"
+    "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?"
   ],
   "articles": [
+    {
+      "title": "Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez",
+      "summary": "Spain’s conservative and far-right camps have won a combined parliamentary majority, paving the way for a far-right party to form the national government for the first time in half a century. Spain’s center-right People’s Party (PP) won the most seats in Sunday’s election, with 132 seats and 32.5% of the vote, with more than 99% of votes counted. Together with the far-right Vox, which won 52 seats and 16% of the vote, the two parties secured 184 seats, enough for an outright majority in the 350-seat lower house of ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ce119501251c823/6b0d4981bdb22b3f12cb9050/Spain_election.jpg?branch=production"
+    },
     {
       "title": "Thanksgiving in a Cost of Living Crisis",
       "summary": "This Thanksgiving, Marni Charnow, a 32-year-old tech consultant, drove 21 hours to her family’s home in Southern Florida to celebrate Thanksgiving. She started from her house in Birmingham, Michigan, with her cats in the back seat, all to save on the now-astronomical cost of airfare for herself and her pets. She’d budgeted for the hotel and gas costs for her travel, yet she still has to work all of next week and the weekends to be able to pay for the voyage back and other expenses. If only she could host Thanksgivi",
@@ -29,11 +34,6 @@
       "title": "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
       "summary": "SpaceX announced Wednesday that it would give one share of its stock to every “currently active” Trump Account and that CEO Elon Musk would personally match the donation. The promise builds on a pledge Musk made in October to “give one of my SpaceX shares to every kid in America.” After the announcement, questions remained about who would qualify to receive the shares, the timeline for distribution, and the motives behind the donations. Musk framed the pledge as a way for future generations to share in SpaceX’s pot",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6d17b8e3705995ee/6b0b41911b16e9db0e182165/GettyImages-2297775036.jpg?branch=production"
-    },
-    {
-      "title": "I’m a Doctor With Stage 4 Cancer. Even I Struggled to Get My Insurance to Pay",
-      "summary": "Without insurance, emergency department or urgent care visits are completely unaffordable for the average person. In 2021, the Agency for Healthcare Research and Quality (AHRQ) estimated the average cost in the United States for a “treat and release” Emergency Department visit is $750. The bill could be much, much higher, even thousands of dollars, depending on tests performed and treatment administered. Even with insurance, affordability can be a major impediment to care or a financial risk of receiving care. Afte",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt407858886e4acacb/6b00a026bdb22b78f6cb3696/lung-cancer.jpg?branch=production"
     }
   ]
 }
