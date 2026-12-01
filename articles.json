@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-01T21:01:18.344945+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-01T21:15:48.146933+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
+    "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
     "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
     "The AI Debate About Human Sovereignty",
-    "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
-    "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
-    "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader"
+    "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader"
   ],
   "articles": [
+    {
+      "title": "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
+      "summary": "The world just got a little bit cuter—thanks to the doings at a lab in Dallas, Texas. Last year, scientists at the five-year-old company Colossal Biosciences announced that they had de-extincted the ancient dire wolf , using preserved DNA from dire wolf remains to rewrite the genome of a gray wolf donor cell, and using that to bring forth three pups with many key features of the lost species—including size, weight, muscle distribution, cold weather tolerance, and a snowy white coat. Today, the company announced tha",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt499d1764ea2bb006/6b0f1d1e4377b57a04438451/CLSL_DW_Ghost_1124-4.jpg?branch=production"
+    },
+    {
+      "title": "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
+      "summary": "The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the population could shrink by more than 350,000 in 2026, marking the first annual decline since 1918, when World War I and the flu pandemic reversed growth. It adds that the U.S. could lose about 700,000 people a year by 2028. The drop has been fueled by the Trump Administration’s crackdown on both legal and illegal immigration, which led to a steep reductio",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt76bb7105cc41fc4d/6b0f288b1b16e9c1d5184403/AP25277804821334.jpg?branch=production"
+    },
     {
       "title": "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
       "summary": "Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these substances, which can linger in the body for years. In a study led by researchers at the National Institutes of Health (NIH), women with the highest blood levels of PFOA, one type of PFAS, had a 67% higher rate of estrogen receptor-negative, or ER-negative, breast cancer than those with the lowest levels. For PFOS, another PFAS chemical, the rate was 93% hig",
@@ -24,16 +34,6 @@
       "title": "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
       "summary": "Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all the senators who ended up voting for Van Hollen are ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltdcdc1eb0bfa0f682/6b0f03931b16e98ddf18429e/Van-Hollen-Votes.jpg?branch=production"
-    },
-    {
-      "title": "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
-      "summary": "NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure in Ukraine.” Speaking in Brussels ahead of the alliance’s meeting of Foreign Ministers, Rutte stressed that while NATO is a defensive alliance, it will not cower under pressure. “The 32 allies standing together in NATO are not a threat to you, but we are more powerful than you,” he said, addressing Russia directly. “You cannot beat our unity and you canno",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbf639be073a47c05/6b0ecc7f03a305541fa75670/mark-rutte-russia-warning-dec1.jpg?branch=production"
-    },
-    {
-      "title": "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
-      "summary": "It’s Chuck Schumer’s Senate . At least for the next two years. In a private vote on Tuesday, the feisty and endlessly ambitious New Yorker defeated Sen. Chris Van Hollen of Maryland to stay on as Democrats’ leader in the Senate, formalizing claim to the upper chamber’s gavel when his party takes control in January. Though the tally wasn’t publicly revealed, Senate sources say the vote for Schumer was 38 to 12. It puts in place a key player of the coming clash between the two ends of Pennsylvania Avenue for Presiden",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt32cdf69d665f991d/6b0edc979a20bc246d90075b/GettyImages-2307686975.jpg?branch=production"
     }
   ]
 }
