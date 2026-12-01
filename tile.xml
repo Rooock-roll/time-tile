@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c974024674674d0271eb8be9b174c7e6faa474/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b0f8decc9691335a96e9adbd6957ffab986f7fe/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c974024674674d0271eb8be9b174c7e6faa474/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b0f8decc9691335a96e9adbd6957ffab986f7fe/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of t…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c974024674674d0271eb8be9b174c7e6faa474/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b0f8decc9691335a96e9adbd6957ffab986f7fe/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of the threshold required to avoid a legislative filibuster, the question of whether to move to reform the procedure is once again looming over Democratic lawmakers —and opening divisions between them. Beginning in January, Democrats are set to hold 56 seats in the upper chamber. That means that they will ha…</text>
     </binding>
