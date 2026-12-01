@@ -1,19 +1,29 @@
 {
-  "updated": "2026-12-01T11:01:22.140441+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-01T11:15:46.690702+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "3 Takeaways From the House Panel Report on the JFK Assassination Files",
     "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
+    "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year",
     "How Canada's New Border Entry Rules Will Impact Americans",
-    "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
-    "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
-    "Higher Grocery Prices Are Linked to Anxiety"
+    "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures"
   ],
   "articles": [
+    {
+      "title": "3 Takeaways From the House Panel Report on the JFK Assassination Files",
+      "summary": "A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since the order, 2,709 files totaling more than 90,000 pa",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9ff8c4581558f773/6b0e93c515881e46f40d8ee0/jfk-assassination.jpg?branch=production"
+    },
     {
       "title": "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
       "summary": "Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a procession, and another two people were killed during ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf311dca16457b566/6b0e907a64655912609982be/Awami_League_protest.jpg?branch=production"
+    },
+    {
+      "title": "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year",
+      "summary": "Pantone has recently steered toward neutral, calming choices for its Color of the Year: “ Mocha Mousse ” for 2025, “ Cloud Dancer ” for 2026. But Pantone’s Color Institute is now going in a different direction, announcing Tuesday that the vibrant “Aqua Splash” (PANTONE 14-4812) will be the color of 2027. Aqua Splash is “a watery blue-green hue that revives and refreshes,” according to Pantone Color Institute Executive Director Leatrice Eiseman and Vice President Laurie Pressman. It’s a color that reflects the publi",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb95fccb7ad7f6bd4/6b0603309a20bc59b68fc2ed/PTN_Aurora_Hero_export_1920x1080_WM_sRGB_2026-1016.jpg?branch=production"
     },
     {
       "title": "How Canada's New Border Entry Rules Will Impact Americans",
@@ -24,16 +34,6 @@
       "title": "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
       "summary": "You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest reading ever recorded. It marks a significant moment as the world continues to try and limit global warming from rising beyond 2°C (3.6°F), as set by the COP21 Paris Climate Agreement in 2015. Worse, today, Nov. 30, marks the tenth consecutive day on which the 2°C benchmark was breached, another global record that easily exceeds the previous record set ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt59c36f60627f2454/6b0dd1744377b51a284374d1/climate-change-2c-november-2026.jpg?branch=production"
-    },
-    {
-      "title": "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
-      "summary": "President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Claiming Age Clarity Act, which Trump signed on Nov. 20, will require the Social Security Administration (SSA) to change certain terminology in an effort to help recipients understand that they can receive larger monthly payments if they wait longer to begin claiming their retirement benefits. It will not, however, make any changes to Social Security eligibi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90e020eca963810a/6b0dd3606465590b84997c2a/GettyImages-2206443388.jpg?branch=production"
-    },
-    {
-      "title": "Higher Grocery Prices Are Linked to Anxiety",
-      "summary": "The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s 4.24% inflation rate , which itself had been juiced by the pandemic. According to a recent study in the journal Applied Economic Perspectives and Policy , that development may have had an adverse impact not just on consumers’ pocketbooks and menu choices, but on their mental health as well. The findings come from a survey conducted by researchers from P",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte159f807024bc784/6b004cb515881e071b0d24af/GettyImages-2213316979.jpg?branch=production"
     }
   ]
 }
