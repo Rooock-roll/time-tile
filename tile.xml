@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f0e02480a74388e4fea4fb3e559579f2a2f8d0c6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@c5b460e0ee4c90b9caf6ed67e89965981ee18c71/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f0e02480a74388e4fea4fb3e559579f2a2f8d0c6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@c5b460e0ee4c90b9caf6ed67e89965981ee18c71/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@f0e02480a74388e4fea4fb3e559579f2a2f8d0c6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@c5b460e0ee4c90b9caf6ed67e89965981ee18c71/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Higher Grocery Prices Are Linked to Anxiety</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s 4.24% inflation rate , which itself had been juiced by the pandemic. According to a recent study in the journal Applied Economic Perspectives and Policy , that development may have had an adverse impact not just on consumers’ pocketbooks and menu choices, but on their mental health as well. The findings…</text>
     </binding>
