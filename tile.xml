@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@333dd7986063d8723f2ffa71d7391589becf4fbe/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@333dd7986063d8723f2ffa71d7391589becf4fbe/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Comm…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@333dd7986063d8723f2ffa71d7391589becf4fbe/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since …</text>
     </binding>
