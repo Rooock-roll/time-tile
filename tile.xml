@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@446e08ca908ad3eefe1069d90ba26b10d8792dcd/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d9e5218f38ed55577e4feb53fd6a73366d44d2d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@446e08ca908ad3eefe1069d90ba26b10d8792dcd/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d9e5218f38ed55577e4feb53fd6a73366d44d2d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these subs…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@446e08ca908ad3eefe1069d90ba26b10d8792dcd/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d9e5218f38ed55577e4feb53fd6a73366d44d2d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these substances, which can linger in the body for years. In a study led by researchers at the National Institutes of Health (NIH), women with the highest blood levels of PFOA, one type of PFAS, had a 67% higher rate of estrogen receptor-negative, or ER-negative, breast cancer than those with the lowest levels. Fo…</text>
     </binding>
