@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dcd92494c51ccf9a78d70408ed470ac28170ddd4/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Senate Democrats Meet to Pick Between Schumer and Van Hollen</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a7fd0d964b82772351131e4c49795bc4be54587/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dcd92494c51ccf9a78d70408ed470ac28170ddd4/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Senate Democrats Meet to Pick Between Schumer and Van Hollen</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senate Democrats were meeting privately Tuesday morning to settle whether to stick with Senator Chuck Schumer as their leader, or to hand the upper chamber's gavel …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a7fd0d964b82772351131e4c49795bc4be54587/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dcd92494c51ccf9a78d70408ed470ac28170ddd4/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Senate Democrats Meet to Pick Between Schumer and Van Hollen</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senate Democrats were meeting privately Tuesday morning to settle whether to stick with Senator Chuck Schumer as their leader, or to hand the upper chamber's gavel to Sen. Chris Van Hollen of Maryland, who launched a challenge from Schumer's left. Ahead of Tuesday's vote, only seven Democrats had publicly endorsed Van Hollen, although he insists that number is closer to 15—still far short of the 28 needed to win. The resolution of the leadership fight will put in p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a7fd0d964b82772351131e4c49795bc4be54587/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Video Games of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Senate Democrats Meet t…</text>
+      <text hint-style="caption">The 10 Best Video Games…</text>
     </binding>
   </visual>
 </tile>
