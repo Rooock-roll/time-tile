@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-01T12:45:47.671650+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-01T13:01:19.377542+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
+    "Is a Bidet Better Than Toilet Paper? Here’s What the Science Says",
     "3 Takeaways From the House Panel Report on the JFK Assassination Files",
     "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
-    "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year",
-    "How Canada's New Border Entry Rules Will Impact Americans",
-    "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures"
+    "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year"
   ],
   "articles": [
+    {
+      "title": "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
+      "summary": "Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of the threshold required to avoid a legislative filibuster, the question of whether to move to reform the procedure is once again looming over Democratic lawmakers —and opening divisions between them. Beginning in January, Democrats are set to hold 56 seats in the upper chamber. That means that they will have the simple majority needed to approve nominees, ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt060472e29f67cd66/6b071b781b16e93ef118082e/GettyImages-2305951485.jpg?branch=production"
+    },
+    {
+      "title": "Is a Bidet Better Than Toilet Paper? Here’s What the Science Says",
+      "summary": "Bidets—devices or receptacles that clean your behind with a stream of water—have been around for hundreds of years. Napoleon reportedly loved his bidet so much he carried it with him when he traveled. Marie Antoinette is said to have had a red-trimmed bidet in her prison cell while awaiting the guillotine. Today, bidets remain popular in parts of Asia, Europe, the Middle East, and South America, and in recent years, a rising tide of bidet interest has swept across the U.S. too. Shortages of toilet paper in the U.S.",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8a5805ad49d3007f/6af38ef57ce30b8ca11eba49/GettyImages-2283784741.jpg?branch=production"
+    },
     {
       "title": "3 Takeaways From the House Panel Report on the JFK Assassination Files",
       "summary": "A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since the order, 2,709 files totaling more than 90,000 pa",
@@ -24,16 +34,6 @@
       "title": "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year",
       "summary": "Pantone has recently steered toward neutral, calming choices for its Color of the Year: “ Mocha Mousse ” for 2025, “ Cloud Dancer ” for 2026. But Pantone’s Color Institute is now going in a different direction, announcing Tuesday that the vibrant “Aqua Splash” (PANTONE 14-4812) will be the color of 2027. Aqua Splash is “a watery blue-green hue that revives and refreshes,” according to Pantone Color Institute Executive Director Leatrice Eiseman and Vice President Laurie Pressman. It’s a color that reflects the publi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb95fccb7ad7f6bd4/6b0603309a20bc59b68fc2ed/PTN_Aurora_Hero_export_1920x1080_WM_sRGB_2026-1016.jpg?branch=production"
-    },
-    {
-      "title": "How Canada's New Border Entry Rules Will Impact Americans",
-      "summary": "Canada is introducing new border entry rules, bringing an end to its Remote Area Border Crossing (RABC) program that is primarily used by Americans. The RABC permit has long allowed approved people to enter Canada via remote areas of the country without physically reporting to a staffed border post. From Dec. 1 onwards, travelers will instead be required to report their arrival to the Canada Border Services Agency (CBSA) through designated telephone reporting sites. “Canada's border spans thousands of kilometres, i",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7941dce7330921a0/6b0df00d4377b56a57437586/GettyImages-2242716200.jpg?branch=production"
-    },
-    {
-      "title": "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
-      "summary": "You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest reading ever recorded. It marks a significant moment as the world continues to try and limit global warming from rising beyond 2°C (3.6°F), as set by the COP21 Paris Climate Agreement in 2015. Worse, today, Nov. 30, marks the tenth consecutive day on which the 2°C benchmark was breached, another global record that easily exceeds the previous record set ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt59c36f60627f2454/6b0dd1744377b51a284374d1/climate-change-2c-november-2026.jpg?branch=production"
     }
   ]
 }
