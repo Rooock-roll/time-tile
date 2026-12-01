@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-01T20:01:15.863209+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-01T20:15:45.785910+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
+    "The AI Debate About Human Sovereignty",
     "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
     "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
-    "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
-    "The 10 Best Video Games of 2026",
-    "The Easy Way to Dress Yourself Into a Better Mood"
+    "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader"
   ],
   "articles": [
+    {
+      "title": "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
+      "summary": "Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these substances, which can linger in the body for years. In a study led by researchers at the National Institutes of Health (NIH), women with the highest blood levels of PFOA, one type of PFAS, had a 67% higher rate of estrogen receptor-negative, or ER-negative, breast cancer than those with the lowest levels. For PFOS, another PFAS chemical, the rate was 93% hig",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4f50647565d24272/6b0f0ada7031a786e9eca2b4/GettyImages-1180810314.jpg?branch=production"
+    },
+    {
+      "title": "The AI Debate About Human Sovereignty",
+      "summary": "The possible creation of superintelligence is one of the most incredible and wondrous moments for humanity, for life on Earth and perhaps for the universe. The mere fact that an intelligence might be able to create its superior is not obvious, but it seems increasingly possible. And with it comes potential to understand great mysteries of the cosmos, to advance human prosperity, and more wisely shape the flourishing of the entire cradle of life to which we are de facto stewards. Yet, despite our name, homo sapiens’",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt31945987a368a20d/6b0f196bca3d8d6ecbd9b6e7/AI-Human-Sovereignty.jpg?branch=production"
+    },
     {
       "title": "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
       "summary": "Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all the senators who ended up voting for Van Hollen are ",
@@ -24,16 +34,6 @@
       "title": "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
       "summary": "It’s Chuck Schumer’s Senate . At least for the next two years. In a private vote on Tuesday, the feisty and endlessly ambitious New Yorker defeated Sen. Chris Van Hollen of Maryland to stay on as Democrats’ leader in the Senate, formalizing claim to the upper chamber’s gavel when his party takes control in January. Though the tally wasn’t publicly revealed, Senate sources say the vote for Schumer was 38 to 12. It puts in place a key player of the coming clash between the two ends of Pennsylvania Avenue for Presiden",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt32cdf69d665f991d/6b0edc979a20bc246d90075b/GettyImages-2307686975.jpg?branch=production"
-    },
-    {
-      "title": "The 10 Best Video Games of 2026",
-      "summary": "Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much of this questioning pertained to broader shifts in",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2bc6056861d56993/6b0dc7eeede4c37e796d37a3/BOC_Video_Games.png?branch=production"
-    },
-    {
-      "title": "The Easy Way to Dress Yourself Into a Better Mood",
-      "summary": "There’s a perfectly good occasion for pasta-print pants, and it’s called Tuesday. Wear them to work from home, haul the recycling to the curb, or enjoy a fine-dining experience starring home-cooked spaghetti. You’re all but guaranteed to smile when you look down. A whimsical pattern isn’t the only way to dress yourself into a better mood . On gray days in New York, Courtney Quinn figures somebody ought to bring the sunshine—and it might as well be her. So she pulls on a yellow coat, slips into yellow rain boots, an",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3d5a4bebb3e56dd/6b0dd0b5ede4c3369e6d37c7/OSC_Dopamine_Dress.png?branch=production"
     }
   ]
 }
