@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb0da765844354a07df63efcdbdd69cdd5392a1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Is a Bidet Better Than Toilet Paper? Here’s What the Science Says</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c6e6fdab8b2473c8f001de8e0316b49dac95389/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb0da765844354a07df63efcdbdd69cdd5392a1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Is a Bidet Better Than Toilet Paper? Here’s What the Science Says</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Bidets—devices or receptacles that clean your behind with a stream of water—have been around for hundreds of years. Napoleon reportedly loved his bidet so much he c…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c6e6fdab8b2473c8f001de8e0316b49dac95389/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Comm…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb0da765844354a07df63efcdbdd69cdd5392a1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Is a Bidet Better Than Toilet Paper? Here’s What the Science Says</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Bidets—devices or receptacles that clean your behind with a stream of water—have been around for hundreds of years. Napoleon reportedly loved his bidet so much he carried it with him when he traveled. Marie Antoinette is said to have had a red-trimmed bidet in her prison cell while awaiting the guillotine. Today, bidets remain popular in parts of Asia, Europe, the Middle East, and South America, and in recent years, a rising tide of bidet interest has swept across …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c6e6fdab8b2473c8f001de8e0316b49dac95389/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Is a Bidet Better Than …</text>
+      <text hint-style="caption">3 Takeaways From the Ho…</text>
     </binding>
   </visual>
 </tile>
