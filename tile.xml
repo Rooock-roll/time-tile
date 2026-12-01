@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@d19f60601d7a6ab5499ccb0af85f3895966477a6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@0e8a445dc7658898726f993bd7b984ac0eaaa1f1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Canada's New Border Entry Rules Will Impact Americans</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@d19f60601d7a6ab5499ccb0af85f3895966477a6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@0e8a445dc7658898726f993bd7b984ac0eaaa1f1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Canada's New Border Entry Rules Will Impact Americans</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Canada is introducing new border entry rules, bringing an end to its Remote Area Border Crossing (RABC) program that is primarily used by Americans. The RABC permit…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@d19f60601d7a6ab5499ccb0af85f3895966477a6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://fastly.jsdelivr.net/gh/Rooock-roll/time-tile@0e8a445dc7658898726f993bd7b984ac0eaaa1f1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Canada's New Border Entry Rules Will Impact Americans</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Canada is introducing new border entry rules, bringing an end to its Remote Area Border Crossing (RABC) program that is primarily used by Americans. The RABC permit has long allowed approved people to enter Canada via remote areas of the country without physically reporting to a staffed border post. From Dec. 1 onwards, travelers will instead be required to report their arrival to the Canada Border Services Agency (CBSA) through designated telephone reporting sites…</text>
     </binding>
