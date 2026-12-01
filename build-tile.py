@@ -34,8 +34,13 @@ FEED = os.environ.get("TIME_FEED", "http://feeds2.feedburner.com/time/topstories
 # cdn.jsdelivr.net is NOT reachable from this user's network (connection reset),
 # while the fastly / gcore edges work fine. Prefer the reachable one so the
 # tile can actually download its pictures.
+# On this network fastly.jsdelivr.net serves tile.xml happily but refuses every
+# image request (WSAECONNREFUSED), so the tile lost its pictures.  gcore serves
+# both, so normalise whatever edge we are handed to gcore.
 DEFAULT_CDN = "https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@main"
 CDN_BASE = os.environ.get("TILE_CDN_BASE", DEFAULT_CDN).rstrip("/")
+CDN_BASE = re.sub(r"//(?:fastly|testingcf|cdn)\.jsdelivr\.net/gh/",
+                  "//gcore.jsdelivr.net/gh/", CDN_BASE)
 MAX_SLOTS = 5
 TILE_PX = 620
 UA = "Mozilla/5.0 TimeTileBuilder"
