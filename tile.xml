@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5541ce81a0454c9c03e6d31478a73ca5c3033d58/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d2f86d9b2059da096242aedae77ac5c05e9ff18d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5541ce81a0454c9c03e6d31478a73ca5c3033d58/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s Chuck Schumer’s Senate . At least for the next two years. In a private vote on Tuesday, the feisty and endlessly ambitious New Yorker defeated Sen. Chris Van H…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d2f86d9b2059da096242aedae77ac5c05e9ff18d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5541ce81a0454c9c03e6d31478a73ca5c3033d58/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s Chuck Schumer’s Senate . At least for the next two years. In a private vote on Tuesday, the feisty and endlessly ambitious New Yorker defeated Sen. Chris Van Hollen of Maryland to stay on as Democrats’ leader in the Senate, formalizing claim to the upper chamber’s gavel when his party takes control in January. Though the tally wasn’t publicly revealed, Senate sources say the vote for Schumer was 38 to 12. It puts in place a key player of the coming clash betwe…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d2f86d9b2059da096242aedae77ac5c05e9ff18d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Video Games of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Chuck Schumer Defeats C…</text>
+      <text hint-style="caption">The 10 Best Video Games…</text>
     </binding>
   </visual>
 </tile>
