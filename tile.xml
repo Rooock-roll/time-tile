@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f23eb67b21692144409fab30291e56b35247d9ab/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Comm…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f23eb67b21692144409fab30291e56b35247d9ab/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02f0b4f00bd45d9080026c23cdaec02e0cd2f962/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">3 Takeaways From the House Panel Report on the JFK Assassination Files</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f23eb67b21692144409fab30291e56b35247d9ab/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a pro…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">3 Takeaways From the Ho…</text>
+      <text hint-style="caption">Protests in Bangladesh …</text>
     </binding>
   </visual>
 </tile>
