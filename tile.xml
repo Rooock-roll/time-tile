@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d2238076fb9c3492daaef649f89c16e22edd49c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris V…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d2238076fb9c3492daaef649f89c16e22edd49c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure i…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all t…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d2238076fb9c3492daaef649f89c16e22edd49c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure in Ukraine.” Speaking in Brussels ahead of the alliance’s meeting of Foreign Ministers, Rutte stressed that while NATO is a defensive alliance, it will not cower under pressure. “The 32 allies standing together in NATO are not a threat to you, but we are more powerful than you,” he said, addressing Russia…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Senators Who Voted …</text>
+      <text hint-style="caption">'You Cannot Defeat Our …</text>
     </binding>
   </visual>
 </tile>
