@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce605052971ca68a1f07d7d1a9a0641d22f46ad4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9e7ef290f06be2ea7b5a891a51863917fe47b1e0/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce605052971ca68a1f07d7d1a9a0641d22f46ad4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9e7ef290f06be2ea7b5a891a51863917fe47b1e0/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce605052971ca68a1f07d7d1a9a0641d22f46ad4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9e7ef290f06be2ea7b5a891a51863917fe47b1e0/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You may not have noticed it, but on Nov. 28, the Earth spiked a fever. That day, global average temperatures peaked at 2.3°C above pre-industrial levels—the highest reading ever recorded. It marks a significant moment as the world continues to try and limit global warming from rising beyond 2°C (3.6°F), as set by the COP21 Paris Climate Agreement in 2015. Worse, today, Nov. 30, marks the tenth consecutive day on which the 2°C benchmark was breached, another global …</text>
     </binding>
