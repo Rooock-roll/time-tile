@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-01T14:45:49.137727+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-01T15:01:20.394423+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Jensen Huang to Tell Congress He Didn't Believe Alice Huang Was a Chinese Spy",
     "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
     "Is a Bidet Better Than Toilet Paper? Here’s What the Science Says",
     "3 Takeaways From the House Panel Report on the JFK Assassination Files",
-    "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
-    "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year"
+    "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return"
   ],
   "articles": [
+    {
+      "title": "Jensen Huang to Tell Congress He Didn't Believe Alice Huang Was a Chinese Spy",
+      "summary": "Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, according to prepared testimony obtained by TIME. In a five-page statement, Huang also said that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, nor has Alice Huang’s company Megaspeed, which has been blacklisted by the Commerce Department following increasing scrutiny. “I do not believe that I eve",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00f12c3b501dba6/6b0ed7f69a20bcfa00900727/GettyImages-2307196565.jpg?branch=production"
+    },
     {
       "title": "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
       "summary": "Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of the threshold required to avoid a legislative filibuster, the question of whether to move to reform the procedure is once again looming over Democratic lawmakers —and opening divisions between them. Beginning in January, Democrats are set to hold 56 seats in the upper chamber. That means that they will have the simple majority needed to approve nominees, ",
@@ -29,11 +34,6 @@
       "title": "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
       "summary": "Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a procession, and another two people were killed during ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf311dca16457b566/6b0e907a64655912609982be/Awami_League_protest.jpg?branch=production"
-    },
-    {
-      "title": "Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year",
-      "summary": "Pantone has recently steered toward neutral, calming choices for its Color of the Year: “ Mocha Mousse ” for 2025, “ Cloud Dancer ” for 2026. But Pantone’s Color Institute is now going in a different direction, announcing Tuesday that the vibrant “Aqua Splash” (PANTONE 14-4812) will be the color of 2027. Aqua Splash is “a watery blue-green hue that revives and refreshes,” according to Pantone Color Institute Executive Director Leatrice Eiseman and Vice President Laurie Pressman. It’s a color that reflects the publi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb95fccb7ad7f6bd4/6b0603309a20bc59b68fc2ed/PTN_Aurora_Hero_export_1920x1080_WM_sRGB_2026-1016.jpg?branch=production"
     }
   ]
 }
