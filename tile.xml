@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3713869176a0e552b0bee15ff8847f7bd05a9ab0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7bc044a1cc792bae4f003488ba475245c8b554/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3713869176a0e552b0bee15ff8847f7bd05a9ab0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7bc044a1cc792bae4f003488ba475245c8b554/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, accord…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3713869176a0e552b0bee15ff8847f7bd05a9ab0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7bc044a1cc792bae4f003488ba475245c8b554/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, according to prepared testimony obtained by TIME. In a five-page statement, Huang also said that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, nor has Alice Huang’s company Megaspeed, which has been blacklisted by the Commerce Department followin…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Jensen Huang Tells Cong…</text>
+      <text hint-style="caption">Jensen Huang Defends Hi…</text>
     </binding>
   </visual>
 </tile>
