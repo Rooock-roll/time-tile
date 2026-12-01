@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@859464bd5f979b37e645bda5652ae196bf348b6a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Easy Way to Dress Yourself Into a Better Mood</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@859464bd5f979b37e645bda5652ae196bf348b6a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Easy Way to Dress Yourself Into a Better Mood</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">There’s a perfectly good occasion for pasta-print pants, and it’s called Tuesday. Wear them to work from home, haul the recycling to the curb, or enjoy a fine-dinin…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Video Games of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@859464bd5f979b37e645bda5652ae196bf348b6a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Easy Way to Dress Yourself Into a Better Mood</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">There’s a perfectly good occasion for pasta-print pants, and it’s called Tuesday. Wear them to work from home, haul the recycling to the curb, or enjoy a fine-dining experience starring home-cooked spaghetti. You’re all but guaranteed to smile when you look down. A whimsical pattern isn’t the only way to dress yourself into a better mood . On gray days in New York, Courtney Quinn figures somebody ought to bring the sunshine—and it might as well be her. So she pulls…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 10 Best Video Games…</text>
+      <text hint-style="caption">The Easy Way to Dress Y…</text>
     </binding>
   </visual>
 </tile>
