@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-01T10:31:07.497858+00:00",
+  "updated": "2026-12-01T10:45:48.556090+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
     "How Canada's New Border Entry Rules Will Impact Americans",
     "The World Just Experienced a Record 10 Days of Above 2°C Global Temperatures",
     "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms",
-    "Higher Grocery Prices Are Linked to Anxiety",
-    "Why Some People Get a Fever After a Vaccine"
+    "Higher Grocery Prices Are Linked to Anxiety"
   ],
   "articles": [
+    {
+      "title": "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
+      "summary": "Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a procession, and another two people were killed during ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf311dca16457b566/6b0e907a64655912609982be/Awami_League_protest.jpg?branch=production"
+    },
     {
       "title": "How Canada's New Border Entry Rules Will Impact Americans",
       "summary": "Canada is introducing new border entry rules, bringing an end to its Remote Area Border Crossing (RABC) program that is primarily used by Americans. The RABC permit has long allowed approved people to enter Canada via remote areas of the country without physically reporting to a staffed border post. From Dec. 1 onwards, travelers will instead be required to report their arrival to the Canada Border Services Agency (CBSA) through designated telephone reporting sites. “Canada's border spans thousands of kilometres, i",
@@ -29,11 +34,6 @@
       "title": "Higher Grocery Prices Are Linked to Anxiety",
       "summary": "The cost of food in the U.S. has risen greatly over the past few years. From 2020 to 2024 alone, grocery prices spiked by roughly 20%—easily outpacing that period’s 4.24% inflation rate , which itself had been juiced by the pandemic. According to a recent study in the journal Applied Economic Perspectives and Policy , that development may have had an adverse impact not just on consumers’ pocketbooks and menu choices, but on their mental health as well. The findings come from a survey conducted by researchers from P",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte159f807024bc784/6b004cb515881e071b0d24af/GettyImages-2213316979.jpg?branch=production"
-    },
-    {
-      "title": "Why Some People Get a Fever After a Vaccine",
-      "summary": "When Ruth Ley and her colleagues decided to study the gut microbiomes of people getting COVID shots in 2021 and 2022, they had a hypothesis in mind: They thought that people who spiked a fever might also have a change in their gut microbiome. That’s the collection of bacteria, fungi, and viruses that live within us, helping process our food and prime our immune systems. These microbes can be sensitive to changes in their environment—i.e. us. When COVID shots became available, “we thought, what a cool opportunity to",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef8d93aaef7e6123/6b070c9b6465591b57994ebb/GettyImages-2271436971.jpg?branch=production"
     }
   ]
 }
