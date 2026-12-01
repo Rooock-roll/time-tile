@@ -1,18 +1,23 @@
 {
-  "updated": "2026-12-01T18:15:46.788927+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-01T18:31:04.681518+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
     "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
     "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
     "The 10 Best Video Games of 2026",
-    "The Easy Way to Dress Yourself Into a Better Mood",
-    "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours"
+    "The Easy Way to Dress Yourself Into a Better Mood"
   ],
   "articles": [
     {
+      "title": "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
+      "summary": "Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all the senators who ended up voting for Van Hollen are ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltdcdc1eb0bfa0f682/6b0f03931b16e98ddf18429e/Van-Hollen-Votes.jpg?branch=production"
+    },
+    {
       "title": "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
-      "summary": "NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure in Ukraine.” Speaking in Brussels ahead of the alliance’s meeting of Foreign Ministers, Rutte stressed that while NATO is a defensive alliance, it will not cower under pressure. “The 32 allies standing together in NATO are not a threat to you, but we are more powerful than you,” he said . “You cannot beat our unity and you cannot defeat our military.” In ",
+      "summary": "NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure in Ukraine.” Speaking in Brussels ahead of the alliance’s meeting of Foreign Ministers, Rutte stressed that while NATO is a defensive alliance, it will not cower under pressure. “The 32 allies standing together in NATO are not a threat to you, but we are more powerful than you,” he said, addressing Russia directly. “You cannot beat our unity and you canno",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbf639be073a47c05/6b0ecc7f03a305541fa75670/mark-rutte-russia-warning-dec1.jpg?branch=production"
     },
     {
@@ -29,11 +34,6 @@
       "title": "The Easy Way to Dress Yourself Into a Better Mood",
       "summary": "There’s a perfectly good occasion for pasta-print pants, and it’s called Tuesday. Wear them to work from home, haul the recycling to the curb, or enjoy a fine-dining experience starring home-cooked spaghetti. You’re all but guaranteed to smile when you look down. A whimsical pattern isn’t the only way to dress yourself into a better mood . On gray days in New York, Courtney Quinn figures somebody ought to bring the sunshine—and it might as well be her. So she pulls on a yellow coat, slips into yellow rain boots, an",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3d5a4bebb3e56dd/6b0dd0b5ede4c3369e6d37c7/OSC_Dopamine_Dress.png?branch=production"
-    },
-    {
-      "title": "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours",
-      "summary": "Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, according to prepared testimony obtained by TIME. In a five-page statement, Huang also said that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, nor has Alice Huang’s company Megaspeed, which has been blacklisted by the Commerce Department following increasing scrutiny. “I do not believe that I eve",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00f12c3b501dba6/6b0ed7f69a20bcfa00900727/GettyImages-2307196565.jpg?branch=production"
     }
   ]
 }
