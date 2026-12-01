@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75281b22405051077c0ad2b3deba421eda7a0868/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b52f8f91523f3bf36dbb9d978da6866a9d53ca07/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The AI Debate About Human Sovereignty</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75281b22405051077c0ad2b3deba421eda7a0868/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b52f8f91523f3bf36dbb9d978da6866a9d53ca07/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The AI Debate About Human Sovereignty</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The possible creation of superintelligence is one of the most incredible and wondrous moments for humanity, for life on Earth and perhaps for the universe. The mere…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75281b22405051077c0ad2b3deba421eda7a0868/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b52f8f91523f3bf36dbb9d978da6866a9d53ca07/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The AI Debate About Human Sovereignty</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The possible creation of superintelligence is one of the most incredible and wondrous moments for humanity, for life on Earth and perhaps for the universe. The mere fact that an intelligence might be able to create its superior is not obvious, but it seems increasingly possible. And with it comes potential to understand great mysteries of the cosmos, to advance human prosperity, and more wisely shape the flourishing of the entire cradle of life to which we are de f…</text>
     </binding>
