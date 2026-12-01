@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be502560f4699880720c6355b3d5e1a43881aca4/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7fbbea41d1a62e7aacfe14c83c314cb1a26aeff/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be502560f4699880720c6355b3d5e1a43881aca4/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7fbbea41d1a62e7aacfe14c83c314cb1a26aeff/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be502560f4699880720c6355b3d5e1a43881aca4/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7fbbea41d1a62e7aacfe14c83c314cb1a26aeff/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a pro…</text>
     </binding>
