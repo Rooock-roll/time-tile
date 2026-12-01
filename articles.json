@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-01T17:15:47.225188+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-01T17:31:08.705887+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
     "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
     "The 10 Best Video Games of 2026",
     "The Easy Way to Dress Yourself Into a Better Mood",
-    "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours",
-    "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party"
+    "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours"
   ],
   "articles": [
+    {
+      "title": "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
+      "summary": "NATO Secretary General Mark Rutte on Tuesday told Russian President Vladimir Putin that any aggression toward members of the alliance is a “sign of [your] failure in Ukraine.” Speaking in Brussels ahead of the alliance’s meeting of Foreign Ministers, Rutte stressed that while NATO is a defensive alliance, it will not cower under pressure. “The 32 allies standing together in NATO are not a threat to you, but we are more powerful than you,” he said . “You cannot beat our unity and you cannot defeat our military.” In ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbf639be073a47c05/6b0ecc7f03a305541fa75670/mark-rutte-russia-warning-dec1.jpg?branch=production"
+    },
     {
       "title": "Chuck Schumer Defeats Chris Van Hollen to be Next Senate Majority Leader",
       "summary": "It’s Chuck Schumer’s Senate . At least for the next two years. In a private vote on Tuesday, the feisty and endlessly ambitious New Yorker defeated Sen. Chris Van Hollen of Maryland to stay on as Democrats’ leader in the Senate, formalizing claim to the upper chamber’s gavel when his party takes control in January. Though the tally wasn’t publicly revealed, Senate sources say the vote for Schumer was 38 to 12. It puts in place a key player of the coming clash between the two ends of Pennsylvania Avenue for Presiden",
@@ -29,11 +34,6 @@
       "title": "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours",
       "summary": "Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, according to prepared testimony obtained by TIME. In a five-page statement, Huang also said that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, nor has Alice Huang’s company Megaspeed, which has been blacklisted by the Commerce Department following increasing scrutiny. “I do not believe that I eve",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00f12c3b501dba6/6b0ed7f69a20bcfa00900727/GettyImages-2307196565.jpg?branch=production"
-    },
-    {
-      "title": "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
-      "summary": "Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of the threshold required to avoid a legislative filibuster, the question of whether to move to reform the procedure is once again looming over Democratic lawmakers —and opening divisions between them. Beginning in January, Democrats are set to hold 56 seats in the upper chamber. That means that they will have the simple majority needed to approve nominees, ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt060472e29f67cd66/6b071b781b16e93ef118082e/GettyImages-2305951485.jpg?branch=production"
     }
   ]
 }
