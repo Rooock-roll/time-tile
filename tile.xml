@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@173c2dff5d271cf25119b50f9b75fe65415f3dd6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@173c2dff5d271cf25119b50f9b75fe65415f3dd6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Video Games of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@173c2dff5d271cf25119b50f9b75fe65415f3dd6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f22d4314b9ba01f0a58fa1b37bc85094eb23f66/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Video Games of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much…</text>
     </binding>
