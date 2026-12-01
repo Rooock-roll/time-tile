@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5daeb424b12cebecf20880f0484e0b6c7f5de1e7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@979a588c54af39c7020013a6df75fa5774c4c218/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5daeb424b12cebecf20880f0484e0b6c7f5de1e7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@979a588c54af39c7020013a6df75fa5774c4c218/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trad…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5daeb424b12cebecf20880f0484e0b6c7f5de1e7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the population could shrink by more than 350,000 in 2026, marking the first annual decline since 1918, when World War I and the flu pandemic reversed growth. It adds that the U.S. could lose about 700,000 people a year by 2028. The drop has been fueled by the Trump Administration’s crackdown on both legal and…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@979a588c54af39c7020013a6df75fa5774c4c218/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Don’t Know How AI Systems Work. Mathematics Can Help</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop A…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">U.S. Population Set for…</text>
+      <text hint-style="caption">We Don’t Know How AI Sy…</text>
     </binding>
   </visual>
 </tile>

@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-01T22:30:59.919113+00:00",
+  "updated": "2026-12-01T22:45:46.678590+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "We Don’t Know How AI Systems Work. Mathematics Can Help",
+    "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
     "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
     "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
-    "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
-    "The AI Debate About Human Sovereignty",
-    "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader"
+    "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer"
   ],
   "articles": [
+    {
+      "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
+      "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production"
+    },
+    {
+      "title": "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
+      "summary": "As Americans confront record—and still rising—levels of credit card debt, President Donald Trump has said he would work with Democrats to cap credit card interest rates. Trump, while speaking on Fox News last week, said “I would do it” when asked whether he would work with Democrats to place a one-year, 10% cap on interest rates. “These credit card companies have made a lot and the credit card fees that they charge … They’re getting too much,” he added. A report released last month by the Federal Reserve Bank of Ne",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad72075b8890a63/6b0f3ba694c0acd2ae4abf37/GettyImages-2306499008.jpg?branch=production"
+    },
     {
       "title": "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
       "summary": "The world just got a little bit cuter—thanks to the doings at a lab in Dallas, Texas. Last year, scientists at the five-year-old company Colossal Biosciences announced that they had de-extincted the ancient dire wolf , using preserved DNA from dire wolf remains to rewrite the genome of a gray wolf donor cell, and using that to bring forth three pups with many key features of the lost species—including size, weight, muscle distribution, cold weather tolerance, and a snowy white coat. Today, the company announced tha",
@@ -24,16 +34,6 @@
       "title": "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
       "summary": "Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these substances, which can linger in the body for years. In a study led by researchers at the National Institutes of Health (NIH), women with the highest blood levels of PFOA, one type of PFAS, had a 67% higher rate of estrogen receptor-negative, or ER-negative, breast cancer than those with the lowest levels. For PFOS, another PFAS chemical, the rate was 93% hig",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4f50647565d24272/6b0f0ada7031a786e9eca2b4/GettyImages-1180810314.jpg?branch=production"
-    },
-    {
-      "title": "The AI Debate About Human Sovereignty",
-      "summary": "The possible creation of superintelligence is one of the most incredible and wondrous moments for humanity, for life on Earth and perhaps for the universe. The mere fact that an intelligence might be able to create its superior is not obvious, but it seems increasingly possible. And with it comes potential to understand great mysteries of the cosmos, to advance human prosperity, and more wisely shape the flourishing of the entire cradle of life to which we are de facto stewards. Yet, despite our name, homo sapiens’",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt31945987a368a20d/6b0f196bca3d8d6ecbd9b6e7/AI-Human-Sovereignty.jpg?branch=production"
-    },
-    {
-      "title": "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
-      "summary": "Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all the senators who ended up voting for Van Hollen are ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltdcdc1eb0bfa0f682/6b0f03931b16e98ddf18429e/Van-Hollen-Votes.jpg?branch=production"
     }
   ]
 }
