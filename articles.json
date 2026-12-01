@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-01T23:15:45.112320+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-01T23:31:07.793589+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
     "We Don’t Know How AI Systems Work. Mathematics Can Help",
     "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
     "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
-    "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
-    "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer"
+    "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown"
   ],
   "articles": [
+    {
+      "title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
+      "summary": "Dangerous storms are battering Southern California , bringing significant, potentially life-threatening flooding to the area. The storms caused the Los Angeles division of the Weather Service to issue a rare alert for excessive rainfall—urging residents to take it seriously. “This is an extreme amount of water in a 24 hour period. Please do not listen to the social media trolls downplaying this storm,” the Weather Service wrote in a Monday forecast discussion. “This is a very serious storm. Impacts will be abundant",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3e3a170197880ceb/6b0f35a89a20bcdb9f900cd7/la-flooding.jpg?branch=production"
+    },
     {
       "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
       "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
@@ -29,11 +34,6 @@
       "title": "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
       "summary": "The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the population could shrink by more than 350,000 in 2026, marking the first annual decline since 1918, when World War I and the flu pandemic reversed growth. It adds that the U.S. could lose about 700,000 people a year by 2028. The drop has been fueled by the Trump Administration’s crackdown on both legal and illegal immigration, which led to a steep reductio",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt76bb7105cc41fc4d/6b0f288b1b16e9c1d5184403/AP25277804821334.jpg?branch=production"
-    },
-    {
-      "title": "‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer",
-      "summary": "Researchers have uncovered evidence suggesting a link between PFAS “forever chemicals” and an aggressive form of breast cancer , adding to concerns about these substances, which can linger in the body for years. In a study led by researchers at the National Institutes of Health (NIH), women with the highest blood levels of PFOA, one type of PFAS, had a 67% higher rate of estrogen receptor-negative, or ER-negative, breast cancer than those with the lowest levels. For PFOS, another PFAS chemical, the rate was 93% hig",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4f50647565d24272/6b0f0ada7031a786e9eca2b4/GettyImages-1180810314.jpg?branch=production"
     }
   ]
 }
