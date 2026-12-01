@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3ede354525be45c553302939ece99dedc4c58d06/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3ede354525be45c553302939ece99dedc4c58d06/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris V…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3ede354525be45c553302939ece99dedc4c58d06/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0780204b00215c8606cac5c35b3db7bb60916c99/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Chuck Schumer of New York will be the new Majority Leader in the upper chamber. Twelve of his colleagues, however, voted for his challenger, Senator Chris Van Hollen of Maryland, to lead Senate Democrats instead. The private vote was held among current and incoming Democratic senators on Tuesday; outgoing lawmakers, though, didn’t participate. Senate sources tell TIME that the tally broke down to 38 for Schumer and 12 for Van Hollen. The identities of all t…</text>
     </binding>
