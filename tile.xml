@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e837e9e47f66dc909a6445f3058492a111a874a8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3d902a8d1e3b976b249c2cafeb2f0d00d525543/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e837e9e47f66dc909a6445f3058492a111a874a8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3d902a8d1e3b976b249c2cafeb2f0d00d525543/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Clai…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e837e9e47f66dc909a6445f3058492a111a874a8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3d902a8d1e3b976b249c2cafeb2f0d00d525543/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has signed a bill into law that aims to make official language regarding Social Security benefits clearer for workers and retirees . The Claiming Age Clarity Act, which Trump signed on Nov. 20, will require the Social Security Administration (SSA) to change certain terminology in an effort to help recipients understand that they can receive larger monthly payments if they wait longer to begin claiming their retirement benefits. It will not, h…</text>
     </binding>
