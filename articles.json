@@ -1,17 +1,32 @@
 {
-  "updated": "2026-12-01T15:31:03.954206+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-01T15:45:48.819145+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
-    "Jensen Huang to Tell Congress He Didn't Believe Alice Huang Was a Chinese Spy",
-    "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
-    "Is a Bidet Better Than Toilet Paper? Here’s What the Science Says",
-    "3 Takeaways From the House Panel Report on the JFK Assassination Files",
-    "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return"
+    "Senate Democrats Meet to Pick Between Schumer and Van Hollen",
+    "The 10 Best Video Games of 2026",
+    "The Easy Way to Dress Yourself Into a Better Mood",
+    "Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy",
+    "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party"
   ],
   "articles": [
     {
-      "title": "Jensen Huang to Tell Congress He Didn't Believe Alice Huang Was a Chinese Spy",
+      "title": "Senate Democrats Meet to Pick Between Schumer and Van Hollen",
+      "summary": "Senate Democrats were meeting privately Tuesday morning to settle whether to stick with Senator Chuck Schumer as their leader, or to hand the upper chamber's gavel to Sen. Chris Van Hollen of Maryland, who launched a challenge from Schumer's left. Ahead of Tuesday's vote, only seven Democrats had publicly endorsed Van Hollen, although he insists that number is closer to 15—still far short of the 28 needed to win. The resolution of the leadership fight will put in place a key player of the coming clash between the t",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt32cdf69d665f991d/6b0edc979a20bc246d90075b/GettyImages-2307686975.jpg?branch=production"
+    },
+    {
+      "title": "The 10 Best Video Games of 2026",
+      "summary": "Here we are at the end of another year of video games , and through all the different worlds discovered, battles fought, pacts made, bounties hunted, vehicles raced, and secrets uncovered, this one has been defined by introspection and reflection. “Where do we go from here?” was the unifying question in games this year, and perhaps one that shaped our non-gaming lives as well. It’s one thing to have a map, and an entirely different thing trying to navigate it. Much of this questioning pertained to broader shifts in",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2bc6056861d56993/6b0dc7eeede4c37e796d37a3/BOC_Video_Games.png?branch=production"
+    },
+    {
+      "title": "The Easy Way to Dress Yourself Into a Better Mood",
+      "summary": "There’s a perfectly good occasion for pasta-print pants, and it’s called Tuesday. Wear them to work from home, haul the recycling to the curb, or enjoy a fine-dining experience starring home-cooked spaghetti. You’re all but guaranteed to smile when you look down. A whimsical pattern isn’t the only way to dress yourself into a better mood . On gray days in New York, Courtney Quinn figures somebody ought to bring the sunshine—and it might as well be her. So she pulls on a yellow coat, slips into yellow rain boots, an",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3d5a4bebb3e56dd/6b0dd0b5ede4c3369e6d37c7/OSC_Dopamine_Dress.png?branch=production"
+    },
+    {
+      "title": "Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy",
       "summary": "Nvidia CEO Jensen Huang on Tuesday said he did not believe that Megaspeed CEO Alice Huang, whom he has acknowledged having an affair with, was a Chinese spy, according to prepared testimony obtained by TIME. In a five-page statement, Huang also said that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, nor has Alice Huang’s company Megaspeed, which has been blacklisted by the Commerce Department following increasing scrutiny. “I do not believe that I eve",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00f12c3b501dba6/6b0ed7f69a20bcfa00900727/GettyImages-2307196565.jpg?branch=production"
     },
@@ -19,21 +34,6 @@
       "title": "Will Democrats Seek to Reform the Filibuster After Retaking the Senate? Divides Are Emerging in the Party",
       "summary": "Democrats ’ sweeping victories in the midterm elections have secured the party its largest Senate majority since 2009. But with their numbers still falling shy of the threshold required to avoid a legislative filibuster, the question of whether to move to reform the procedure is once again looming over Democratic lawmakers —and opening divisions between them. Beginning in January, Democrats are set to hold 56 seats in the upper chamber. That means that they will have the simple majority needed to approve nominees, ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt060472e29f67cd66/6b071b781b16e93ef118082e/GettyImages-2305951485.jpg?branch=production"
-    },
-    {
-      "title": "Is a Bidet Better Than Toilet Paper? Here’s What the Science Says",
-      "summary": "Bidets—devices or receptacles that clean your behind with a stream of water—have been around for hundreds of years. Napoleon reportedly loved his bidet so much he carried it with him when he traveled. Marie Antoinette is said to have had a red-trimmed bidet in her prison cell while awaiting the guillotine. Today, bidets remain popular in parts of Asia, Europe, the Middle East, and South America, and in recent years, a rising tide of bidet interest has swept across the U.S. too. Shortages of toilet paper in the U.S.",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8a5805ad49d3007f/6af38ef57ce30b8ca11eba49/GettyImages-2283784741.jpg?branch=production"
-    },
-    {
-      "title": "3 Takeaways From the House Panel Report on the JFK Assassination Files",
-      "summary": "A new House panel report recommended that Congress rebuke the CIA for its actions in relation to the 1963 assassination of President John F. Kennedy. The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released on Monday a 73-page report that summarizes the findings of its monthslong investigation of records related to JFK’s assassination that President Donald Trump ordered released in January 2025 . Since the order, 2,709 files totaling more than 90,000 pa",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9ff8c4581558f773/6b0e93c515881e46f40d8ee0/jfk-assassination.jpg?branch=production"
-    },
-    {
-      "title": "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
-      "summary": "Exiled former Prime Minister Sheikh Hasina ’s plan to return to Bangladesh has fuelled weeks of violent demonstrations that have killed at least six and left dozens more injured. Two people were killed in clashes between supporters of Hasina’s Awami League party and government supporters on Sunday. Earlier in November, two local leaders of groups affiliated with the ruling Bangladesh Nationalist Party were killed when Awami League activists allegedly attacked a procession, and another two people were killed during ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf311dca16457b566/6b0e907a64655912609982be/Awami_League_protest.jpg?branch=production"
     }
   ]
 }
