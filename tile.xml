@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6483db76570e3f0c17165112c10136b1146feeb5/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Orange County Strips John Wayne’s Name From Airport</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6457d29f78410ef0d80dccc7f1cc997b1cbff3a4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6483db76570e3f0c17165112c10136b1146feeb5/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Orange County Strips John Wayne’s Name From Airport</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">California officials have voted to strip the name of John Wayne from a local airport over what some claim to be the late actor’s racist legacy. Orange County’s Boar…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6457d29f78410ef0d80dccc7f1cc997b1cbff3a4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise.…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6483db76570e3f0c17165112c10136b1146feeb5/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Orange County Strips John Wayne’s Name From Airport</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">California officials have voted to strip the name of John Wayne from a local airport over what some claim to be the late actor’s racist legacy. Orange County’s Board of Supervisors voted 3-2 on Tuesday to restore the airport’s original name, Orange County Airport. Many had taken issue with racist comments the Hollywood actor made decades ago about Black people, Native Americans, and others. Nearly 12 million passengers transit through the airport every year. The fi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6457d29f78410ef0d80dccc7f1cc997b1cbff3a4/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise. Underneath, I’m still chased by the long shadow of the Hodgkin lymphoma I battled at age 25. Seven years have passed since finishing chemotherapy and radiation. I’m fortunate to be alive. Yet surviving is more than not dying, especially for young adults with their whole lives ahead of them. From spendin…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Orange County Strips Jo…</text>
+      <text hint-style="caption">The Aftermath of Young-…</text>
     </binding>
   </visual>
 </tile>
