@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6882ebbf83f515f08877c2bb107e57c51da0d77f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2bd9adbea1e9778d875c910fcf6b9dcc81af5abd/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6882ebbf83f515f08877c2bb107e57c51da0d77f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Supreme Court is set to hear arguments on Wednesday in a landmark case on the constitutionality of state and local bans on AR-15s and similar semiautomatic rifl…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2bd9adbea1e9778d875c910fcf6b9dcc81af5abd/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day aft…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6882ebbf83f515f08877c2bb107e57c51da0d77f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Supreme Court is set to hear arguments on Wednesday in a landmark case on the constitutionality of state and local bans on AR-15s and similar semiautomatic rifles. The arguments center on whether such bans violate the “right to keep and bear arms” under the Second Amendment. The Supreme Court is hearing arguments after it consolidated cases challenging such restrictions in Cook County, Illinois , which strengthened an existing ban in 2006, and in Connecticut , …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2bd9adbea1e9778d875c910fcf6b9dcc81af5abd/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day after the U.S. House of Representatives passed the legislation to compel the release of more files related to the late convicted sex offender Jeffrey Epstein . The bipartisan bill passed the House by an overwhelming majority of 419-4, with just four Republican lawmakers voting against the measure. It was an…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Supreme Court Takes On …</text>
+      <text hint-style="caption">The Four Republican Law…</text>
     </binding>
   </visual>
 </tile>
