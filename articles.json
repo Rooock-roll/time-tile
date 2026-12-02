@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-02T02:15:46.263542+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-02T02:31:01.070704+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
     "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
     "We Don’t Know How AI Systems Work. Mathematics Can Help",
     "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
-    "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
-    "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown"
+    "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species"
   ],
   "articles": [
+    {
+      "title": "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
+      "summary": "Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world's richest people, died on December 1, 2026. He was 96. Buffett was beloved for being a down-to-earth billionaire. At the time of his death, he lived in the same Omaha house he bought in 1958 for $31,500, drove the same car for years, and frequently warned his children they weren’t going to get a big inheritance since he didn’t want to spoil them. He donated generously to philanthropic efforts, pledging to give 99 percent of his ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaadc37391e227e26/6b0f77b494c0ac91384ac19d/GettyImages-73562040.jpg?branch=production"
+    },
     {
       "title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
       "summary": "Dangerous storms are battering Southern California , bringing significant, potentially life-threatening flooding to the area. The storms caused the Los Angeles division of the Weather Service to issue a rare alert for excessive rainfall—urging residents to take it seriously. “This is an extreme amount of water in a 24 hour period. Please do not listen to the social media trolls downplaying this storm,” the Weather Service wrote in a Monday forecast discussion. “This is a very serious storm. Impacts will be abundant",
@@ -29,11 +34,6 @@
       "title": "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
       "summary": "The world just got a little bit cuter—thanks to the doings at a lab in Dallas, Texas. Last year, scientists at the five-year-old company Colossal Biosciences announced that they had de-extincted the ancient dire wolf , using preserved DNA from dire wolf remains to rewrite the genome of a gray wolf donor cell, and using that to bring forth three pups with many key features of the lost species—including size, weight, muscle distribution, cold weather tolerance, and a snowy white coat. Today, the company announced tha",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt499d1764ea2bb006/6b0f1d1e4377b57a04438451/CLSL_DW_Ghost_1124-4.jpg?branch=production"
-    },
-    {
-      "title": "U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown",
-      "summary": "The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the population could shrink by more than 350,000 in 2026, marking the first annual decline since 1918, when World War I and the flu pandemic reversed growth. It adds that the U.S. could lose about 700,000 people a year by 2028. The drop has been fueled by the Trump Administration’s crackdown on both legal and illegal immigration, which led to a steep reductio",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt76bb7105cc41fc4d/6b0f288b1b16e9c1d5184403/AP25277804821334.jpg?branch=production"
     }
   ]
 }
