@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-02T11:31:02.864917+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-02T11:45:46.692073+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Orange County Strips John Wayne’s Name From Airport",
+    "The Aftermath of Young-Adult Cancer",
+    "What Happens When Women Have a Seat at the Table",
     "There Were So Many Versions of Michael Caine to Love",
-    "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies",
-    "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
-    "We Don’t Know How AI Systems Work. Mathematics Can Help",
-    "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?"
+    "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies"
   ],
   "articles": [
+    {
+      "title": "Orange County Strips John Wayne’s Name From Airport",
+      "summary": "California officials have voted to strip the name of John Wayne from a local airport over what some claim to be the late actor’s racist legacy. Orange County’s Board of Supervisors voted 3-2 on Tuesday to restore the airport’s original name, Orange County Airport. Many had taken issue with racist comments the Hollywood actor made decades ago about Black people, Native Americans, and others. Nearly 12 million passengers transit through the airport every year. The five-member board unanimously voted to change its nam",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltba47751ba9263e5f/6b0febebca3d8d55afd9c449/John_Wayne_statue.jpg?branch=production"
+    },
+    {
+      "title": "The Aftermath of Young-Adult Cancer",
+      "summary": "Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise. Underneath, I’m still chased by the long shadow of the Hodgkin lymphoma I battled at age 25. Seven years have passed since finishing chemotherapy and radiation. I’m fortunate to be alive. Yet surviving is more than not dying, especially for young adults with their whole lives ahead of them. From spending handsomely to treat post-traumatic stress disorde",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt75fbb0e584e90577/6b0f4b2d0378a679bd275fb1/young-adult-cancer.jpg?branch=production"
+    },
+    {
+      "title": "What Happens When Women Have a Seat at the Table",
+      "summary": "The 2026 midterm elections have given American women reason to celebrate. A record-breaking 17 women will serve as governors in 2027, and women will hold more seats in Congress than ever before. These victories matter immensely for young women, both in shaping policy and in expanding what they can imagine for themselves. But we shouldn't mistake these milestones for the finish line. As someone who works with young women leaders every day, I know that if we want to support the next generation, we have to seize this ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt691a365a9fbfcf33/6b0f95290378a62c422762d9/women-midterm-elections.jpg?branch=production"
+    },
     {
       "title": "There Were So Many Versions of Michael Caine to Love",
       "summary": "If only Michael Caine had been just one tidy, manageable Michael Caine. You could begin by namechecking his most important film roles and capping the list at maybe 4 or 5, instead of having to recognize that there are really 20 or more you ought to be talking about. If he hadn’t made countless TV-talk-show appearances over the decades, each one unfailingly entertaining, or written two memoirs, an advice book, a guide to acting, and a thriller, it wouldn’t break your brain to have to condense his career into a few i",
@@ -19,21 +34,6 @@
       "title": "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies",
       "summary": "Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world’s richest people, died on December 1, 2026. He was 96. Buffett was beloved for being a down-to-earth billionaire. At the time of his death, he lived in the same Omaha house he bought in 1958 for $31,500, drove the same car for years, and frequently warned his children they weren’t going to get a big inheritance since he didn’t want to spoil them. He donated generously to philanthropic efforts, pledging to give 99 percent of his ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaadc37391e227e26/6b0f77b494c0ac91384ac19d/GettyImages-73562040.jpg?branch=production"
-    },
-    {
-      "title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
-      "summary": "Dangerous storms are battering Southern California , bringing significant, potentially life-threatening flooding to the area. The storms caused the Los Angeles division of the Weather Service to issue a rare alert for excessive rainfall—urging residents to take it seriously. “This is an extreme amount of water in a 24 hour period. Please do not listen to the social media trolls downplaying this storm,” the Weather Service wrote in a Monday forecast discussion. “This is a very serious storm. Impacts will be abundant",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3e3a170197880ceb/6b0f35a89a20bcdb9f900cd7/la-flooding.jpg?branch=production"
-    },
-    {
-      "title": "We Don’t Know How AI Systems Work. Mathematics Can Help",
-      "summary": "AI development is, in many ways, a vast experiment. Researchers often learn what AI systems can do only after AI has done it. This experimentation comes with a trade-off: as systems grow more complex, our understanding struggles to keep pace. And what we cannot fully understand, we cannot fully predict, control, or prepare for. Experts both inside and outside of the top AI companies have been ringing the alarm for years that this paradigm is leading us to develop AI technologies that could soon outpace humans’ abil",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production"
-    },
-    {
-      "title": "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
-      "summary": "As Americans confront record—and still rising—levels of credit card debt, President Donald Trump has said he would work with Democrats to cap credit card interest rates. Trump, while speaking on Fox News last week, said “I would do it” when asked whether he would work with Democrats to place a one-year, 10% cap on interest rates. “These credit card companies have made a lot and the credit card fees that they charge … They’re getting too much,” he added. A report released last month by the Federal Reserve Bank of Ne",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad72075b8890a63/6b0f3ba694c0acd2ae4abf37/GettyImages-2306499008.jpg?branch=production"
     }
   ]
 }
