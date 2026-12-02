@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-02T13:01:26.986716+00:00",
+  "updated": "2026-12-02T13:15:44.923084+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Emmanuel Macron Defends His Legacy",
+    "Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case",
+    "How to (Politely) Get Your Guests to Leave Your House",
     "Orange County Strips John Wayne’s Name From Airport",
-    "The Aftermath of Young-Adult Cancer",
-    "What Happens When Women Have a Seat at the Table",
-    "There Were So Many Versions of Michael Caine to Love",
-    "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies"
+    "The Aftermath of Young-Adult Cancer"
   ],
   "articles": [
+    {
+      "title": "Emmanuel Macron Defends His Legacy",
+      "summary": "At nightfall, the Elysée Palace, France’s sumptuous equivalent of the White House, takes on an otherworldly hue. The gilded cherubs and ornate moldings, adorned with the seal of onetime occupant Napoleon, glint in the evening light as the sweeping gardens fade into blackness. It is the kind of serene splendor that would inspire wistful self-reflection in many people. President Emmanuel Macron is not like many people, however, and wistful self-reflection was not in abundance during the hours that TIME spent in the p",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3499280974dcb66f/6b0f28f0e196fd0c09dc7dba/TIM261228-Macron-Cover-FINAL.jpg?branch=production"
+    },
+    {
+      "title": "Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case",
+      "summary": "The Supreme Court is set to hear arguments on Wednesday in a landmark case on the constitutionality of state and local bans on AR-15s and similar semiautomatic rifles. The arguments center on whether such bans violate the “right to keep and bear arms” under the Second Amendment. The Supreme Court is hearing arguments after it consolidated cases challenging such restrictions in Cook County, Illinois , which strengthened an existing ban in 2006, and in Connecticut , which expanded its prohibitions after the massacre ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt39e284e59088bdae/6b1005597052788e33b4006f/ar-15.jpg?branch=production"
+    },
+    {
+      "title": "How to (Politely) Get Your Guests to Leave Your House",
+      "summary": "Michelle Durpetti’s grandmother used to set out little presents for her dinner guests that were intentionally close to the exit. Around the holidays, there might be cookies on the table by the front door. You picked yours up on the way out. “It’s almost like a bribe,” says Durpetti, a wedding planner and managing partner of Gene & Georgetti, her family’s Chicago restaurant. These days, she puts her own spin on the tradition with little evil-eye keychains. “Take these positive vibes on your way home,” she cheerfully",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltdd1064d725c8332a/6b0f49b71b16e96227184556/T2T_Leaving_House.png?branch=production"
+    },
     {
       "title": "Orange County Strips John Wayne’s Name From Airport",
       "summary": "California officials have voted to strip the name of John Wayne from a local airport over what some claim to be the late actor’s racist legacy. Orange County’s Board of Supervisors voted 3-2 on Tuesday to restore the airport’s original name, Orange County Airport. Many had taken issue with racist comments the Hollywood actor made decades ago about Black people, Native Americans, and others. Nearly 12 million passengers transit through the airport every year. The five-member board unanimously voted to change its nam",
@@ -19,21 +34,6 @@
       "title": "The Aftermath of Young-Adult Cancer",
       "summary": "Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise. Underneath, I’m still chased by the long shadow of the Hodgkin lymphoma I battled at age 25. Seven years have passed since finishing chemotherapy and radiation. I’m fortunate to be alive. Yet surviving is more than not dying, especially for young adults with their whole lives ahead of them. From spending handsomely to treat post-traumatic stress disorde",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt75fbb0e584e90577/6b0f4b2d0378a679bd275fb1/young-adult-cancer.jpg?branch=production"
-    },
-    {
-      "title": "What Happens When Women Have a Seat at the Table",
-      "summary": "The 2026 midterm elections have given American women reason to celebrate. A record-breaking 17 women will serve as governors in 2027, and women will hold more seats in Congress than ever before. These victories matter immensely for young women, both in shaping policy and in expanding what they can imagine for themselves. But we shouldn't mistake these milestones for the finish line. As someone who works with young women leaders every day, I know that if we want to support the next generation, we have to seize this ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt691a365a9fbfcf33/6b0f95290378a62c422762d9/women-midterm-elections.jpg?branch=production"
-    },
-    {
-      "title": "There Were So Many Versions of Michael Caine to Love",
-      "summary": "If only Michael Caine had been just one tidy, manageable Michael Caine. You could begin by namechecking his most important film roles and capping the list at maybe 4 or 5, instead of having to recognize that there are really 20 or more you ought to be talking about. If he hadn’t made countless TV-talk-show appearances over the decades, each one unfailingly entertaining, or written two memoirs, an advice book, a guide to acting, and a thriller, it wouldn’t break your brain to have to condense his career into a few i",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e5b714148b4c106/6b0f7f0c7031a78ea7eca786/GettyImages-874987786.jpg?branch=production"
-    },
-    {
-      "title": "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies",
-      "summary": "Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world’s richest people, died on December 1, 2026. He was 96. Buffett was beloved for being a down-to-earth billionaire. At the time of his death, he lived in the same Omaha house he bought in 1958 for $31,500, drove the same car for years, and frequently warned his children they weren’t going to get a big inheritance since he didn’t want to spoil them. He donated generously to philanthropic efforts, pledging to give 99 percent of his ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaadc37391e227e26/6b0f77b494c0ac91384ac19d/GettyImages-73562040.jpg?branch=production"
     }
   ]
 }
