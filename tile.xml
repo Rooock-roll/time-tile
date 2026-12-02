@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ef44f5d3e323f56ddfbe3c82bc8e29eb37069af/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e358e32689c03e0b1bbe6481491d535d2027eab7/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ef44f5d3e323f56ddfbe3c82bc8e29eb37069af/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e358e32689c03e0b1bbe6481491d535d2027eab7/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise.…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ef44f5d3e323f56ddfbe3c82bc8e29eb37069af/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e358e32689c03e0b1bbe6481491d535d2027eab7/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise. Underneath, I’m still chased by the long shadow of the Hodgkin lymphoma I battled at age 25. Seven years have passed since finishing chemotherapy and radiation. I’m fortunate to be alive. Yet surviving is more than not dying, especially for young adults with their whole lives ahead of them. From spendin…</text>
     </binding>
