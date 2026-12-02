@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@921b6d666dc15dda4f4697384fcd1f347b0e17b0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d23cce773a55adc9d0e02107041cede543a67f1c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best TV Shows of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@921b6d666dc15dda4f4697384fcd1f347b0e17b0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d23cce773a55adc9d0e02107041cede543a67f1c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best TV Shows of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It has, somehow, been eight years since I filed my first annual list of the year’s best shows as TIME’s TV critic. That was in 2018, when many of the streaming plat…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@921b6d666dc15dda4f4697384fcd1f347b0e17b0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d23cce773a55adc9d0e02107041cede543a67f1c/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best TV Shows of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It has, somehow, been eight years since I filed my first annual list of the year’s best shows as TIME’s TV critic. That was in 2018, when many of the streaming platforms we have now had yet to launch and Netflix’s strategy of firehosing subscribers with original content to secure its dominance still looked like an expensive gamble. Every year since, at least one Netflix title, but usually two or more, has ranked among my 10 favorites—until now. While best-of lists …</text>
     </binding>
