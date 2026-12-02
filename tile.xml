@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0bf47fbb4e68ea80611f91bc8a6f90e2d4f211f/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0da1a2fbe5c9012790d0d8a58ecca4dbe6aa27ab/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0bf47fbb4e68ea80611f91bc8a6f90e2d4f211f/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise.…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0da1a2fbe5c9012790d0d8a58ecca4dbe6aa27ab/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At nightfall, the Elysée Palace, France’s sumptuous equivalent of the White House, takes on an otherworldly hue. The gilded cherubs and ornate moldings, adorned wit…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0bf47fbb4e68ea80611f91bc8a6f90e2d4f211f/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Aftermath of Young-Adult Cancer</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Look at me, and you may see a carefree 32-year-old woman—some fine lines around the eyes, a penchant for millennial neutrals and matcha lattes. But it’s a disguise. Underneath, I’m still chased by the long shadow of the Hodgkin lymphoma I battled at age 25. Seven years have passed since finishing chemotherapy and radiation. I’m fortunate to be alive. Yet surviving is more than not dying, especially for young adults with their whole lives ahead of them. From spendin…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0da1a2fbe5c9012790d0d8a58ecca4dbe6aa27ab/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At nightfall, the Elysée Palace, France’s sumptuous equivalent of the White House, takes on an otherworldly hue. The gilded cherubs and ornate moldings, adorned with the seal of onetime occupant Napoleon, glint in the evening light as the sweeping gardens fade into blackness. It is the kind of serene splendor that would inspire wistful self-reflection in many people. President Emmanuel Macron is not like many people, however, and wistful self-reflection was not in …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Aftermath of Young-…</text>
+      <text hint-style="caption">Emmanuel Macron Defends…</text>
     </binding>
   </visual>
 </tile>
