@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39bfce2742437a83797f118823e766d0b945cd67/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9c8dc71e4db106cfabc419e430901f2e113ed797/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Warren Buffett, ‘The Rock Star of Capitalism,’ Dies</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39bfce2742437a83797f118823e766d0b945cd67/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9c8dc71e4db106cfabc419e430901f2e113ed797/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Warren Buffett, ‘The Rock Star of Capitalism,’ Dies</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world’s richest people, died on December 1, 2026. He was 96. Buffett was beloved f…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39bfce2742437a83797f118823e766d0b945cd67/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9c8dc71e4db106cfabc419e430901f2e113ed797/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Warren Buffett, ‘The Rock Star of Capitalism,’ Dies</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world’s richest people, died on December 1, 2026. He was 96. Buffett was beloved for being a down-to-earth billionaire. At the time of his death, he lived in the same Omaha house he bought in 1958 for $31,500, drove the same car for years, and frequently warned his children they weren’t going to get a big inheritance since he didn’t want to spoil them. He donated generously to philant…</text>
     </binding>
