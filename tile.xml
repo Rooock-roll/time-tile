@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb552dcd8adc13855899fe2652ccf81c94a5f6f/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c3375fb22979a63bb5d1fd6cbdb3e3e01d6461/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to (Politely) Get Your Guests to Leave Your House</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb552dcd8adc13855899fe2652ccf81c94a5f6f/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c3375fb22979a63bb5d1fd6cbdb3e3e01d6461/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to (Politely) Get Your Guests to Leave Your House</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Michelle Durpetti’s grandmother used to set out little presents for her dinner guests that were intentionally close to the exit. Around the holidays, there might be…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb552dcd8adc13855899fe2652ccf81c94a5f6f/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a3c3375fb22979a63bb5d1fd6cbdb3e3e01d6461/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to (Politely) Get Your Guests to Leave Your House</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Michelle Durpetti’s grandmother used to set out little presents for her dinner guests that were intentionally close to the exit. Around the holidays, there might be cookies on the table by the front door. You picked yours up on the way out. “It’s almost like a bribe,” says Durpetti, a wedding planner and managing partner of Gene &amp; Georgetti, her family’s Chicago restaurant. These days, she puts her own spin on the tradition with little evil-eye keychains. “Take the…</text>
     </binding>
