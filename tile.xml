@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e373fdd1762230c3499fbd05b111362cee9b4123/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">GLP-1s May Help Keep Breast Cancer from Coming Back</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02d98d0c9706e7a2b51d270ad43e5923db9dd802/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best TV Shows of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e373fdd1762230c3499fbd05b111362cee9b4123/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">GLP-1s May Help Keep Breast Cancer from Coming Back</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As researchers continue to learn more about how GLP-1 medications affect a range of health conditions beyond weight , a new study explores how the drugs might affec…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02d98d0c9706e7a2b51d270ad43e5923db9dd802/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best TV Shows of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It has, somehow, been eight years since I filed my first annual list of the year’s best shows as TIME’s TV critic. That was in 2018, when many of the streaming plat…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e373fdd1762230c3499fbd05b111362cee9b4123/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">GLP-1s May Help Keep Breast Cancer from Coming Back</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As researchers continue to learn more about how GLP-1 medications affect a range of health conditions beyond weight , a new study explores how the drugs might affect survivors of breast cancer. Researchers led by Dr. Morgan Grams, professor of medicine at NYU Langone Health, used data from several dozen trials involving survivors of breast cancer that had not spread who were also overweight or obese. In a study published Nov. 30 in the Journal of the American Colle…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@02d98d0c9706e7a2b51d270ad43e5923db9dd802/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best TV Shows of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It has, somehow, been eight years since I filed my first annual list of the year’s best shows as TIME’s TV critic. That was in 2018, when many of the streaming platforms we have now had yet to launch and Netflix’s strategy of firehosing subscribers with original content to secure its dominance still looked like an expensive gamble. Every year since, at least one Netflix title, but usually two or more, has ranked among my 10 favorites—until now. While best-of lists …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">GLP-1s May Help Keep Br…</text>
+      <text hint-style="caption">The 10 Best TV Shows of…</text>
     </binding>
   </visual>
 </tile>
