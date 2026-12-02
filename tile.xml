@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0639383486f09a0851d8d2f92f9debb4bf58b82f/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5e3f1061cf170820e12c18b12c18eae5c9e2ed61/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">There Were So Many Versions of Michael Caine to Love</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0639383486f09a0851d8d2f92f9debb4bf58b82f/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5e3f1061cf170820e12c18b12c18eae5c9e2ed61/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">There Were So Many Versions of Michael Caine to Love</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If only Michael Caine had been just one tidy, manageable Michael Caine. You could begin by namechecking his most important film roles and capping the list at maybe …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0639383486f09a0851d8d2f92f9debb4bf58b82f/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5e3f1061cf170820e12c18b12c18eae5c9e2ed61/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">There Were So Many Versions of Michael Caine to Love</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If only Michael Caine had been just one tidy, manageable Michael Caine. You could begin by namechecking his most important film roles and capping the list at maybe 4 or 5, instead of having to recognize that there are really 20 or more you ought to be talking about. If he hadn’t made countless TV-talk-show appearances over the decades, each one unfailingly entertaining, or written two memoirs, an advice book, a guide to acting, and a thriller, it wouldn’t break you…</text>
     </binding>
