@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-02T03:01:16.163869+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-02T03:15:45.986348+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "There Were So Many Versions of Michael Caine to Love",
     "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
     "How Climate Change and El Niño Are Making the Southern California Flooding More Intense",
     "We Don’t Know How AI Systems Work. Mathematics Can Help",
-    "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
-    "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species"
+    "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?"
   ],
   "articles": [
+    {
+      "title": "There Were So Many Versions of Michael Caine to Love",
+      "summary": "If only Michael Caine had been just one tidy, manageable Michael Caine. You could begin by namechecking his most important film roles and capping the list at maybe 4 or 5, instead of having to recognize that there are really 20 or more you ought to be talking about. If he hadn’t made countless TV-talk-show appearances over the decades, each one unfailingly entertaining, or written two memoirs, an advice book, a guide to acting, and a thriller, it wouldn’t break your brain to have to condense his career into a few i",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e5b714148b4c106/6b0f7f0c7031a78ea7eca786/GettyImages-874987786.jpg?branch=production"
+    },
     {
       "title": "Warren Buffett, 'The Rock Star of Capitalism,' Dies",
       "summary": "Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world's richest people, died on December 1, 2026. He was 96. Buffett was beloved for being a down-to-earth billionaire. At the time of his death, he lived in the same Omaha house he bought in 1958 for $31,500, drove the same car for years, and frequently warned his children they weren’t going to get a big inheritance since he didn’t want to spoil them. He donated generously to philanthropic efforts, pledging to give 99 percent of his ",
@@ -29,11 +34,6 @@
       "title": "Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?",
       "summary": "As Americans confront record—and still rising—levels of credit card debt, President Donald Trump has said he would work with Democrats to cap credit card interest rates. Trump, while speaking on Fox News last week, said “I would do it” when asked whether he would work with Democrats to place a one-year, 10% cap on interest rates. “These credit card companies have made a lot and the credit card fees that they charge … They’re getting too much,” he added. A report released last month by the Federal Reserve Bank of Ne",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad72075b8890a63/6b0f3ba694c0acd2ae4abf37/GettyImages-2306499008.jpg?branch=production"
-    },
-    {
-      "title": "Two New Dire Wolf Puppies Boost Colossal Biosciences' Quest to Bring Back the Species",
-      "summary": "The world just got a little bit cuter—thanks to the doings at a lab in Dallas, Texas. Last year, scientists at the five-year-old company Colossal Biosciences announced that they had de-extincted the ancient dire wolf , using preserved DNA from dire wolf remains to rewrite the genome of a gray wolf donor cell, and using that to bring forth three pups with many key features of the lost species—including size, weight, muscle distribution, cold weather tolerance, and a snowy white coat. Today, the company announced tha",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt499d1764ea2bb006/6b0f1d1e4377b57a04438451/CLSL_DW_Ghost_1124-4.jpg?branch=production"
     }
   ]
 }
