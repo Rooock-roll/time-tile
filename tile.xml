@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccdb38b94714766bc574d354c549dc5e5b94677f/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f55d0e59230fe3864e8e12a370b9f2f4ed12d5c/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccdb38b94714766bc574d354c549dc5e5b94677f/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f55d0e59230fe3864e8e12a370b9f2f4ed12d5c/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As Americans confront record—and still rising—levels of credit card debt, President Donald Trump has said he would work with Democrats to cap credit card interest r…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccdb38b94714766bc574d354c549dc5e5b94677f/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f55d0e59230fe3864e8e12a370b9f2f4ed12d5c/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Says He Would Work With Democrats to Cap Credit Card Interest Rates. What Could That Mean for Ballooning Debt?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As Americans confront record—and still rising—levels of credit card debt, President Donald Trump has said he would work with Democrats to cap credit card interest rates. Trump, while speaking on Fox News last week, said “I would do it” when asked whether he would work with Democrats to place a one-year, 10% cap on interest rates. “These credit card companies have made a lot and the credit card fees that they charge … They’re getting too much,” he added. A report re…</text>
     </binding>
