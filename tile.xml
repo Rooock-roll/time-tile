@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bbf51031376758f5740bb374ff6701403813ae59/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@58e2dd6c1205c6ecc57e548b2ffb655029750294/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Climate Change and El Niño Are Making the Southern California Flooding More Intense</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bbf51031376758f5740bb374ff6701403813ae59/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@58e2dd6c1205c6ecc57e548b2ffb655029750294/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Climate Change and El Niño Are Making the Southern California Flooding More Intense</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Dangerous storms are battering Southern California , bringing significant, potentially life-threatening flooding to the area. The storms caused the Los Angeles divi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bbf51031376758f5740bb374ff6701403813ae59/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">U.S. Population Set for Historic Decline Due to Trump's Immigration Crackdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. population is set to decline for the first time in more than a century, according to new analysis from the Brookings Institution. The report projects the population could shrink by more than 350,000 in 2026, marking the first annual decline since 1918, when World War I and the flu pandemic reversed growth. It adds that the U.S. could lose about 700,000 people a year by 2028. The drop has been fueled by the Trump Administration’s crackdown on both legal and…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@58e2dd6c1205c6ecc57e548b2ffb655029750294/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Climate Change and El Niño Are Making the Southern California Flooding More Intense</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Dangerous storms are battering Southern California , bringing significant, potentially life-threatening flooding to the area. The storms caused the Los Angeles division of the Weather Service to issue a rare alert for excessive rainfall—urging residents to take it seriously. “This is an extreme amount of water in a 24 hour period. Please do not listen to the social media trolls downplaying this storm,” the Weather Service wrote in a Monday forecast discussion. “Thi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">U.S. Population Set for…</text>
+      <text hint-style="caption">How Climate Change and …</text>
     </binding>
   </visual>
 </tile>
