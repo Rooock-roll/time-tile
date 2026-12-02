@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0e9ee4f394442c8221705f9be9b30fcb1d8bb035/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb8ca6c968f71560b3e68cc8bd55a24b5a3f43fd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0e9ee4f394442c8221705f9be9b30fcb1d8bb035/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At nightfall, the Elysée Palace, France’s sumptuous equivalent of the White House, takes on an otherworldly hue. The gilded cherubs and ornate moldings, adorned wit…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb8ca6c968f71560b3e68cc8bd55a24b5a3f43fd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Supreme Court is set to hear arguments on Wednesday in a landmark case on the constitutionality of state and local bans on AR-15s and similar semiautomatic rifl…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0e9ee4f394442c8221705f9be9b30fcb1d8bb035/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Emmanuel Macron Defends His Legacy</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At nightfall, the Elysée Palace, France’s sumptuous equivalent of the White House, takes on an otherworldly hue. The gilded cherubs and ornate moldings, adorned with the seal of onetime occupant Napoleon, glint in the evening light as the sweeping gardens fade into blackness. It is the kind of serene splendor that would inspire wistful self-reflection in many people. President Emmanuel Macron is not like many people, however, and wistful self-reflection was not in …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fb8ca6c968f71560b3e68cc8bd55a24b5a3f43fd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Supreme Court is set to hear arguments on Wednesday in a landmark case on the constitutionality of state and local bans on AR-15s and similar semiautomatic rifles. The arguments center on whether such bans violate the “right to keep and bear arms” under the Second Amendment. The Supreme Court is hearing arguments after it consolidated cases challenging such restrictions in Cook County, Illinois , which strengthened an existing ban in 2006, and in Connecticut , …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Emmanuel Macron Defends…</text>
+      <text hint-style="caption">Supreme Court Takes On …</text>
     </binding>
   </visual>
 </tile>
