@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-03T11:02:19.307314+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-03T11:16:14.345924+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
-    "Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic",
-    "What’s in the New Epstein Files Bill Congress Just Passed?",
-    "Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?",
-    "The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files",
-    "Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart"
+    "The Holiday Season Has Lost Its Sense of Time",
+    "AI Is in the Classroom. Privacy Rules Should Be Too",
+    "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
+    "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
+    "Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic"
   ],
   "articles": [
+    {
+      "title": "The Holiday Season Has Lost Its Sense of Time",
+      "summary": "In late October, my local grocery store displayed Halloween candy, stuffing mix, and snowflake wrapping paper clustered together, a display announcing that the holidays were upon us, and on sale. “It gets earlier every year,” a man beside me at the end of the aisle muttered. His sentiment isn’t uncommon. This year, a family friend wearily observed that there had been so many Halloween celebrations that her kids were burnt out by the time actual trick-or-treating rolled around; another noted that their apartment bui",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8c9124fcfed89a80/6b107765b6aad20dfbc913cd/nutcracker-holidays-sense-of-time.jpg?branch=production"
+    },
+    {
+      "title": "AI Is in the Classroom. Privacy Rules Should Be Too",
+      "summary": "Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize instruction and cut down on paperwork. Administrators tap it to help with scheduling. English language learners use it as a reinforcement to practice their communication skills. However, AI is also often misused in schools. Students routinely use AI to cheat and offload critical thinking , to say nothing of poisonous “relationships” with chatbots that can p",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a8c5e139714ac89/6b10f72f646559f6ef99a36a/AI-Classroom-Privacy.jpg?branch=production"
+    },
+    {
+      "title": "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
+      "summary": "Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The New York Times , citing U.S. officials, reported on Wednesday that U.S. forces have sustained more damage in fighting around the strait than the Pentagon has made public. Nearly every other day for the past 10 days, the U.S. has carried out strikes on Iranian air defense missile sites and cruise missile launch sites along the Strait of Hormuz, the officia",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
+      "summary": "Nvidia CEO Jensen Huang appears prepared to largely repeat what he told lawmakers on two House committees Tuesday when he faces questioning from U.S. Senators on the Banking Committee on Thursday. Unlike Tuesday’s closed-door hearing, which lasted over 11 hours, with the House’s Foreign Affairs Committee and Select Committee on China, Thursday’s testimony that begins at 10 a.m. ET is set to be televised for the public. The full transcript of Huang’s testimony before the House committees has not yet been released, b",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt286a633ac6ff95b8/6b113c61d2065db207e193ee/jensen-huang.jpg?branch=production"
+    },
     {
       "title": "Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic",
       "summary": "Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need another miniseries when the 1995 BBC version—the one with Colin Firth in the wet shirt —had already come so close to perfection? When Joe Wright’s 2005 film had condensed some 400 pages of humor, resentment, and longing into two hours so emotionally potent, they might leave you gasping? When every year since then has brought at least one different take on",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt02229d57d436cfc1/6b106fe9ca3d8d7eead9cb33/P&P_Episodic_Image_39.jpg?branch=production"
-    },
-    {
-      "title": "What’s in the New Epstein Files Bill Congress Just Passed?",
-      "summary": "Congress has passed a bill that could pave the way for the additional release of files related to the late convicted sex-offender Jeffrey Epstein , as well as legal action against the federal government over its handling of the documents. The Epstein Files Transparency Act II passed the House on Tuesday in an overwhelming bipartisan vote of 419-4 before winning unanimous approval in the Senate on Wednesday. After clearing the upper chamber, the measure is now headed to President Donald Trump’s desk. Read More : The",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-2307349227.jpg?branch=production"
-    },
-    {
-      "title": "Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?",
-      "summary": "Democrats are vowing to ban individual stock trading and restrict prediction market betting among federal lawmakers and officials as they prepare to retake control of Congress amid heightened scrutiny on the issue following a series of controversies. House Minority Leader Hakeem Jeffries of New York—who is poised to become House Speaker after Democrats nominated him —has stated he plans to act \"very early\" after the next Congress begins in January to bar lawmakers from trading stocks. “So, well, listen, we’ve got t",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaf18c6458f29649d/6b1077040378a6082c277318/GettyImages-2302800054.jpg?branch=production"
-    },
-    {
-      "title": "The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files",
-      "summary": "The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day after the U.S. House of Representatives passed the legislation to compel the release of more files related to the late convicted sex offender Jeffrey Epstein . The bipartisan bill passed the House by an overwhelming majority of 419-4, with just four Republican lawmakers voting against the measure. It was another striking example of nearly every member of Co",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb9f01d95844b6159/6b105172705278bc79b40513/GettyImages-1258641894.jpg?branch=production"
-    },
-    {
-      "title": "Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart",
-      "summary": "Hollywood's longest-tenured studio boss talks about box office successes, major changes reshaping the film industry, and more.",
-      "image": "https://cdn.jwplayer.com/manifests/q3Qn9dHm.m3u8"
     }
   ]
 }
