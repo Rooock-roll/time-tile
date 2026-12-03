@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4dcdc3f840a5a5efa5e183831d75d1ae624c9c52/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d081305fe843e19158daa132781c5cf8cec1f9fd/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4dcdc3f840a5a5efa5e183831d75d1ae624c9c52/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d081305fe843e19158daa132781c5cf8cec1f9fd/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Hollywood's longest-tenured studio boss talks about box office successes, major changes reshaping the film industry, and more.</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4dcdc3f840a5a5efa5e183831d75d1ae624c9c52/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d081305fe843e19158daa132781c5cf8cec1f9fd/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Hollywood's longest-tenured studio boss talks about box office successes, major changes reshaping the film industry, and more.</text>
     </binding>
