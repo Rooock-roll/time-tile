@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ffd6585e683a39067aa362891d9a5c4b3de960/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@115cd6187c303416ba5af27a56ed85f85115af75/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ffd6585e683a39067aa362891d9a5c4b3de960/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@115cd6187c303416ba5af27a56ed85f85115af75/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day aft…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ffd6585e683a39067aa362891d9a5c4b3de960/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@115cd6187c303416ba5af27a56ed85f85115af75/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day after the U.S. House of Representatives passed the legislation to compel the release of more files related to the late convicted sex offender Jeffrey Epstein . The bipartisan bill passed the House by an overwhelming majority of 419-4, with just four Republican lawmakers voting against the measure. It was an…</text>
     </binding>
