@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819e819e38f6c47a6d8639a20fcc61cd50fab0c1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ef40edcf84ac904ab9d3654f05b5cf3be5a1319f/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819e819e38f6c47a6d8639a20fcc61cd50fab0c1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ef40edcf84ac904ab9d3654f05b5cf3be5a1319f/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819e819e38f6c47a6d8639a20fcc61cd50fab0c1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ef40edcf84ac904ab9d3654f05b5cf3be5a1319f/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need another miniseries when the 1995 BBC version—the one with Colin Firth in the wet shirt —had already come so close to perfection? When Joe Wright’s 2005 film had condensed some 400 pages of humor, resentment, and longing into two hours so emotionally potent, they might leave you gasping? When every year si…</text>
     </binding>
