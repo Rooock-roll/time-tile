@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c030fa7377558ffa86b05a76ecd8d7640691b69f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1ff51653f5c9e7bce0cbb0a467afa3fdac26a29/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c030fa7377558ffa86b05a76ecd8d7640691b69f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day aft…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1ff51653f5c9e7bce0cbb0a467afa3fdac26a29/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c030fa7377558ffa86b05a76ecd8d7640691b69f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Senate on Wednesday unanimously approved the Epstein Files Transparency Act II, sending it to President Donald Trump's desk for signing. The vote came a day after the U.S. House of Representatives passed the legislation to compel the release of more files related to the late convicted sex offender Jeffrey Epstein . The bipartisan bill passed the House by an overwhelming majority of 419-4, with just four Republican lawmakers voting against the measure. It was an…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1ff51653f5c9e7bce0cbb0a467afa3fdac26a29/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need another miniseries when the 1995 BBC version—the one with Colin Firth in the wet shirt —had already come so close to perfection? When Joe Wright’s 2005 film had condensed some 400 pages of humor, resentment, and longing into two hours so emotionally potent, they might leave you gasping? When every year si…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Four Republican Law…</text>
+      <text hint-style="caption">Netflix’s Charming Prid…</text>
     </binding>
   </visual>
 </tile>

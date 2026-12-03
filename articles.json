@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-03T08:31:34.521131+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-03T08:46:43.090137+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic",
     "What’s in the New Epstein Files Bill Congress Just Passed?",
     "Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?",
     "The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files",
-    "Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart",
-    "GLP-1s May Help Keep Breast Cancer from Coming Back"
+    "Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart"
   ],
   "articles": [
+    {
+      "title": "Netflix’s Charming Pride and Prejudice Gently Expands the World of Austen’s Classic",
+      "summary": "Like most literate human beings, I love Pride and Prejudice . Which is probably why the announcement of Netflix’s new adaptation filled me with dread. Did we need another miniseries when the 1995 BBC version—the one with Colin Firth in the wet shirt —had already come so close to perfection? When Joe Wright’s 2005 film had condensed some 400 pages of humor, resentment, and longing into two hours so emotionally potent, they might leave you gasping? When every year since then has brought at least one different take on",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt02229d57d436cfc1/6b106fe9ca3d8d7eead9cb33/P&P_Episodic_Image_39.jpg?branch=production"
+    },
     {
       "title": "What’s in the New Epstein Files Bill Congress Just Passed?",
       "summary": "Congress has passed a bill that could pave the way for the additional release of files related to the late convicted sex-offender Jeffrey Epstein , as well as legal action against the federal government over its handling of the documents. The Epstein Files Transparency Act II passed the House on Tuesday in an overwhelming bipartisan vote of 419-4 before winning unanimous approval in the Senate on Wednesday. After clearing the upper chamber, the measure is now headed to President Donald Trump’s desk. Read More : The",
@@ -29,11 +34,6 @@
       "title": "Sony’s Tom Rothman Says AI Will Never Be Funnier Than Kevin Hart",
       "summary": "Hollywood's longest-tenured studio boss talks about box office successes, major changes reshaping the film industry, and more.",
       "image": "https://cdn.jwplayer.com/manifests/q3Qn9dHm.m3u8"
-    },
-    {
-      "title": "GLP-1s May Help Keep Breast Cancer from Coming Back",
-      "summary": "As researchers continue to learn more about how GLP-1 medications affect a range of health conditions beyond weight , a new study explores how the drugs might affect survivors of breast cancer. Researchers led by Dr. Morgan Grams, professor of medicine at NYU Langone Health, used data from several dozen trials involving survivors of breast cancer that had not spread who were also overweight or obese. In a study published Nov. 30 in the Journal of the American College of Cardiology , they analyzed women in the studi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3e2ffa6b6b67b42f/6b0eeb52e196fd34bcdc7a15/GettyImages-2152538999.jpg?branch=production"
     }
   ]
 }
