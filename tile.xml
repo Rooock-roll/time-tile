@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3fb2d5c89eb9a00f181ca45660938ca87557282c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d26e315d43f65b40de6c0e4b7323647e7f877bc4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3fb2d5c89eb9a00f181ca45660938ca87557282c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d26e315d43f65b40de6c0e4b7323647e7f877bc4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democrats are vowing to ban individual stock trading and restrict prediction market betting among federal lawmakers and officials as they prepare to retake control …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3fb2d5c89eb9a00f181ca45660938ca87557282c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d26e315d43f65b40de6c0e4b7323647e7f877bc4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Are Pledging to Crack Down on Trading in Washington. How Far Could Bans Go?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democrats are vowing to ban individual stock trading and restrict prediction market betting among federal lawmakers and officials as they prepare to retake control of Congress amid heightened scrutiny on the issue following a series of controversies. House Minority Leader Hakeem Jeffries of New York—who is poised to become House Speaker after Democrats nominated him —has stated he plans to act &quot;very early&quot; after the next Congress begins in January to bar lawmakers …</text>
     </binding>
