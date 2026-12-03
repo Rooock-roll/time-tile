@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a6f8ae72c9651c7897d60dbf386527e41f29201/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c2692cdde8954038b5d21479c687a4106405fd7/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a6f8ae72c9651c7897d60dbf386527e41f29201/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surroundi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c2692cdde8954038b5d21479c687a4106405fd7/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying someth…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5a6f8ae72c9651c7897d60dbf386527e41f29201/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. The televised hearing comes two days after Huang sat through an 11-hour closed-door hearing by the House Foreign Affairs Committee, and …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c2692cdde8954038b5d21479c687a4106405fd7/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Movies of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie t…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Highlights From Nvidia …</text>
+      <text hint-style="caption">The 10 Best Movies of 2…</text>
     </binding>
   </visual>
 </tile>
