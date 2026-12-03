@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-03T21:15:46.019833+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-03T21:31:02.478250+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Donald Trump Could Save Baseball",
+    "How La Bola Negra Became a Global Sensation",
+    "What to Know About the Growing AI Encryption Threat",
     "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
-    "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
-    "The 10 Best Movies of 2026",
-    "What a Coronary Artery Calcium Scan Can Tell You About Your Heart",
-    "The Holiday Season Has Lost Its Sense of Time"
+    "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress"
   ],
   "articles": [
+    {
+      "title": "Donald Trump Could Save Baseball",
+      "summary": "If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence and fighting a World Cup red card i n his second, ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6951c7fda8ca8239/6b11d072ca3d8d111fd9fdff/GettyImages-2307869556.jpg?branch=production"
+    },
+    {
+      "title": "How La Bola Negra Became a Global Sensation",
+      "summary": "Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier Calvo, the generation-spanning gay epic has become a global sensation. The film premiered in May at the Cannes Film Festival to rapturous response and earned a Best Director award, before picking up several other accolades at festivals across the world, including the People’s Choice at TIFF, and audience prizes in London, San Sebastián, Busan, Sydney and",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7fbe8c3cc2839577/6b11b20b0378a6c4ae279ed9/LBN_20250919_048_juliacarballada_R.jpg?branch=production"
+    },
+    {
+      "title": "What to Know About the Growing AI Encryption Threat",
+      "summary": "Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and private companies to vastly strengthen their cyber defenses due to ongoing advances in AI. Shortly afterward, eight of the biggest tech companies, including Anthropic, Microsoft, Google, Apple and OpenAI, released a joint statement —a rarity in today’s competitive landscape—supporting the call to action and emphasizing its urgency. In response, fears spread on",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt699fcf4c1b42ec5c/6b11a18a8bad4fccee0f2387/GettyImages-525591674.jpg?branch=production"
+    },
     {
       "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
       "summary": "President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the President has asked people close to him for the names of f",
@@ -17,23 +32,8 @@
     },
     {
       "title": "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
-      "summary": "Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. The televised hearing comes two days after Huang sat through an 11-hour closed-door hearing by the House Foreign Affairs Committee, and a day after Nvidia’s General Counsel Tim Teter also",
-      "image": "https://cdn.jwplayer.com/live/events/JC8i9yqL.m3u8"
-    },
-    {
-      "title": "The 10 Best Movies of 2026",
-      "summary": "The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie that has become a theatrical hit largely by word of ",
-      "image": "https://www.youtube.com/embed/CwPwUOdagkY"
-    },
-    {
-      "title": "What a Coronary Artery Calcium Scan Can Tell You About Your Heart",
-      "summary": "The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is appealing because it can gauge heart disease risk before symptoms appear. It detects the presence of calcified plaque in the coronary arteries. “The biggest benefit of calcium scoring is that it gives us a more personalized assessment of cardiovascular risk,” says Dr. Christopher Latour, a noninvasive cardiologist at LCMC Health in New Orleans. “Instead of",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfa5f4d4cc6e3a42a/6b0f52ace196fd97d4dc7f7d/Coronary_Artery_Calcium_Scan.png?branch=production"
-    },
-    {
-      "title": "The Holiday Season Has Lost Its Sense of Time",
-      "summary": "In late October, my local grocery store displayed Halloween candy, stuffing mix, and snowflake wrapping paper clustered together, a display announcing that the holidays were upon us, and on sale. “It gets earlier every year,” a man beside me at the end of the aisle muttered. His sentiment isn’t uncommon. This year, a family friend wearily observed that there had been so many Halloween celebrations that her kids were burnt out by the time actual trick-or-treating rolled around; another noted that their apartment bui",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8c9124fcfed89a80/6b107765b6aad20dfbc913cd/nutcracker-holidays-sense-of-time.jpg?branch=production"
+      "summary": "Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. \"I don’t believe a single word that you say,\" Sen. Pete Ricketts, a Nebraska Republican, told Huang at one point. The three-hour televised hearing came two days after Huang sat through an",
+      "image": "https://cdn.jwplayer.com/manifests/JC8i9yqL.m3u8"
     }
   ]
 }

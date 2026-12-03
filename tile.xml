@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ceef13454f2f34aca0aafc724e2331fd5c5ce2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83615a187733a371643dfa0ba7769fcc70b398d5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ceef13454f2f34aca0aafc724e2331fd5c5ce2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretar…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83615a187733a371643dfa0ba7769fcc70b398d5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law hea…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e3ceef13454f2f34aca0aafc724e2331fd5c5ce2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the Preside…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83615a187733a371643dfa0ba7769fcc70b398d5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Donald Trump Could Save Baseball</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Denies Seeking Po…</text>
+      <text hint-style="caption">Donald Trump Could Save…</text>
     </binding>
   </visual>
 </tile>
