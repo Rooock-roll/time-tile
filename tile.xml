@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87d5288aa1bda544c31e17e68f20d10c4995aa52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@573c17387aece3460044263190e6542f041c16d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87d5288aa1bda544c31e17e68f20d10c4995aa52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@573c17387aece3460044263190e6542f041c16d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize ins…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87d5288aa1bda544c31e17e68f20d10c4995aa52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@573c17387aece3460044263190e6542f041c16d9/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize instruction and cut down on paperwork. Administrators tap it to help with scheduling. English language learners use it as a reinforcement to practice their communication skills. However, AI is also often misused in schools. Students routinely use AI to cheat and offload critical thinking , to say nothing of…</text>
     </binding>
