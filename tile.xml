@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6b16a3db712b360f185c151d9d9c04e0a5baea7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35df712349460070de8af56851724a89c4dff798/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Nvidia CEO Jensen Huang to Face Senators in Televised Hearing</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6b16a3db712b360f185c151d9d9c04e0a5baea7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35df712349460070de8af56851724a89c4dff798/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Nvidia CEO Jensen Huang to Face Senators in Televised Hearing</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Nvidia CEO Jensen Huang appears prepared to largely repeat what he told lawmakers on two House committees Tuesday when he faces questioning from U.S. Senators on th…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6b16a3db712b360f185c151d9d9c04e0a5baea7/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35df712349460070de8af56851724a89c4dff798/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Nvidia CEO Jensen Huang to Face Senators in Televised Hearing</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Nvidia CEO Jensen Huang appears prepared to largely repeat what he told lawmakers on two House committees Tuesday when he faces questioning from U.S. Senators on the Banking Committee on Thursday. Unlike Tuesday’s closed-door hearing, which lasted over 11 hours, with the House’s Foreign Affairs Committee and Select Committee on China, Thursday’s testimony that begins at 10 a.m. ET is set to be televised for the public. The full transcript of Huang’s testimony befor…</text>
     </binding>
