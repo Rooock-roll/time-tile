@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fb1357503a5a8c3532195320ffff7cef760f342/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938eaddbcf697cf1b56887b3f5882209cf8522c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fb1357503a5a8c3532195320ffff7cef760f342/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying someth…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938eaddbcf697cf1b56887b3f5882209cf8522c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is ap…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fb1357503a5a8c3532195320ffff7cef760f342/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Movies of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie t…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938eaddbcf697cf1b56887b3f5882209cf8522c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is appealing because it can gauge heart disease risk before symptoms appear. It detects the presence of calcified plaque in the coronary arteries. “The biggest benefit of calcium scoring is that it gives us a more personalized assessment of cardiovascular risk,” says Dr. Christopher Latour, a noninvasive card…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 10 Best Movies of 2…</text>
+      <text hint-style="caption">What a Coronary Artery …</text>
     </binding>
   </visual>
 </tile>
