@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@33f98b6e72a203e88e25137bb750a4f689a4e3de/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f086850243b3bdee6e4cd50e1c58271d6f81cd15/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@33f98b6e72a203e88e25137bb750a4f689a4e3de/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f086850243b3bdee6e4cd50e1c58271d6f81cd15/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and privat…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@33f98b6e72a203e88e25137bb750a4f689a4e3de/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f086850243b3bdee6e4cd50e1c58271d6f81cd15/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and private companies to vastly strengthen their cyber defenses due to ongoing advances in AI. Shortly afterward, eight of the biggest tech companies, including Anthropic, Microsoft, Google, Apple and OpenAI, released a joint statement —a rarity in today’s competitive landscape—supporting the call to action and em…</text>
     </binding>
