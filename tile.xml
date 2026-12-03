@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e63ba54b14ff53eec696f7a2276fe5b0ba4d9ea5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1093b62598e62fe5022102a7f7a0d916873f829/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e63ba54b14ff53eec696f7a2276fe5b0ba4d9ea5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1093b62598e62fe5022102a7f7a0d916873f829/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Movies of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying someth…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e63ba54b14ff53eec696f7a2276fe5b0ba4d9ea5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1093b62598e62fe5022102a7f7a0d916873f829/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Movies of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie t…</text>
     </binding>
