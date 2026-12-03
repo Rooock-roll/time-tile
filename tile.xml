@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@38820b82cb1a6ed9bcd14d91fdfc3bf554df9897/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c6d41cfd7075ce1f2b89c2d7114ee6e24fc67e6/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@38820b82cb1a6ed9bcd14d91fdfc3bf554df9897/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize ins…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c6d41cfd7075ce1f2b89c2d7114ee6e24fc67e6/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The N…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@38820b82cb1a6ed9bcd14d91fdfc3bf554df9897/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">AI Is in the Classroom. Privacy Rules Should Be Too</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize instruction and cut down on paperwork. Administrators tap it to help with scheduling. English language learners use it as a reinforcement to practice their communication skills. However, AI is also often misused in schools. Students routinely use AI to cheat and offload critical thinking , to say nothing of…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2c6d41cfd7075ce1f2b89c2d7114ee6e24fc67e6/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The New York Times , citing U.S. officials, reported on Wednesday that U.S. forces have sustained more damage in fighting around the strait than the Pentagon has made public. Nearly every other day for the past 10 days, the U.S. has carried out strikes on Iranian air defense missile sites and cruise missile l…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">AI Is in the Classroom.…</text>
+      <text hint-style="caption">Fighting With Iran Appe…</text>
     </binding>
   </visual>
 </tile>
