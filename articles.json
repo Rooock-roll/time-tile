@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-03T15:01:19.540371+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-03T15:15:46.959614+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The 10 Best Movies of 2026",
     "What a Coronary Artery Calcium Scan Can Tell You About Your Heart",
     "The Holiday Season Has Lost Its Sense of Time",
     "AI Is in the Classroom. Privacy Rules Should Be Too",
-    "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
-    "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing"
+    "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm"
   ],
   "articles": [
+    {
+      "title": "The 10 Best Movies of 2026",
+      "summary": "The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie that has become a theatrical hit largely by word of ",
+      "image": "https://www.youtube.com/embed/CwPwUOdagkY"
+    },
     {
       "title": "What a Coronary Artery Calcium Scan Can Tell You About Your Heart",
       "summary": "The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is appealing because it can gauge heart disease risk before symptoms appear. It detects the presence of calcified plaque in the coronary arteries. “The biggest benefit of calcium scoring is that it gives us a more personalized assessment of cardiovascular risk,” says Dr. Christopher Latour, a noninvasive cardiologist at LCMC Health in New Orleans. “Instead of",
@@ -29,11 +34,6 @@
       "title": "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
       "summary": "Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The New York Times , citing U.S. officials, reported on Wednesday that U.S. forces have sustained more damage in fighting around the strait than the Pentagon has made public. Nearly every other day for the past 10 days, the U.S. has carried out strikes on Iranian air defense missile sites and cruise missile launch sites along the Strait of Hormuz, the officia",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
-      "summary": "Nvidia CEO Jensen Huang appears prepared to largely repeat what he told lawmakers on two House committees Tuesday when he faces questioning from U.S. Senators on the Banking Committee on Thursday. Unlike Tuesday’s closed-door hearing, which lasted over 11 hours, with the House’s Foreign Affairs Committee and Select Committee on China, Thursday’s testimony that begins at 10 a.m. ET is set to be televised for the public. The full transcript of Huang’s testimony before the House committees has not yet been released, b",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt286a633ac6ff95b8/6b113c61d2065db207e193ee/jensen-huang.jpg?branch=production"
     }
   ]
 }
