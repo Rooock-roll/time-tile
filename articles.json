@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-03T17:31:04.715396+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-03T17:45:47.660513+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
+    "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
     "The 10 Best Movies of 2026",
     "What a Coronary Artery Calcium Scan Can Tell You About Your Heart",
-    "The Holiday Season Has Lost Its Sense of Time",
-    "AI Is in the Classroom. Privacy Rules Should Be Too",
-    "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm"
+    "The Holiday Season Has Lost Its Sense of Time"
   ],
   "articles": [
+    {
+      "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
+      "summary": "President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the President has asked people close to him for the names of f",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production"
+    },
+    {
+      "title": "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
+      "summary": "Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. The televised hearing comes two days after Huang sat through an 11-hour closed-door hearing by the House Foreign Affairs Committee, and a day after Nvidia’s General Counsel Tim Teter also",
+      "image": "https://cdn.jwplayer.com/live/events/JC8i9yqL.m3u8"
+    },
     {
       "title": "The 10 Best Movies of 2026",
       "summary": "The world of movies is in flux. Nearly everybody streams movies at home , at least sometimes, and why not? It’s generally cheaper, and if you’re not enjoying something, you just turn it off. But the moviegoing experience, while under threat, is hardly dead. The year brought us surprise horror hits like Backrooms and Obsession , and more than a few big-ticket IMAX productions, like Christopher Nolan’s The Odyssey . We’ve also seen one very rare instance of a movie that has become a theatrical hit largely by word of ",
@@ -24,16 +34,6 @@
       "title": "The Holiday Season Has Lost Its Sense of Time",
       "summary": "In late October, my local grocery store displayed Halloween candy, stuffing mix, and snowflake wrapping paper clustered together, a display announcing that the holidays were upon us, and on sale. “It gets earlier every year,” a man beside me at the end of the aisle muttered. His sentiment isn’t uncommon. This year, a family friend wearily observed that there had been so many Halloween celebrations that her kids were burnt out by the time actual trick-or-treating rolled around; another noted that their apartment bui",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8c9124fcfed89a80/6b107765b6aad20dfbc913cd/nutcracker-holidays-sense-of-time.jpg?branch=production"
-    },
-    {
-      "title": "AI Is in the Classroom. Privacy Rules Should Be Too",
-      "summary": "Artificial intelligence is often touted as the next great technological revolution. In the classroom, teachers are carefully starting to use it to individualize instruction and cut down on paperwork. Administrators tap it to help with scheduling. English language learners use it as a reinforcement to practice their communication skills. However, AI is also often misused in schools. Students routinely use AI to cheat and offload critical thinking , to say nothing of poisonous “relationships” with chatbots that can p",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a8c5e139714ac89/6b10f72f646559f6ef99a36a/AI-Classroom-Privacy.jpg?branch=production"
-    },
-    {
-      "title": "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
-      "summary": "Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The New York Times , citing U.S. officials, reported on Wednesday that U.S. forces have sustained more damage in fighting around the strait than the Pentagon has made public. Nearly every other day for the past 10 days, the U.S. has carried out strikes on Iranian air defense missile sites and cruise missile launch sites along the Strait of Hormuz, the officia",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production"
     }
   ]
 }
