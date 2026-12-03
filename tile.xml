@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b7d4e47a11f382e2057387e28100298e9689c5d1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6656fb805a87fa241ed5522319966cd4fbc253b/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b7d4e47a11f382e2057387e28100298e9689c5d1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6656fb805a87fa241ed5522319966cd4fbc253b/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surroundi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b7d4e47a11f382e2057387e28100298e9689c5d1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6656fb805a87fa241ed5522319966cd4fbc253b/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. &quot;I don’t believe a single word that you say,&quot; Sen. Pete Ricketts, a Nebraska Republican, told Huang at one point. The three-hour televis…</text>
     </binding>
