@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@60e3d4f3c371b06cb5049ac32508d33d370325be/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9587b15efec5771360e3019eed8a51203cab15ed/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@60e3d4f3c371b06cb5049ac32508d33d370325be/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9587b15efec5771360e3019eed8a51203cab15ed/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The N…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@60e3d4f3c371b06cb5049ac32508d33d370325be/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9587b15efec5771360e3019eed8a51203cab15ed/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Fighting between the U.S. and Iran appears to have intensified, calling into question U.S. claims that the situation in the Strait of Hormuz is under control. The New York Times , citing U.S. officials, reported on Wednesday that U.S. forces have sustained more damage in fighting around the strait than the Pentagon has made public. Nearly every other day for the past 10 days, the U.S. has carried out strikes on Iranian air defense missile sites and cruise missile l…</text>
     </binding>
