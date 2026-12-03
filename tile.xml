@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fe38dcb5c375991aaf0a44fa7e993bbd6f986076/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4bed126a7499f1e51c34aa485d5a1e07a5b15a76/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fe38dcb5c375991aaf0a44fa7e993bbd6f986076/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4bed126a7499f1e51c34aa485d5a1e07a5b15a76/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fe38dcb5c375991aaf0a44fa7e993bbd6f986076/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4bed126a7499f1e51c34aa485d5a1e07a5b15a76/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier Calvo, the generation-spanning gay epic has become a global sensation. The film premiered in May at the Cannes Film Festival to rapturous response and earned a Best Director award, before picking up several other accolades at festivals across the world, including the People’s Choice at TIFF, and audience…</text>
     </binding>
