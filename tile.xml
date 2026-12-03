@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b5b6523d5956b029da31466fd6d05beba1babc89/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af6359d5b8315ab4200d3b7855ef4cb8cdd905af/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b5b6523d5956b029da31466fd6d05beba1babc89/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af6359d5b8315ab4200d3b7855ef4cb8cdd905af/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is ap…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b5b6523d5956b029da31466fd6d05beba1babc89/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af6359d5b8315ab4200d3b7855ef4cb8cdd905af/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What a Coronary Artery Calcium Scan Can Tell You About Your Heart</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The coronary artery calcium (CAC) scan has become a popular tool for assessing someone’s future risk of heart disease . The test, which is quick and painless, is appealing because it can gauge heart disease risk before symptoms appear. It detects the presence of calcified plaque in the coronary arteries. “The biggest benefit of calcium scoring is that it gives us a more personalized assessment of cardiovascular risk,” says Dr. Christopher Latour, a noninvasive card…</text>
     </binding>
