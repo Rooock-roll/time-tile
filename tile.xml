@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6fcb9faeeccc15c459cff01aa6e78efa572fbb0/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a441d8af33a8b3449ad28e9712486d3a48834aa1/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6fcb9faeeccc15c459cff01aa6e78efa572fbb0/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a441d8af33a8b3449ad28e9712486d3a48834aa1/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6fcb9faeeccc15c459cff01aa6e78efa572fbb0/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a441d8af33a8b3449ad28e9712486d3a48834aa1/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman of the Senate Banking Committee, gave Huang a stern warning during his opening statement: “The single best defense for an innocent man is simply the truth. You should think carefully before you answer.” Lawmakers from both sides of the aisle grilled Huang on what he knew about how his company’s chips we…</text>
     </binding>
