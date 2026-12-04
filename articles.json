@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-04T10:45:44.513964+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-04T11:01:22.354488+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
+    "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
     "We Must Stop Funding Trump’s War in Iran",
     "Donald Trump Could Save Baseball",
-    "How La Bola Negra Became a Global Sensation",
-    "What to Know About the Growing AI Encryption Threat",
-    "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth"
+    "How La Bola Negra Became a Global Sensation"
   ],
   "articles": [
+    {
+      "title": "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
+      "summary": "The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchdog report found that shortening officers’ training as the agency ramped up recruitment “weakened” the agents’ “readiness.” During a news conference at ICE headquarters on Thursday, Homeland Security Secretary Markwayne Mullin said in response to a question about the report issued by the department’s Office of Inspector General the day before that the age",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1d5607ab7efa8ae2/6b128ef61b16e90f4c1890ef/ice-raid.jpg?branch=production"
+    },
+    {
+      "title": "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
+      "summary": "President Donald Trump has often blamed politics for costing him the Nobel Peace Prize—and now he claims there’s proof. Norway’s ruling Labor party declined on Wednesday to renominate Jørgen Watne Frydnes for a second six-year term as the chair of the Nobel Peace Prize Committee, breaking with the precedent of allowing members to serve a second term if they wished. While the five members of the committee are appointed by parliament, Norway’s government has maintained that the award is independent. Trump, however, a",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt82419669acb2bc68/6b12902e44ab4e371028c0f4/Trump_Dec_3.jpg?branch=production"
+    },
     {
       "title": "We Must Stop Funding Trump’s War in Iran",
       "summary": "In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here at home who have paid the price of his hubris and in",
@@ -24,16 +34,6 @@
       "title": "How La Bola Negra Became a Global Sensation",
       "summary": "Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier Calvo, the generation-spanning gay epic has become a global sensation. The film premiered in May at the Cannes Film Festival to rapturous response and earned a Best Director award, before picking up several other accolades at festivals across the world, including the People’s Choice at TIFF, and audience prizes in London, San Sebastián, Busan, Sydney and",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7fbe8c3cc2839577/6b11b20b0378a6c4ae279ed9/LBN_20250919_048_juliacarballada_R.jpg?branch=production"
-    },
-    {
-      "title": "What to Know About the Growing AI Encryption Threat",
-      "summary": "Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and private companies to vastly strengthen their cyber defenses due to ongoing advances in AI. Shortly afterward, eight of the biggest tech companies, including Anthropic, Microsoft, Google, Apple and OpenAI, released a joint statement —a rarity in today’s competitive landscape—supporting the call to action and emphasizing its urgency. In response, fears spread on",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt699fcf4c1b42ec5c/6b11a18a8bad4fccee0f2387/GettyImages-525591674.jpg?branch=production"
-    },
-    {
-      "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
-      "summary": "President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the President has asked people close to him for the names of f",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production"
     }
   ]
 }
