@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7cdcb2e38812e17cdd9f9cfe7ab9e8223bf3d1ae/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0c7b99adaa12648a0043dc4878637f31019186c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7cdcb2e38812e17cdd9f9cfe7ab9e8223bf3d1ae/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0c7b99adaa12648a0043dc4878637f31019186c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the fed…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7cdcb2e38812e17cdd9f9cfe7ab9e8223bf3d1ae/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d0c7b99adaa12648a0043dc4878637f31019186c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the stati…</text>
     </binding>
