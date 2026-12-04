@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31a3bfbaad450defe91def5e102327a144fafbe2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2d0924ae15c5e94bc72689e3d6dc81f16d838d06/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31a3bfbaad450defe91def5e102327a144fafbe2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2d0924ae15c5e94bc72689e3d6dc81f16d838d06/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31a3bfbaad450defe91def5e102327a144fafbe2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2d0924ae15c5e94bc72689e3d6dc81f16d838d06/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here a…</text>
     </binding>
