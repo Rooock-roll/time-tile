@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f49db9793ef9f93b79daf5e146cfde3eb72417/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2278114edbd4b1015779ed02a0ddd2d24adf0141/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f49db9793ef9f93b79daf5e146cfde3eb72417/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and privat…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2278114edbd4b1015779ed02a0ddd2d24adf0141/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretar…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f49db9793ef9f93b79daf5e146cfde3eb72417/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and private companies to vastly strengthen their cyber defenses due to ongoing advances in AI. Shortly afterward, eight of the biggest tech companies, including Anthropic, Microsoft, Google, Apple and OpenAI, released a joint statement —a rarity in today’s competitive landscape—supporting the call to action and em…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2278114edbd4b1015779ed02a0ddd2d24adf0141/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the Preside…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What to Know About the …</text>
+      <text hint-style="caption">Trump Denies Seeking Po…</text>
     </binding>
   </visual>
 </tile>
