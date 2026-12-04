@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-04T19:15:45.480102+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-04T19:31:03.405698+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
     "The Permitting Bill's Real Climate Test Starts Now",
     "The 10 Best Albums of 2026",
     "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-    "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?",
-    "An Astonishing New Map of the Milky Way Has Been Released"
+    "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?"
   ],
   "articles": [
+    {
+      "title": "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
+      "summary": "Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told reporters in Brussels. In accordance with NATO’s fou",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt66be140b587126b2/6b115f77d2065da178e19dad/ukraine-nato-membership-dec3.jpg?branch=production"
+    },
     {
       "title": "The Permitting Bill's Real Climate Test Starts Now",
       "summary": "Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the statistics on potential emissions reduced, consumer doll",
@@ -29,11 +34,6 @@
       "title": "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?",
       "summary": "A new dollar-for-dollar federal tax credit program to support K-12 scholarships that the Trump Administration has deemed \"America's first nationwide school choice program\" is soon scheduled to launch. Nearly all Republican governors have signed their states on to participate in the Education Freedom Tax Credit, and at least three Democratic governors—Colorado’s Jared Polis, Michelle Lujan Grisham of New Mexico, and Kathy Hochul of New York —have joined as well. But with the deadline for states to opt in approaching",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbde3c0bd51b950f7/6b12ff55bdb22b3921cc078b/GettyImages-2303211661.jpg?branch=production"
-    },
-    {
-      "title": "An Astonishing New Map of the Milky Way Has Been Released",
-      "summary": "The Gaia spacecraft is the Lewis and Clark of orbiting observatories. In the early 19th century, the two explorers were dispatched by President Thomas Jefferson to survey and report back on the 828,000 sq. mi. Louisiana purchase, extending from the Gulf coast to the Canadian border. In 2013, the European Space Agency (ESA), launched the Gaia spacecraft to do much the same for the 100,000 light year wide Milky Way galaxy —without ever leaving its solar orbit one million miles from Earth . Over the past decade, the E",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaf3a64102abb89eb/6b12ed85e196fd4ee6dcd8b5/milkywayvisual-faceon.jpg?branch=production"
     }
   ]
 }
