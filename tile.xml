@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56f0d8e53926e9371c53ac6cb3290a270ed91bac/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f33e0bc5ec69ec161dc940e08b14e9c36cbecf26/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">It’s Okay to Leave the Party Early</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56f0d8e53926e9371c53ac6cb3290a270ed91bac/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f33e0bc5ec69ec161dc940e08b14e9c36cbecf26/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">It’s Okay to Leave the Party Early</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often f…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56f0d8e53926e9371c53ac6cb3290a270ed91bac/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman of the Senate Banking Committee, gave Huang a stern warning during his opening statement: “The single best defense for an innocent man is simply the truth. You should think carefully before you answer.” Lawmakers from both sides of the aisle grilled Huang on what he knew about how his company’s chips we…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f33e0bc5ec69ec161dc940e08b14e9c36cbecf26/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">It’s Okay to Leave the Party Early</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Jensen Huang Had a Brut…</text>
+      <text hint-style="caption">It’s Okay to Leave the …</text>
     </binding>
   </visual>
 </tile>
