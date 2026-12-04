@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-04T16:45:46.471668+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-04T17:01:20.090926+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
+    "The Artist Pleading for a Pardon from Death Row",
     "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
     "It’s Okay to Leave the Party Early",
-    "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
-    "The AI Race America Needs to Win",
-    "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’"
+    "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?"
   ],
   "articles": [
+    {
+      "title": "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
+      "summary": "The world of professional classical musicians certainly seems exciting and glamorous, as long as you’re not in it. That’s one of the ideas that flutters like a piccolo trill beneath the surface of writer-director Tony Gilroy’s Behemoth!, in which Pedro Pascal plays Alex Serian, an accomplished professional cellist who seems to have reached the pinnacle of his career, having landed a seat in a prestigious symphony orchestra in Chicago. But not even those highly coveted jobs are as wonderful as they seem, especially ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt186d719642ad4354/6b12e709646559b74499e7d8/BHMTH_SG_18152_v1_crop.jpg?branch=production"
+    },
+    {
+      "title": "The Artist Pleading for a Pardon from Death Row",
+      "summary": "On a brisk November Friday in Columbus, Ohio, I sat in the pews at Trinity Episcopal Church. Under the sanctuary’s central blue archway sat a number of signs that read “Governor DeWine, Please Pardon Keith LaMar” and “The Prosecutors Withheld Evidence, Free Keith!” As if in conversation with the stained-glass angels, a voice rang out through a phone held at the pulpit’s microphone: “If you think you’re an individual, then you’re a fool.” It was LaMar. Moments earlier, a group led by Justice for Keith LaMar ’s campa",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt74cdb5e8fed2a6f9/6b12df999a20bcaaf4906680/Keith-LaMar.jpg?branch=production"
+    },
     {
       "title": "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
       "summary": "That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman of the Senate Banking Committee, gave Huang a stern warning during his opening statement: “The single best defense for an innocent man is simply the truth. You should think carefully before you answer.” Lawmakers from both sides of the aisle grilled Huang on what he knew about how his company’s chips were reportedly used by Chi nese entities, as well as",
@@ -24,16 +34,6 @@
       "title": "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
       "summary": "The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republican voters have also expressed support in surveys f",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt38f51489f5a707b4/6b11aea77f40d72a262574b3/GOP-2028-Contenders.jpg?branch=production"
-    },
-    {
-      "title": "The AI Race America Needs to Win",
-      "summary": "We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what winning that race means, and you will get different answers. As AI innovation accelerates, it is becoming less clear what exactly it is we are racing toward. From Washington to Silicon Valley, the AI conversation tends to revolve around which company has the most powerful AI model today and whether those models are more advanced than the ones in China. Tho",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6aec67e32c7141f1/6b1245907031a7e24cecee4d/AI-Race-America.jpg?branch=production"
-    },
-    {
-      "title": "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
-      "summary": "The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchdog report found that shortening officers’ training as the agency ramped up recruitment “weakened” the agents’ “readiness.” During a news conference at ICE headquarters on Thursday, Homeland Security Secretary Markwayne Mullin said in response to a question about the report issued by the department’s Office of Inspector General the day before that the age",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1d5607ab7efa8ae2/6b128ef61b16e90f4c1890ef/ice-raid.jpg?branch=production"
     }
   ]
 }
