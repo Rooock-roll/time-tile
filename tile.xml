@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a9c8ad732f7f5d4dae4579cffb87ce88cb4bf3b8/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The AI Race America Needs to Win</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a9c8ad732f7f5d4dae4579cffb87ce88cb4bf3b8/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The AI Race America Needs to Win</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what wi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a9c8ad732f7f5d4dae4579cffb87ce88cb4bf3b8/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The AI Race America Needs to Win</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what winning that race means, and you will get different answers. As AI innovation accelerates, it is becoming less clear what exactly it is we are racing toward. From Washington to Silicon Valley, the AI conversation tends to revolve around which company has the most powerful AI model today and whether those m…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Who Are the Top Republi…</text>
+      <text hint-style="caption">The AI Race America Nee…</text>
     </binding>
   </visual>
 </tile>
