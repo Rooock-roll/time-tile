@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-04T16:01:28.318444+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-04T16:15:51.352626+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
     "It’s Okay to Leave the Party Early",
     "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
     "The AI Race America Needs to Win",
-    "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
-    "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’"
+    "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’"
   ],
   "articles": [
+    {
+      "title": "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
+      "summary": "That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman of the Senate Banking Committee, gave Huang a stern warning during his opening statement: “The single best defense for an innocent man is simply the truth. You should think carefully before you answer.” Lawmakers from both sides of the aisle grilled Huang on what he knew about how his company’s chips were reportedly used by Chi nese entities, as well as",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt380d5bb355cc3a2a/6b12db59ede4c36f346da207/GettyImages-2308086348.jpg?branch=production"
+    },
     {
       "title": "It’s Okay to Leave the Party Early",
       "summary": "The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection would have us believe. Evidence of social burnout ",
@@ -29,11 +34,6 @@
       "title": "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
       "summary": "The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchdog report found that shortening officers’ training as the agency ramped up recruitment “weakened” the agents’ “readiness.” During a news conference at ICE headquarters on Thursday, Homeland Security Secretary Markwayne Mullin said in response to a question about the report issued by the department’s Office of Inspector General the day before that the age",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1d5607ab7efa8ae2/6b128ef61b16e90f4c1890ef/ice-raid.jpg?branch=production"
-    },
-    {
-      "title": "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
-      "summary": "President Donald Trump has often blamed politics for costing him the Nobel Peace Prize—and now he claims there’s proof. Norway’s ruling Labor party declined on Wednesday to renominate Jørgen Watne Frydnes for a second six-year term as the chair of the Nobel Peace Prize Committee, breaking with the precedent of allowing members to serve a second term if they wished. While the five members of the committee are appointed by parliament, Norway’s government has maintained that the award is independent. Trump, however, a",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt82419669acb2bc68/6b12902e44ab4e371028c0f4/Trump_Dec_3.jpg?branch=production"
     }
   ]
 }
