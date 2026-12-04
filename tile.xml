@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96d601b3dbd85be84fbdf73ed85bb38d44c0b615/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e40fe436e6efc7359012b74184e2b6f2a1dfd66/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96d601b3dbd85be84fbdf73ed85bb38d44c0b615/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e40fe436e6efc7359012b74184e2b6f2a1dfd66/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96d601b3dbd85be84fbdf73ed85bb38d44c0b615/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e40fe436e6efc7359012b74184e2b6f2a1dfd66/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republi…</text>
     </binding>
