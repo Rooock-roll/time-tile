@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dafcb83980d2aef5f221dbaa51bd87b4e8a4a8c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ea2775ec177595f2983ab5c634425e47ffaed836/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Albums of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dafcb83980d2aef5f221dbaa51bd87b4e8a4a8c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ea2775ec177595f2983ab5c634425e47ffaed836/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Albums of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It is never a bad time to pause and take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dafcb83980d2aef5f221dbaa51bd87b4e8a4a8c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ea2775ec177595f2983ab5c634425e47ffaed836/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Albums of 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It is never a bad time to pause and take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the absurd in the tragic and wisdom in heartbreak, and to give it a melody that stakes a shared place in our lives. A great album deserves our concentrated attention, which, of course, the handful of tech billionaires pulling the strings on our society would rather siphon. For the list of 10 below—…</text>
     </binding>
