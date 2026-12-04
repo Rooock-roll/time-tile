@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@18078b3ef7fe8d32d7059c71125c329148fe698d/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bee052607177d2d198ec733b8bdc4a9d2cf89361/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@18078b3ef7fe8d32d7059c71125c329148fe698d/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bee052607177d2d198ec733b8bdc4a9d2cf89361/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law hea…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@18078b3ef7fe8d32d7059c71125c329148fe698d/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Must Stop Funding Trump’s War in Iran</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here a…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bee052607177d2d198ec733b8bdc4a9d2cf89361/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Donald Trump Could Save Baseball</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">We Must Stop Funding Tr…</text>
+      <text hint-style="caption">Donald Trump Could Save…</text>
     </binding>
   </visual>
 </tile>
