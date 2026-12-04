@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T18:45:44.964084+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-04T19:01:24.972875+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
-    "An Astonishing New Map of the Milky Way Has Been Released",
-    "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
-    "The Artist Pleading for a Pardon from Death Row",
-    "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
-    "It’s Okay to Leave the Party Early"
+    "The Permitting Bill's Real Climate Test Starts Now",
+    "The 10 Best Albums of 2026",
+    "Pride and Prejudice Adaptations, Ranked From Worst to Best",
+    "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?",
+    "An Astonishing New Map of the Milky Way Has Been Released"
   ],
   "articles": [
+    {
+      "title": "The Permitting Bill's Real Climate Test Starts Now",
+      "summary": "Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the statistics on potential emissions reduced, consumer doll",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta7735874f60db8a1/6b12fe15ca3d8de5ecda1860/capitol_building_permitting_reform.jpg?branch=production"
+    },
+    {
+      "title": "The 10 Best Albums of 2026",
+      "summary": "It is never a bad time to pause and take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the absurd in the tragic and wisdom in heartbreak, and to give it a melody that stakes a shared place in our lives. A great album deserves our concentrated attention, which, of course, the handful of tech billionaires pulling the strings on our society would rather siphon. For the list of 10 below—which largely eschews the too-homogenous pop charts",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb1ecdc26e4359408/6b11ed1d44ab4e0cee28b57f/Kim-gordon-play-me.png?branch=production"
+    },
+    {
+      "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
+      "summary": "An anxiously anticipated new Pride and Prejudice miniseries has arrived, and the verdict (mine, at least) is in: It’s good! But that doesn’t make it unique among such adaptations. Janeites and rom-com diehards who have already torn through every screen version they can get their hands on will, then, wonder how it compares to the many movies and shows they’ve already seen. In search of an answer, I revisited the five best-known and most streamable P and P s—an onerous task for a Jane Austen lover, I assure you. (The",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81dfe5b88d52368e/6b1301649a20bc9066906817/pride_and_prejudice_(1).png?branch=production"
+    },
+    {
+      "title": "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?",
+      "summary": "A new dollar-for-dollar federal tax credit program to support K-12 scholarships that the Trump Administration has deemed \"America's first nationwide school choice program\" is soon scheduled to launch. Nearly all Republican governors have signed their states on to participate in the Education Freedom Tax Credit, and at least three Democratic governors—Colorado’s Jared Polis, Michelle Lujan Grisham of New Mexico, and Kathy Hochul of New York —have joined as well. But with the deadline for states to opt in approaching",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbde3c0bd51b950f7/6b12ff55bdb22b3921cc078b/GettyImages-2303211661.jpg?branch=production"
+    },
     {
       "title": "An Astonishing New Map of the Milky Way Has Been Released",
       "summary": "The Gaia spacecraft is the Lewis and Clark of orbiting observatories. In the early 19th century, the two explorers were dispatched by President Thomas Jefferson to survey and report back on the 828,000 sq. mi. Louisiana purchase, extending from the Gulf coast to the Canadian border. In 2013, the European Space Agency (ESA), launched the Gaia spacecraft to do much the same for the 100,000 light year wide Milky Way galaxy —without ever leaving its solar orbit one million miles from Earth . Over the past decade, the E",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaf3a64102abb89eb/6b12ed85e196fd4ee6dcd8b5/milkywayvisual-faceon.jpg?branch=production"
-    },
-    {
-      "title": "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
-      "summary": "The world of professional classical musicians certainly seems exciting and glamorous, as long as you’re not in it. That’s one of the ideas that flutters like a piccolo trill beneath the surface of writer-director Tony Gilroy’s Behemoth!, in which Pedro Pascal plays Alex Serian, an accomplished professional cellist who seems to have reached the pinnacle of his career, having landed a seat in a prestigious symphony orchestra in Chicago. But not even those highly coveted jobs are as wonderful as they seem, especially ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt186d719642ad4354/6b12e709646559b74499e7d8/BHMTH_SG_18152_v1_crop.jpg?branch=production"
-    },
-    {
-      "title": "The Artist Pleading for a Pardon from Death Row",
-      "summary": "On a brisk November Friday in Columbus, Ohio, I sat in the pews at Trinity Episcopal Church. Under the sanctuary’s central blue archway sat a number of signs that read “Governor DeWine, Please Pardon Keith LaMar” and “The Prosecutors Withheld Evidence, Free Keith!” As if in conversation with the stained-glass angels, a voice rang out through a phone held at the pulpit’s microphone: “If you think you’re an individual, then you’re a fool.” It was LaMar. Moments earlier, a group led by Justice for Keith LaMar ’s campa",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt74cdb5e8fed2a6f9/6b12df999a20bcaaf4906680/Keith-LaMar.jpg?branch=production"
-    },
-    {
-      "title": "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
-      "summary": "That lawmakers were going to be skeptical of Nvidia CEO Jensen Huang’s testimony on Thursday was evident from the beginning. Republican Sen. Tim Scott, the chairman of the Senate Banking Committee, gave Huang a stern warning during his opening statement: “The single best defense for an innocent man is simply the truth. You should think carefully before you answer.” Lawmakers from both sides of the aisle grilled Huang on what he knew about how his company’s chips were reportedly used by Chi nese entities, as well as",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt380d5bb355cc3a2a/6b12db59ede4c36f346da207/GettyImages-2308086348.jpg?branch=production"
-    },
-    {
-      "title": "It’s Okay to Leave the Party Early",
-      "summary": "The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection would have us believe. Evidence of social burnout ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2b51cfcf70a3f027/6b12ca9e1b16e91f4e189b58/holiday-burnout.jpg?branch=production"
     }
   ]
 }
