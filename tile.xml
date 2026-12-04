@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@622c60535868d1f6f4271c02e801da20db5d1f80/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39a0074f668ca7fba7a6cc788da3617727c21061/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@622c60535868d1f6f4271c02e801da20db5d1f80/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39a0074f668ca7fba7a6cc788da3617727c21061/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and privat…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@622c60535868d1f6f4271c02e801da20db5d1f80/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How La Bola Negra Became a Global Sensation</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier Calvo, the generation-spanning gay epic has become a global sensation. The film premiered in May at the Cannes Film Festival to rapturous response and earned a Best Director award, before picking up several other accolades at festivals across the world, including the People’s Choice at TIFF, and audience…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@39a0074f668ca7fba7a6cc788da3617727c21061/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Growing AI Encryption Threat</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Welcome to yet another day of AI-induced cybersecurity panic. On Wednesday, the National Security Agency and two other federal entities urged governments and private companies to vastly strengthen their cyber defenses due to ongoing advances in AI. Shortly afterward, eight of the biggest tech companies, including Anthropic, Microsoft, Google, Apple and OpenAI, released a joint statement —a rarity in today’s competitive landscape—supporting the call to action and em…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">How La Bola Negra Becam…</text>
+      <text hint-style="caption">What to Know About the …</text>
     </binding>
   </visual>
 </tile>
