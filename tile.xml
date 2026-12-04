@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@eab7c22d142b0c7e1711923de8a1e8350c904493/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a13ab1b855783cacee5a2fd94e88ba35f1f9a962/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@eab7c22d142b0c7e1711923de8a1e8350c904493/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new dollar-for-dollar federal tax credit program to support K-12 scholarships that the Trump Administration has deemed &quot;America's first nationwide school choice p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a13ab1b855783cacee5a2fd94e88ba35f1f9a962/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 ye…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@eab7c22d142b0c7e1711923de8a1e8350c904493/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new dollar-for-dollar federal tax credit program to support K-12 scholarships that the Trump Administration has deemed &quot;America's first nationwide school choice program&quot; is soon scheduled to launch. Nearly all Republican governors have signed their states on to participate in the Education Freedom Tax Credit, and at least three Democratic governors—Colorado’s Jared Polis, Michelle Lujan Grisham of New Mexico, and Kathy Hochul of New York —have joined as well. But…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a13ab1b855783cacee5a2fd94e88ba35f1f9a962/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many politi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What Is the New Federal…</text>
+      <text hint-style="caption">Democrats Have Secured …</text>
     </binding>
   </visual>
 </tile>

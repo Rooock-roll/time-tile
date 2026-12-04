@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-04T22:45:45.075008+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-04T23:01:21.521116+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Democrats Have Secured the Largest House Majority in More Than 30 Years",
     "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
     "The Permitting Bill's Real Climate Test Starts Now",
     "The 10 Best Albums of 2026",
-    "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-    "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?"
+    "Pride and Prejudice Adaptations, Ranked From Worst to Best"
   ],
   "articles": [
+    {
+      "title": "Democrats Have Secured the Largest House Majority in More Than 30 Years",
+      "summary": "Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many political pundits have described as a “repudiation” of th",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8301940e09080259/6b133d611b16e902c318a155/jeffries-house-democrats-midterm-elections.jpg?branch=production"
+    },
     {
       "title": "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
       "summary": "Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told reporters in Brussels. In accordance with NATO’s fou",
@@ -29,11 +34,6 @@
       "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
       "summary": "An anxiously anticipated new Pride and Prejudice miniseries has arrived, and the verdict (mine, at least) is in: It’s good! But that doesn’t make it unique among such adaptations. Janeites and rom-com diehards who have already torn through every screen version they can get their hands on will, then, wonder how it compares to the many movies and shows they’ve already seen. In search of an answer, I revisited the five best-known and most streamable P and P s—an onerous task for a Jane Austen lover, I assure you. (The",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81dfe5b88d52368e/6b1301649a20bc9066906817/pride_and_prejudice_(1).png?branch=production"
-    },
-    {
-      "title": "What Is the New Federal School Choice Tax Credit, and Why Are Several Democratic Governors Opting Out?",
-      "summary": "A new dollar-for-dollar federal tax credit program to support K-12 scholarships that the Trump Administration has deemed \"America's first nationwide school choice program\" is soon scheduled to launch. Nearly all Republican governors have signed their states on to participate in the Education Freedom Tax Credit, and at least three Democratic governors—Colorado’s Jared Polis, Michelle Lujan Grisham of New Mexico, and Kathy Hochul of New York —have joined as well. But with the deadline for states to opt in approaching",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbde3c0bd51b950f7/6b12ff55bdb22b3921cc078b/GettyImages-2303211661.jpg?branch=production"
     }
   ]
 }
