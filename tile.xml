@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44ab188a0fa4f9ec8be21363872438d135b0acee/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@23941c7fd3856e1cf3aee9c12b5ce1fd447698cd/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Artist Pleading for a Pardon from Death Row</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44ab188a0fa4f9ec8be21363872438d135b0acee/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@23941c7fd3856e1cf3aee9c12b5ce1fd447698cd/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Artist Pleading for a Pardon from Death Row</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On a brisk November Friday in Columbus, Ohio, I sat in the pews at Trinity Episcopal Church. Under the sanctuary’s central blue archway sat a number of signs that r…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44ab188a0fa4f9ec8be21363872438d135b0acee/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@23941c7fd3856e1cf3aee9c12b5ce1fd447698cd/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Artist Pleading for a Pardon from Death Row</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On a brisk November Friday in Columbus, Ohio, I sat in the pews at Trinity Episcopal Church. Under the sanctuary’s central blue archway sat a number of signs that read “Governor DeWine, Please Pardon Keith LaMar” and “The Prosecutors Withheld Evidence, Free Keith!” As if in conversation with the stained-glass angels, a voice rang out through a phone held at the pulpit’s microphone: “If you think you’re an individual, then you’re a fool.” It was LaMar. Moments earli…</text>
     </binding>
