@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74082ee24ee36d836d6b156605799791bfb3c44e/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74082ee24ee36d836d6b156605799791bfb3c44e/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Donald Trump Could Save Baseball</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law hea…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74082ee24ee36d836d6b156605799791bfb3c44e/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Donald Trump Could Save Baseball</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@de40dc33faa9bfa1a0e4854780a4b6362781fc45/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Donald Trump Could Save…</text>
+      <text hint-style="caption">Who Are the Top Republi…</text>
     </binding>
   </visual>
 </tile>

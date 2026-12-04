@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-04T12:45:49.766390+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-04T13:01:22.875353+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
+    "The AI Race America Needs to Win",
     "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
     "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
-    "We Must Stop Funding Trump’s War in Iran",
-    "Donald Trump Could Save Baseball",
-    "How La Bola Negra Became a Global Sensation"
+    "We Must Stop Funding Trump’s War in Iran"
   ],
   "articles": [
+    {
+      "title": "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
+      "summary": "The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republican voters have also expressed support in surveys f",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt38f51489f5a707b4/6b11aea77f40d72a262574b3/GOP-2028-Contenders.jpg?branch=production"
+    },
+    {
+      "title": "The AI Race America Needs to Win",
+      "summary": "We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what winning that race means, and you will get different answers. As AI innovation accelerates, it is becoming less clear what exactly it is we are racing toward. From Washington to Silicon Valley, the AI conversation tends to revolve around which company has the most powerful AI model today and whether those models are more advanced than the ones in China. Tho",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6aec67e32c7141f1/6b1245907031a7e24cecee4d/AI-Race-America.jpg?branch=production"
+    },
     {
       "title": "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
       "summary": "The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchdog report found that shortening officers’ training as the agency ramped up recruitment “weakened” the agents’ “readiness.” During a news conference at ICE headquarters on Thursday, Homeland Security Secretary Markwayne Mullin said in response to a question about the report issued by the department’s Office of Inspector General the day before that the age",
@@ -24,16 +34,6 @@
       "title": "We Must Stop Funding Trump’s War in Iran",
       "summary": "In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here at home who have paid the price of his hubris and in",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production"
-    },
-    {
-      "title": "Donald Trump Could Save Baseball",
-      "summary": "If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence and fighting a World Cup red card i n his second, ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6951c7fda8ca8239/6b11d072ca3d8d111fd9fdff/GettyImages-2307869556.jpg?branch=production"
-    },
-    {
-      "title": "How La Bola Negra Became a Global Sensation",
-      "summary": "Every year, cinema brings a suite of surprises. And one of this year’s biggest surprises is the Spanish film La Bola Negra . Directed by Javier Ambrossi and Javier Calvo, the generation-spanning gay epic has become a global sensation. The film premiered in May at the Cannes Film Festival to rapturous response and earned a Best Director award, before picking up several other accolades at festivals across the world, including the People’s Choice at TIFF, and audience prizes in London, San Sebastián, Busan, Sydney and",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7fbe8c3cc2839577/6b11b20b0378a6c4ae279ed9/LBN_20250919_048_juliacarballada_R.jpg?branch=production"
     }
   ]
 }
