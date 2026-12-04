@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-04T14:15:47.376239+00:00",
+  "updated": "2026-12-04T14:31:04.560682+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "It’s Okay to Leave the Party Early",
     "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
     "The AI Race America Needs to Win",
     "Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’",
-    "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
-    "We Must Stop Funding Trump’s War in Iran"
+    "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’"
   ],
   "articles": [
+    {
+      "title": "It’s Okay to Leave the Party Early",
+      "summary": "The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection would have us believe. Evidence of social burnout ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2b51cfcf70a3f027/6b12ca9e1b16e91f4e189b58/holiday-burnout.jpg?branch=production"
+    },
     {
       "title": "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
       "summary": "The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republican voters have also expressed support in surveys f",
@@ -29,11 +34,6 @@
       "title": "Trump Says Ouster of Nobel Chair Proves Committee is ‘Politically Controlled’",
       "summary": "President Donald Trump has often blamed politics for costing him the Nobel Peace Prize—and now he claims there’s proof. Norway’s ruling Labor party declined on Wednesday to renominate Jørgen Watne Frydnes for a second six-year term as the chair of the Nobel Peace Prize Committee, breaking with the precedent of allowing members to serve a second term if they wished. While the five members of the committee are appointed by parliament, Norway’s government has maintained that the award is independent. Trump, however, a",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt82419669acb2bc68/6b12902e44ab4e371028c0f4/Trump_Dec_3.jpg?branch=production"
-    },
-    {
-      "title": "We Must Stop Funding Trump’s War in Iran",
-      "summary": "In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here at home who have paid the price of his hubris and in",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production"
     }
   ]
 }

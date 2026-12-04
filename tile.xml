@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b434e53312181cd6239652ecf07a1bb813d0a248/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The AI Race America Needs to Win</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82695dffc0a60b5d8f2044f8f20aafe363bdcc96/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">It’s Okay to Leave the Party Early</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b434e53312181cd6239652ecf07a1bb813d0a248/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The AI Race America Needs to Win</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what wi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82695dffc0a60b5d8f2044f8f20aafe363bdcc96/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">It’s Okay to Leave the Party Early</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often f…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b434e53312181cd6239652ecf07a1bb813d0a248/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The AI Race America Needs to Win</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">We say America is in an “AI race.” I’ve said it myself. But you can only win a race if you know where the finish line is, and with AI, we do not. Ask anyone what winning that race means, and you will get different answers. As AI innovation accelerates, it is becoming less clear what exactly it is we are racing toward. From Washington to Silicon Valley, the AI conversation tends to revolve around which company has the most powerful AI model today and whether those m…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82695dffc0a60b5d8f2044f8f20aafe363bdcc96/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">It’s Okay to Leave the Party Early</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The AI Race America Nee…</text>
+      <text hint-style="caption">It’s Okay to Leave the …</text>
     </binding>
   </visual>
 </tile>
