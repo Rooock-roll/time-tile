@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52bfb306b559c91a1840c859ca4f14a7bdf827c8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccfdfe5bf1865f682a8615cce9df3578b0b0c29b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52bfb306b559c91a1840c859ca4f14a7bdf827c8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccfdfe5bf1865f682a8615cce9df3578b0b0c29b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchd…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52bfb306b559c91a1840c859ca4f14a7bdf827c8/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ccfdfe5bf1865f682a8615cce9df3578b0b0c29b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Homeland Security Responds to Internal Report on ICE’s ‘Weakened Officer Readiness’</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Department of Homeland Security said it has been pairing Immigration and Customs Enforcement new hires with more experienced personnel, after an internal watchdog report found that shortening officers’ training as the agency ramped up recruitment “weakened” the agents’ “readiness.” During a news conference at ICE headquarters on Thursday, Homeland Security Secretary Markwayne Mullin said in response to a question about the report issued by the department’s Offi…</text>
     </binding>
