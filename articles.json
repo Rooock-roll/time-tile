@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-04T17:45:45.119545+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-04T18:01:23.602244+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "An Astonishing New Map of the Milky Way Has Been Released",
     "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
     "The Artist Pleading for a Pardon from Death Row",
     "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
-    "It’s Okay to Leave the Party Early",
-    "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?"
+    "It’s Okay to Leave the Party Early"
   ],
   "articles": [
+    {
+      "title": "An Astonishing New Map of the Milky Way Has Been Released",
+      "summary": "The Gaia spacecraft is the Lewis and Clark of orbiting observatories. In the early 19th century, the two explorers were dispatched by President Thomas Jefferson to survey and report back on the 828,000 sq. mi. Louisiana purchase, extending from the Gulf coast to the Canadian border. In 2013, the European Space Agency (ESA), launched the Gaia spacecraft to do much the same for the 100,000 light year wide Milky Way galaxy —without ever leaving its solar orbit one million miles from Earth . Over the past decade, the E",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaf3a64102abb89eb/6b12ed85e196fd4ee6dcd8b5/milkywayvisual-faceon.jpg?branch=production"
+    },
     {
       "title": "Behemoth!’s Tale of a Lost Cellist Has Some Moving Notes But Never Coheres Into a Symphony",
       "summary": "The world of professional classical musicians certainly seems exciting and glamorous, as long as you’re not in it. That’s one of the ideas that flutters like a piccolo trill beneath the surface of writer-director Tony Gilroy’s Behemoth!, in which Pedro Pascal plays Alex Serian, an accomplished professional cellist who seems to have reached the pinnacle of his career, having landed a seat in a prestigious symphony orchestra in Chicago. But not even those highly coveted jobs are as wonderful as they seem, especially ",
@@ -29,11 +34,6 @@
       "title": "It’s Okay to Leave the Party Early",
       "summary": "The holidays can be a time of joy. They can also be exhausting . Office holiday parties, family gatherings , and other commitments add up to a calendar that often feels overstuffed, stretching us past our limits . If we aren’t careful, all that stretching can coalesce into social burnout—a feeling of persistent exhaustion and frustration with our social lives. It can wreak havoc on our well-being, and it’s far more prevalent than most conversations about connection would have us believe. Evidence of social burnout ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2b51cfcf70a3f027/6b12ca9e1b16e91f4e189b58/holiday-burnout.jpg?branch=production"
-    },
-    {
-      "title": "Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?",
-      "summary": "The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republican voters have also expressed support in surveys f",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt38f51489f5a707b4/6b11aea77f40d72a262574b3/GOP-2028-Contenders.jpg?branch=production"
     }
   ]
 }

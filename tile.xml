@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@770b48b8f5979e52be707c2d9b67e6b30f890884/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74077cb52822c2208da20992c6289f2828d3f5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">An Astonishing New Map of the Milky Way Has Been Released</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@770b48b8f5979e52be707c2d9b67e6b30f890884/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74077cb52822c2208da20992c6289f2828d3f5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">An Astonishing New Map of the Milky Way Has Been Released</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Gaia spacecraft is the Lewis and Clark of orbiting observatories. In the early 19th century, the two explorers were dispatched by President Thomas Jefferson to …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@770b48b8f5979e52be707c2d9b67e6b30f890884/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The 2028 presidential election is still a little less than two years away. But with this year’s midterms now in the rearview and President Donald Trump entering the final stretch of his time in the Oval Office, speculation over who could launch a bid for the Republican nomination is growing. Most recent polls identify three top potential GOP candidates: Vice President J.D. Vance , Secretary of State Marco Rubio , and outgoing Florida Gov. Ron DeSantis. Some Republi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74077cb52822c2208da20992c6289f2828d3f5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">An Astonishing New Map of the Milky Way Has Been Released</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Gaia spacecraft is the Lewis and Clark of orbiting observatories. In the early 19th century, the two explorers were dispatched by President Thomas Jefferson to survey and report back on the 828,000 sq. mi. Louisiana purchase, extending from the Gulf coast to the Canadian border. In 2013, the European Space Agency (ESA), launched the Gaia spacecraft to do much the same for the 100,000 light year wide Milky Way galaxy —without ever leaving its solar orbit one mil…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Who Are the Top Republi…</text>
+      <text hint-style="caption">An Astonishing New Map …</text>
     </binding>
   </visual>
 </tile>
