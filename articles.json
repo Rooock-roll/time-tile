@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-03T23:45:53.585270+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-04T00:01:20.762783+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "We Must Stop Funding Trump’s War in Iran",
     "Donald Trump Could Save Baseball",
     "How La Bola Negra Became a Global Sensation",
     "What to Know About the Growing AI Encryption Threat",
-    "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
-    "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress"
+    "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth"
   ],
   "articles": [
+    {
+      "title": "We Must Stop Funding Trump’s War in Iran",
+      "summary": "In the run-up to the 2024 election, I thought there was bipartisan consensus that Americans were exhausted by endless war. I thought American political and military leadership had learned the hard lessons about launching conflicts without clear objectives, a sensible strategy, or a defined end-state. And yet, President Donald Trump came back into office and repeated all these mistakes and more in Iran. Now, it is both our troops overseas as well as Americans here at home who have paid the price of his hubris and in",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production"
+    },
     {
       "title": "Donald Trump Could Save Baseball",
       "summary": "If you count yourself among the millions of sports fans who dread an extended work stoppage in baseball, which could create the nightmare of incessant labor law headlines and a canceled World Series, like we had during the 1994-95 strike, President Donald Trump could come to your rescue. After all, the President has an uncommon interest in sports. From railing against NFL players protesting social injustice in his first term, to hosting a UFC fight at his residence and fighting a World Cup red card i n his second, ",
@@ -29,11 +34,6 @@
       "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
       "summary": "President Donald Trump praised Pete Hegseth on Thursday, denying a report that he has asked his associates about possible candidates to replace the Defense Secretary. “The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT,” Trump said in a Truth Social post . “They never even asked me for a comment!” Trump was referring to a recent Washington Post article , which reported that the President has asked people close to him for the names of f",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production"
-    },
-    {
-      "title": "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
-      "summary": "Jensen Huang underwent an intense bipartisan grilling by Senators on the Banking Committee on Thursday, as a blockbuster hearing delved into key questions surrounding the Nvidia CEO’s extramarital affairs and the potential national security risks around his company's advanced A.I. chips ending up in the hands of Chinese companies. \"I don’t believe a single word that you say,\" Sen. Pete Ricketts, a Nebraska Republican, told Huang at one point. The three-hour televised hearing came two days after Huang sat through an",
-      "image": "https://cdn.jwplayer.com/manifests/JC8i9yqL.m3u8"
     }
   ]
 }
