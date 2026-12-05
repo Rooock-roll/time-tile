@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-05T13:01:13.368140+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-05T13:15:43.547457+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Trump Names Michael Waltz as Next White House Press Secretary",
     "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
     "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
     "Democrats Have Secured the Largest House Majority in More Than 30 Years",
-    "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
-    "The Permitting Bill's Real Climate Test Starts Now"
+    "Why Ukraine’s Bid for NATO Membership Remains So Divisive"
   ],
   "articles": [
+    {
+      "title": "Trump Names Michael Waltz as Next White House Press Secretary",
+      "summary": "President Donald Trump announced late Friday that Michael Waltz, the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting in 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth Social . “He also served with Distinction and Honor as a Gree",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt169cd3af78a50a6f/6b1409f46a4417b879bbe8db/AP25121460444082.jpg?branch=production"
+    },
     {
       "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
       "summary": "The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the 1980s. In August, Iran’s supreme leader, Ayatollah Mojtaba Khamenei, chose him to run the country’s Supreme National Security Council (SNSC), the body responsible for national security policy . Since a U.S.-Israeli strike on Feb. 28 killed his predecessor and father, Ayatollah Ali Khamenei , his wife, his son, and injured him, Mojtaba Khamenei has not be",
@@ -29,11 +34,6 @@
       "title": "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
       "summary": "Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told reporters in Brussels. In accordance with NATO’s fou",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt66be140b587126b2/6b115f77d2065da178e19dad/ukraine-nato-membership-dec3.jpg?branch=production"
-    },
-    {
-      "title": "The Permitting Bill's Real Climate Test Starts Now",
-      "summary": "Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the statistics on potential emissions reduced, consumer doll",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta7735874f60db8a1/6b12fe15ca3d8de5ecda1860/capitol_building_permitting_reform.jpg?branch=production"
     }
   ]
 }
