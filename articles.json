@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-05T12:01:13.796869+00:00",
+  "updated": "2026-12-05T12:15:48.234097+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
     "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
     "Democrats Have Secured the Largest House Majority in More Than 30 Years",
     "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
-    "The Permitting Bill's Real Climate Test Starts Now",
-    "The 10 Best Albums of 2026"
+    "The Permitting Bill's Real Climate Test Starts Now"
   ],
   "articles": [
+    {
+      "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
+      "summary": "The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the 1980s. In August, Iran’s supreme leader, Ayatollah Mojtaba Khamenei, chose him to run the country’s Supreme National Security Council (SNSC), the body responsible for national security policy . Since a U.S.-Israeli strike on Feb. 28 killed his predecessor and father, Ayatollah Ali Khamenei , his wife, his son, and injured him, Mojtaba Khamenei has not be",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt138f213b49bb2082/6b132887646559731499eae9/Mohsen-Rezaei.jpg?branch=production"
+    },
     {
       "title": "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
       "summary": "After surging in 2020 and 2021, shooting deaths in the United States have fallen, a trend that continued in the first half of 2026, according to the Gun Violence Archive (GVA). Meanwhile, gun sales estimates rose year over year for seven straight months through August. These trends may seem at odds. But experts say more gun sales don’t necessarily mean more people have access to guns: Someone who already owns a gun can buy another. What national sales figures can’t tell researchers is how often a purchase gives som",
@@ -29,11 +34,6 @@
       "title": "The Permitting Bill's Real Climate Test Starts Now",
       "summary": "Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the statistics on potential emissions reduced, consumer doll",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta7735874f60db8a1/6b12fe15ca3d8de5ecda1860/capitol_building_permitting_reform.jpg?branch=production"
-    },
-    {
-      "title": "The 10 Best Albums of 2026",
-      "summary": "It is never a bad time to take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the absurd in the tragic and wisdom in heartbreak, and to give it a melody that stakes a shared place in our lives. A great album deserves our concentrated attention, which, of course, the handful of tech billionaires pulling the strings on our society would rather siphon. For the list of 10 below—which largely eschews the too-homogenous pop charts—I recomme",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb1ecdc26e4359408/6b11ed1d44ab4e0cee28b57f/Kim-gordon-play-me.png?branch=production"
     }
   ]
 }
