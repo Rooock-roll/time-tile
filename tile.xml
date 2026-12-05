@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c7cf3234a5ed9722c4d4723e229e7744347ef0d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d898ce685b5dd2a7042de2c1a9509954d7f587c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Albums of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c7cf3234a5ed9722c4d4723e229e7744347ef0d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the fed…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d898ce685b5dd2a7042de2c1a9509954d7f587c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Albums of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It is never a bad time to take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c7cf3234a5ed9722c4d4723e229e7744347ef0d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Permitting Bill's Real Climate Test Starts Now</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Sheldon Whitehouse was taking a victory lap Wednesday. A day prior, the House of Representatives had passed the bill he helped write overhauling how the federal government permits major infrastructure. President Trump was set to sign it the next day. At an event at the Atlantic Council, a D.C.-based think tank, Whitehouse received a hero’s applause as he approached the podium. The Rhode Island Democrat took a few minutes to celebrate, rattling off the stati…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d898ce685b5dd2a7042de2c1a9509954d7f587c5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Albums of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It is never a bad time to take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the absurd in the tragic and wisdom in heartbreak, and to give it a melody that stakes a shared place in our lives. A great album deserves our concentrated attention, which, of course, the handful of tech billionaires pulling the strings on our society would rather siphon. For the list of 10 below—which larg…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Permitting Bill's R…</text>
+      <text hint-style="caption">The 10 Best Albums of 2…</text>
     </binding>
   </visual>
 </tile>
