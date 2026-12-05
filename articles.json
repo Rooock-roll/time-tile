@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-05T09:15:43.578400+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-05T09:31:00.845026+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
     "Democrats Have Secured the Largest House Majority in More Than 30 Years",
     "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
     "The Permitting Bill's Real Climate Test Starts Now",
-    "The 10 Best Albums of 2026",
-    "Pride and Prejudice Adaptations, Ranked From Worst to Best"
+    "The 10 Best Albums of 2026"
   ],
   "articles": [
+    {
+      "title": "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
+      "summary": "After surging in 2020 and 2021, shooting deaths in the United States have fallen, a trend that continued in the first half of 2026, according to the Gun Violence Archive (GVA). Meanwhile, gun sales estimates rose year over year for seven straight months through August. These trends may seem at odds. But experts say more gun sales don’t necessarily mean more people have access to guns: Someone who already owns a gun can buy another. What national sales figures can’t tell researchers is how often a purchase gives som",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6270d146fc9a7941/6b070ee26465591aa2994ec5/GettyImages-1038012210.jpg?branch=production"
+    },
     {
       "title": "Democrats Have Secured the Largest House Majority in More Than 30 Years",
       "summary": "Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many political pundits have described as a “repudiation” of th",
@@ -29,11 +34,6 @@
       "title": "The 10 Best Albums of 2026",
       "summary": "It is never a bad time to take stock of what music is for: communication, connection, historical record. To offer beauty and newness, but reality, too; to find the absurd in the tragic and wisdom in heartbreak, and to give it a melody that stakes a shared place in our lives. A great album deserves our concentrated attention, which, of course, the handful of tech billionaires pulling the strings on our society would rather siphon. For the list of 10 below—which largely eschews the too-homogenous pop charts—I recomme",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb1ecdc26e4359408/6b11ed1d44ab4e0cee28b57f/Kim-gordon-play-me.png?branch=production"
-    },
-    {
-      "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-      "summary": "An anxiously anticipated new Pride and Prejudice miniseries has arrived, and the verdict (mine, at least) is in: It’s good! But that doesn’t make it unique among such adaptations. Janeites and rom-com diehards who have already torn through every screen version they can get their hands on will, then, wonder how it compares to the many movies and shows they’ve already seen. In search of an answer, I revisited the five best-known and most streamable P and P s—an onerous task for a Jane Austen lover, I assure you. (The",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81dfe5b88d52368e/6b1301649a20bc9066906817/pride_and_prejudice_(1).png?branch=production"
     }
   ]
 }
