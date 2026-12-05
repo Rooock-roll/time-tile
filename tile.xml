@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f99a82191075c324fcc4fea366fb40e2d0168c7/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@daece2126e63282e5a68c4ecb6690ec5f9518684/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f99a82191075c324fcc4fea366fb40e2d0168c7/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 ye…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@daece2126e63282e5a68c4ecb6690ec5f9518684/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the R…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f99a82191075c324fcc4fea366fb40e2d0168c7/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many politi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@daece2126e63282e5a68c4ecb6690ec5f9518684/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told r…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Democrats Have Secured …</text>
+      <text hint-style="caption">Why Ukraine’s Bid for N…</text>
     </binding>
   </visual>
 </tile>
