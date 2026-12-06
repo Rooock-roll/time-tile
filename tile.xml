@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8c5e306b9ac17a6be0fba6b494466b5f4290ea9/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@182fd12f2b28d749b7a154e4e3a3be9f8fa4b8ae/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8c5e306b9ac17a6be0fba6b494466b5f4290ea9/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the R…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@182fd12f2b28d749b7a154e4e3a3be9f8fa4b8ae/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8c5e306b9ac17a6be0fba6b494466b5f4290ea9/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told r…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@182fd12f2b28d749b7a154e4e3a3be9f8fa4b8ae/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting on Jan. 1, 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth S…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Why Ukraine’s Bid for N…</text>
+      <text hint-style="caption">Trump Names Michael Wal…</text>
     </binding>
   </visual>
 </tile>
