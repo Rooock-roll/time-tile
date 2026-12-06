@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7df91634e5fbbb8f7b40c986d4e71346a20fbabf/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@890d0fd075f17ebf00ac1cc43648cb78e202b2d2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7df91634e5fbbb8f7b40c986d4e71346a20fbabf/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@890d0fd075f17ebf00ac1cc43648cb78e202b2d2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7df91634e5fbbb8f7b40c986d4e71346a20fbabf/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Names Michael Waltz as Next White House Press Secretary</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting on Jan. 1, 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth S…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@890d0fd075f17ebf00ac1cc43648cb78e202b2d2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the 1980s. In August, Iran’s supreme leader, Ayatollah Mojtaba Khamenei, chose him to run the country’s Supreme National Security Council (SNSC), the body responsible for national security policy . Since a U.S.-Israeli strike on Feb. 28 killed his predecessor and father, Ayatollah Ali Khamenei , his wife, hi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Names Michael Wal…</text>
+      <text hint-style="caption">Tehran Games: Khamenei,…</text>
     </binding>
   </visual>
 </tile>
