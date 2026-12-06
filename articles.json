@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-06T21:01:14.897444+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-06T21:15:43.750287+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
     "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
     "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
     "Trump Names Michael Waltz as Next White House Press Secretary",
-    "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-    "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?"
+    "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran"
   ],
   "articles": [
+    {
+      "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+      "summary": "Gadi Eisenkot , the former Israeli military chief, told President Isaac Herzog on Sunday that he was ready to put a new government before parliament, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read more: The Former General Who Could End the Netanyahu Era Eisenkot still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’s political spectrum, w",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd6559a809ff7ea2e/6b15c7081e6e9a1ef0945d30/GettyImages-2306264187.jpg?branch=production"
+    },
     {
       "title": "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
       "summary": "Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his final two years in Congress confronting President Donald Trump. Speaking from the 40th floor of 7 World Trade Center in Manhattan, the 76-year-old Democrat said he and his wife, Iris Weinshall, had discussed retirement years earlier, but Trump’s return to the White House had prompted him to postpone those plans. Read more: The Base Wants Someone Else. Sc",
@@ -29,11 +34,6 @@
       "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
       "summary": "The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the 1980s. In August, Iran’s supreme leader, Ayatollah Mojtaba Khamenei, chose him to run the country’s Supreme National Security Council (SNSC), the body responsible for national security policy . Since a U.S.-Israeli strike on Feb. 28 killed his predecessor and father, Ayatollah Ali Khamenei , his wife, his son, and injured him, Mojtaba Khamenei has not be",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt138f213b49bb2082/6b132887646559731499eae9/Mohsen-Rezaei.jpg?branch=production"
-    },
-    {
-      "title": "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
-      "summary": "Content warning: This article discusses suicide and gun violence. If you or someone you know needs support, call 988 or text 988 to reach the Suicide & Crisis Lifeline in the U.S. After surging in 2020 and 2021, shooting deaths in the United States have fallen, a trend that continued in the first half of 2026, according to the Gun Violence Archive (GVA). Meanwhile, gun sales estimates rose year over year for seven straight months through August. These trends may seem at odds. But experts say more gun sales don’t ne",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6270d146fc9a7941/6b070ee26465591aa2994ec5/GettyImages-1038012210.jpg?branch=production"
     }
   ]
 }
