@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09f7991b6f7023909714a475615bbfec2fb5f9ea/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@470128a18289afbaf483db516fd2d2eedbc468cb/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09f7991b6f7023909714a475615bbfec2fb5f9ea/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@470128a18289afbaf483db516fd2d2eedbc468cb/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The United Nations Interim Force in Lebanon (UNIFIL), a U.N. peacekeeping force that has been operating along the Israel – Lebanon border for close to 50 years , is…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09f7991b6f7023909714a475615bbfec2fb5f9ea/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@470128a18289afbaf483db516fd2d2eedbc468cb/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The United Nations Interim Force in Lebanon (UNIFIL), a U.N. peacekeeping force that has been operating along the Israel – Lebanon border for close to 50 years , is set to end its mandate on Dec. 31. After that, UNIFIL will have up to one year to withdraw its roughly 7,500 peacekeepers from southern Lebanon, where they have operated alongside the Lebanese army. UNIFIL’s departure would remove a longstanding communication channel between the Lebanese Armed Forces (L…</text>
     </binding>
