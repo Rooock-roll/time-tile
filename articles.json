@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-06T15:30:55.588937+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-06T15:45:43.629605+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
     "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
     "Trump Names Michael Waltz as Next White House Press Secretary",
     "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-    "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
-    "Democrats Have Secured the Largest House Majority in More Than 30 Years"
+    "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?"
   ],
   "articles": [
+    {
+      "title": "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
+      "summary": "Senator Chuck Schumer of New York will not seek reelection in 2028, he told the New York Times in an interview published Sunday, setting an end date for a congressional career spanning nearly half a century. “It’s time to pass the torch,” the 76-year-old Democrat told the newspaper. He plans to spend his final two years in office as Senate majority leader, a position he will return to in January after Democrats secured a 56–44 majority in the Nov. 3 midterm elections. Read more: The Senators Who Voted for Van Holle",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90214dea29fe5c94/6b157bdfffd002be156cbdf8/GettyImages-2307260420.jpg?branch=production"
+    },
     {
       "title": "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
       "summary": "The United Nations Interim Force in Lebanon (UNIFIL), a U.N. peacekeeping force that has been operating along the Israel – Lebanon border for close to 50 years , is set to end its mandate on Dec. 31. After that, UNIFIL will have up to one year to withdraw its roughly 7,500 peacekeepers from southern Lebanon, where they have operated alongside the Lebanese army. UNIFIL’s departure would remove a longstanding communication channel between the Lebanese Armed Forces (LAF) and the Israeli military, complicating efforts ",
@@ -29,11 +34,6 @@
       "title": "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
       "summary": "Content warning: This article discusses suicide and gun violence. If you or someone you know needs support, call 988 or text 988 to reach the Suicide & Crisis Lifeline in the U.S. After surging in 2020 and 2021, shooting deaths in the United States have fallen, a trend that continued in the first half of 2026, according to the Gun Violence Archive (GVA). Meanwhile, gun sales estimates rose year over year for seven straight months through August. These trends may seem at odds. But experts say more gun sales don’t ne",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6270d146fc9a7941/6b070ee26465591aa2994ec5/GettyImages-1038012210.jpg?branch=production"
-    },
-    {
-      "title": "Democrats Have Secured the Largest House Majority in More Than 30 Years",
-      "summary": "Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many political pundits have described as a “repudiation” of th",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8301940e09080259/6b133d611b16e902c318a155/jeffries-house-democrats-midterm-elections.jpg?branch=production"
     }
   ]
 }
