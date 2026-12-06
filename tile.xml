@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b9164ca04f2fdd31c3e4aecd5460916b8b8d3b09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2207a41d20da401ee47a3c2c0347ad1adb16cfc9/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b9164ca04f2fdd31c3e4aecd5460916b8b8d3b09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2207a41d20da401ee47a3c2c0347ad1adb16cfc9/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the R…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b9164ca04f2fdd31c3e4aecd5460916b8b8d3b09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2207a41d20da401ee47a3c2c0347ad1adb16cfc9/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Ukraine’s Bid for NATO Membership Remains So Divisive</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told r…</text>
     </binding>
