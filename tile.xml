@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7411ad14f56d83601bc1db456682717b0dc96136/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5bbeec5599bedda5d3194b0d65333b4178eb57ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7411ad14f56d83601bc1db456682717b0dc96136/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Content warning: This article discusses suicide and gun violence. If you or someone you know needs support, call 988 or text 988 to reach the Suicide &amp; Crisis Lifel…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5bbeec5599bedda5d3194b0d65333b4178eb57ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 ye…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7411ad14f56d83601bc1db456682717b0dc96136/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Content warning: This article discusses suicide and gun violence. If you or someone you know needs support, call 988 or text 988 to reach the Suicide &amp; Crisis Lifeline in the U.S. After surging in 2020 and 2021, shooting deaths in the United States have fallen, a trend that continued in the first half of 2026, according to the Gun Violence Archive (GVA). Meanwhile, gun sales estimates rose year over year for seven straight months through August. These trends may se…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5bbeec5599bedda5d3194b0d65333b4178eb57ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Have Secured the Largest House Majority in More Than 30 Years</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many politi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Americans Are Buying Mo…</text>
+      <text hint-style="caption">Democrats Have Secured …</text>
     </binding>
   </visual>
 </tile>
