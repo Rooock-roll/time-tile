@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-06T13:15:44.142458+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-06T13:30:56.635805+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
     "Trump Names Michael Waltz as Next White House Press Secretary",
     "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
     "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
-    "Democrats Have Secured the Largest House Majority in More Than 30 Years",
-    "Why Ukraine’s Bid for NATO Membership Remains So Divisive"
+    "Democrats Have Secured the Largest House Majority in More Than 30 Years"
   ],
   "articles": [
+    {
+      "title": "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
+      "summary": "The United Nations Interim Force in Lebanon (UNIFIL), a U.N. peacekeeping force that has been operating along the Israel – Lebanon border for close to 50 years , is set to end its mandate on Dec. 31. After that, UNIFIL will have up to one year to withdraw its roughly 7,500 peacekeepers from southern Lebanon, where they have operated alongside the Lebanese army. UNIFIL’s departure would remove a longstanding communication channel between the Lebanese Armed Forces (LAF) and the Israeli military, complicating efforts ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6457ecb5965ead5c/6b1447241b16e9a0f718e2da/GettyImages-2303917873.jpg?branch=production"
+    },
     {
       "title": "Trump Names Michael Waltz as Next White House Press Secretary",
       "summary": "President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting on Jan. 1, 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth Social . “He also served with Distinction and Honor ",
@@ -29,11 +34,6 @@
       "title": "Democrats Have Secured the Largest House Majority in More Than 30 Years",
       "summary": "Democrats have officially won 260 seats in the House of Representatives , marking the largest majority either party has held in the lower chamber in more than 30 years. The party reached that milestone on Thursday evening, when The Associated Press called a Minnesota race for the Democratic challenger, Jake Johnson, following a days-long recount . The result was just the latest in a series of upsets and seat-flips in this year’s midterm elections, which many political pundits have described as a “repudiation” of th",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8301940e09080259/6b133d611b16e902c318a155/jeffries-house-democrats-midterm-elections.jpg?branch=production"
-    },
-    {
-      "title": "Why Ukraine’s Bid for NATO Membership Remains So Divisive",
-      "summary": "Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated amid efforts to end the Russia-Ukraine war. NATO’s Secretary General Mark Rutte earlier this week repeated that the alliance considers Ukraine to be on an “irreversible path” toward membership, yet admitted a key stumbling block remains in place. “At the moment, there is no consensus about NATO membership for Ukraine,” he told reporters in Brussels. In accordance with NATO’s fou",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt66be140b587126b2/6b115f77d2065da178e19dad/ukraine-nato-membership-dec3.jpg?branch=production"
     }
   ]
 }
