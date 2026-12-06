@@ -2,18 +2,18 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938f02548975b7e530e97db896eeb0aa3bc8ba38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac724eb42681bf1cca8da15709d9981b9ff1645c/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938f02548975b7e530e97db896eeb0aa3bc8ba38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac724eb42681bf1cca8da15709d9981b9ff1645c/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, bringing his nearly half-century congressional career to a close at the…</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@938f02548975b7e530e97db896eeb0aa3bc8ba38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac724eb42681bf1cca8da15709d9981b9ff1645c/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, bringing his nearly half-century congressional career to a close at the end of his current term. “It’s time to pass the torch,” the 76-year-old Democrat told the New York Times , which first reported his decision. He plans to spend his final two years in office as Senate majority leader, a position he will return to in January after Democrats secured a 56–44 majority in the…</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his final two years in Congress confronting President Donald Trump. Speaking from the 40th floor of 7 World Trade Center in Manhattan, the 76-year-old Democrat said he and his wife, Iris Weinshall, had discussed retirement years earlier, but Trump’s return to the White House had prompted him to postpone thos…</text>
     </binding>
     <binding template="TileSmall">
       <text hint-style="caption">Chuck Schumer to Retire…</text>
