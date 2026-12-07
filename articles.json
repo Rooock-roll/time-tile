@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-07T11:45:47.263492+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-07T12:01:18.267869+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
+    "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
+    "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
     "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
-    "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-    "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
-    "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
-    "Trump Names Michael Waltz as Next White House Press Secretary"
+    "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu"
   ],
   "articles": [
+    {
+      "title": "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
+      "summary": "A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activists and their supporters have called for the government to lower the voting age to 16. Their calls, which have gained steam among some politicians and academics, come after mid-September protests over a lack of funding for schools spiralled into weeks of nationwide demonstrations over the cost of living. The demand has become an increasingly hot topic as",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00ced3a4e70cfe1/6b16924f679229c9a44763fa/france_strike.jpg?branch=production"
+    },
+    {
+      "title": "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
+      "summary": "The January 2025 Los Angeles wildfires destroyed more than 16,000 structures . But the damage cannot be measured only by what burned. Thousands of homes remained standing as smoke and ash settled inside them. For many families, including my own, the fire left another disaster: the possibility that our homes, and the things inside them, are no longer safe and could make us very, very sick. The night of the Eaton Fire , my partner and I watched the flames get closer and closer from our bedroom window. We did not slee",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd335f6b89fcf31e8/6b13263fede4c3e5bc6da50c/still-standing-altadena-fires.jpg?branch=production"
+    },
+    {
+      "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+      "summary": "Days after Nvidia CEO Jensen Huang's congressional testimony put a spotlight on the US-China race over artificial intelligence, a rising star in the Senate is offering one of the most sweeping proposals to rein in the technology, arguing that doing so is a pressing matter of national security. In an interview with TIME on Sunday, Senator Elissa Slotkin for the first time called for an immediate pause on the development of the most advanced AI models, the construction of new data centers, and the sale of powerful ch",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6cca35a64d9c38e6/6b15e893c36c2220051c07d0/GettyImages-2304067804.jpg?branch=production"
+    },
     {
       "title": "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
       "summary": "The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on Dec. 4 when another American aircraft “incorrectly targeted” it. The U.S. F-16 pilot made an emergency ejection near the coast of Oman, according to the U.S. Central Command, which has operational jurisdiction over parts of the Middle East, and was rescued by a drone boat. The pilot is in “ good condition ,” CENTCOM added. An investigation into the incide",
@@ -19,21 +34,6 @@
       "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
       "summary": "Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read More: The Former General Who Could End the Netanyahu Era The former Israeli military chief still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’s political spectrum, with support from Arab-led fa",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd6559a809ff7ea2e/6b15c7081e6e9a1ef0945d30/GettyImages-2306264187.jpg?branch=production"
-    },
-    {
-      "title": "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
-      "summary": "Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his final two years in Congress confronting President Donald Trump. Speaking from the 40th floor of 7 World Trade Center in Manhattan, the 76-year-old Democrat said he and his wife, Iris Weinshall, had discussed retirement years earlier, but Trump’s return to the White House had prompted him to postpone those plans. Read more: The Base Wants Someone Else. Sc",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90214dea29fe5c94/6b157bdfffd002be156cbdf8/GettyImages-2307260420.jpg?branch=production"
-    },
-    {
-      "title": "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
-      "summary": "The United Nations Interim Force in Lebanon (UNIFIL), a U.N. peacekeeping force that has been operating along the Israel – Lebanon border for close to 50 years , is set to end its mandate on Dec. 31. After that, UNIFIL will have up to one year to withdraw its roughly 7,500 peacekeepers from southern Lebanon, where they have operated alongside the Lebanese army. UNIFIL’s departure would remove a longstanding communication channel between the Lebanese Armed Forces (LAF) and the Israeli military, complicating efforts ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6457ecb5965ead5c/6b1447241b16e9a0f718e2da/GettyImages-2303917873.jpg?branch=production"
-    },
-    {
-      "title": "Trump Names Michael Waltz as Next White House Press Secretary",
-      "summary": "President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting on Jan. 1, 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth Social . “He also served with Distinction and Honor ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt169cd3af78a50a6f/6b1409f46a4417b879bbe8db/AP25121460444082.jpg?branch=production"
     }
   ]
 }
