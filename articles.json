@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-07T15:01:17.998314+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-07T15:15:46.006313+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Short Bursts of Exercise May Be Better for Blood Sugar",
+    "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
     "Paid Leave Is Childcare",
     "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
-    "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
-    "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’"
+    "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back"
   ],
   "articles": [
+    {
+      "title": "Short Bursts of Exercise May Be Better for Blood Sugar",
+      "summary": "Exercise is good for you . Sitting is bad for you . These are mantras that scientists who study exercise have worked hard to get out into the world. But exactly how to best act on them is still being researched. Take walking, which has been established as a very healthy thing to do. But is it better to go for a long walk in the morning, say, or to take a handful of shorter walks that break up a day of sitting? That’s the question asked by researchers behind a new paper in the journal Obesity , where obese or overwe",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06faa90567864191/6b16868bf4bda5a014693931/GettyImages-2304468584.jpg?branch=production"
+    },
+    {
+      "title": "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
+      "summary": "For the record, Nathan Fielder has not paid much mind to how he scrambles eggs. “I have never thought about, ‘Do I do it hard or soft?’” he says. “I think I, like, probably try to get it so the yellow part and the clear part, it all looks one color.” He certainly wouldn’t presume to push his method as the best. Some people have told him to add milk or cream. When a reporter suggests (erroneously) that that sounds more like an omelet, he does not correct her. Scrambling eggs is very much a subject of discussion amon",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc62910b68de1ba86/6b16ac0dbd5a651dab027189/TIM261228-Entertainer-Cover.jpg?branch=production"
+    },
     {
       "title": "Paid Leave Is Childcare",
       "summary": "In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink what counts as childcare. Childcare is covered when ",
@@ -24,16 +34,6 @@
       "title": "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
       "summary": "The January 2025 Los Angeles wildfires destroyed more than 16,000 structures . But the damage cannot be measured only by what burned. Thousands of homes remained standing as smoke and ash settled inside them. For many families, including my own, the fire left another disaster: the possibility that our homes, and the things inside them, are no longer safe and could make us very, very sick. The night of the Eaton Fire , my partner and I watched the flames get closer and closer from our bedroom window. We did not slee",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd335f6b89fcf31e8/6b13263fede4c3e5bc6da50c/still-standing-altadena-fires.jpg?branch=production"
-    },
-    {
-      "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-      "summary": "Days after Nvidia CEO Jensen Huang's congressional testimony put a spotlight on the US-China race over artificial intelligence, a rising star in the Senate is offering one of the most sweeping proposals to rein in the technology, arguing that doing so is a pressing matter of national security. In an interview with TIME on Sunday, Senator Elissa Slotkin for the first time called for an immediate pause on the development of the most advanced AI models, the construction of new data centers, and the sale of powerful ch",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6cca35a64d9c38e6/6b15e893c36c2220051c07d0/GettyImages-2304067804.jpg?branch=production"
-    },
-    {
-      "title": "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
-      "summary": "The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on Dec. 4 when another American aircraft “incorrectly targeted” it. The U.S. F-16 pilot made an emergency ejection near the coast of Oman, according to the U.S. Central Command, which has operational jurisdiction over parts of the Middle East, and was rescued by a drone boat. The pilot is in “ good condition ,” CENTCOM added. An investigation into the incide",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb8d46a233b6e4fd7/6b1675171f48096f7388fa0b/fighter-jet-f-16.jpg?branch=production"
     }
   ]
 }
