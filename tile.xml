@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6492b07a5bd776ad18b9e553fc1aa8532fd1237/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3aeaebd580c53943d672e5460dd15cb829cf743d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6492b07a5bd776ad18b9e553fc1aa8532fd1237/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3aeaebd580c53943d672e5460dd15cb829cf743d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Days after Nvidia CEO Jensen Huang's congressional testimony put a spotlight on the US-China race over artificial intelligence, a rising star in the Senate is offer…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6492b07a5bd776ad18b9e553fc1aa8532fd1237/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3aeaebd580c53943d672e5460dd15cb829cf743d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Days after Nvidia CEO Jensen Huang's congressional testimony put a spotlight on the US-China race over artificial intelligence, a rising star in the Senate is offering one of the most sweeping proposals to rein in the technology, arguing that doing so is a pressing matter of national security. In an interview with TIME on Sunday, Senator Elissa Slotkin for the first time called for an immediate pause on the development of the most advanced AI models, the constructi…</text>
     </binding>
