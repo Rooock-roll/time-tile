@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-07T10:45:42.560483+00:00",
+  "updated": "2026-12-07T11:01:21.409993+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
     "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
     "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
     "The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave",
-    "Trump Names Michael Waltz as Next White House Press Secretary",
-    "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran"
+    "Trump Names Michael Waltz as Next White House Press Secretary"
   ],
   "articles": [
+    {
+      "title": "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
+      "summary": "The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on Dec. 4 when another American aircraft “incorrectly targeted” it. The U.S. F-16 pilot made an emergency ejection near the coast of Oman, according to the U.S. Central Command, which has operational jurisdiction over parts of the Middle East, and was rescued by a drone boat. The pilot is in “ good condition ,” CENTCOM added. An investigation into the incide",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb8d46a233b6e4fd7/6b1675171f48096f7388fa0b/fighter-jet-f-16.jpg?branch=production"
+    },
     {
       "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
       "summary": "Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read More: The Former General Who Could End the Netanyahu Era The former Israeli military chief still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’s political spectrum, with support from Arab-led fa",
@@ -29,11 +34,6 @@
       "title": "Trump Names Michael Waltz as Next White House Press Secretary",
       "summary": "President Donald Trump announced late Friday that Michael Waltz , the U.S. Ambassador to the United Nations, would be the next White House Press Secretary starting on Jan. 1, 2027. “Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations,” Trump wrote in a note of congratulations on Truth Social . “He also served with Distinction and Honor ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt169cd3af78a50a6f/6b1409f46a4417b879bbe8db/AP25121460444082.jpg?branch=production"
-    },
-    {
-      "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-      "summary": "The new face of the Islamic Republic of Iran is an old one. Mohsen Rezaei, now 72, commanded the Islamic Revolutionary Guards Corps during the Iran-Iraq war of the 1980s. In August, Iran’s supreme leader, Ayatollah Mojtaba Khamenei, chose him to run the country’s Supreme National Security Council (SNSC), the body responsible for national security policy . Since a U.S.-Israeli strike on Feb. 28 killed his predecessor and father, Ayatollah Ali Khamenei , his wife, his son, and injured him, Mojtaba Khamenei has not be",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt138f213b49bb2082/6b132887646559731499eae9/Mohsen-Rezaei.jpg?branch=production"
     }
   ]
 }
