@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-07T22:31:03.242981+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-07T22:45:43.230985+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance",
     "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
     "What to Know About Dr. Sara Brenner, the FDA's New Leader",
     "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
-    "The 10 Best Movie Performances of 2026",
-    "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe"
+    "The 10 Best Movie Performances of 2026"
   ],
   "articles": [
+    {
+      "title": "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance",
+      "summary": "Leaders on the House and Senate agriculture committees have reached an agreement to delay major changes in how Supplemental Nutrition Assistance Program (SNAP) benefits are funded for two years as part of the long-awaited Farm Bill , marking a significant win for Democrats in negotiations over the legislation. The bipartisan bill, which lawmakers are seeking to pass by the end of the year, would push the start date for new SNAP requirements outlined under President Donald Trump’s One Big Beautiful Bill from fiscal ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt31486d341e33160c/6b172cb1ffd00277fe6cd28b/klobuchar-farm-bill-snap.jpg?branch=production"
+    },
     {
       "title": "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
       "summary": "Sen. Chris Murphy plans to head home from a rehabilitation facility on Tuesday, more than a month after a stroke appeared to sideline the Democratic rising star, who is in line for a powerful position when his party takes over the Senate in January. “Hey, Chris Murphy here letting you know that I'm going to be alright,” the Connecticut Democrat said in a video posted to social media on Monday. “I've luckily had one of those strokes that you can completely recover from. But my whole recovery has been easier because ",
@@ -29,11 +34,6 @@
       "title": "The 10 Best Movie Performances of 2026",
       "summary": "I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of view. We think a lot about who’s behind the camera, ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt11a4e077d55b7871/6b13373ce196fd7f76dcdc9a/Virginie-Efira-All-of-a-Sudden.jpg?branch=production"
-    },
-    {
-      "title": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
-      "summary": "Ukrainian President Volodymyr Zelensky said Russia plans to increase hybrid attacks on the U.K. and other European nations as he issued a stark warning upon his arrival in London. “For [Moscow] it’s very important to destroy financial markets and this is one of the huge financial centers,” Zelensky told Britain’s Telegraph newspaper. “A lot of hybrid attacks will be on your country and on other countries.” Zelensky insisted that Moscow under Russian President Vladimir Putin “hates” the U.K. and views the nation—whi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blteb92d7e099a92cf6/6b16a9cbe1298048d68fd273/zelensky-russia-speech-dec7.jpg?branch=production"
     }
   ]
 }
