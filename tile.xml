@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4316c6cc38d7451b49a69be94f1b8e71e70ae9a9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478190c4a6a2fac73006a8dcd22133920f4f18db/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4316c6cc38d7451b49a69be94f1b8e71e70ae9a9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478190c4a6a2fac73006a8dcd22133920f4f18db/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4316c6cc38d7451b49a69be94f1b8e71e70ae9a9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478190c4a6a2fac73006a8dcd22133920f4f18db/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read More: The Former General Who Could End the Netanyahu Era The former Israeli military chief still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’…</text>
     </binding>
