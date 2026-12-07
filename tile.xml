@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@132428ee20403d916ea985d5e675061345238a9c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7076038cf8e1f9e63fc31ec1e6be5a8b50a83a7f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@132428ee20403d916ea985d5e675061345238a9c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7076038cf8e1f9e63fc31ec1e6be5a8b50a83a7f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@132428ee20403d916ea985d5e675061345238a9c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read more: The Former General Who Could End the Netanyahu Era The former Israeli military chief still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7076038cf8e1f9e63fc31ec1e6be5a8b50a83a7f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Chuck Schumer of New York announced Sunday that he will not seek reelection in 2028, saying he wanted more time with his family while pledging to spend his final two years in Congress confronting President Donald Trump. Speaking from the 40th floor of 7 World Trade Center in Manhattan, the 76-year-old Democrat said he and his wife, Iris Weinshall, had discussed retirement years earlier, but Trump’s return to the White House had prompted him to postpone thos…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Eisenkot Says He Has Fo…</text>
+      <text hint-style="caption">Chuck Schumer to Retire…</text>
     </binding>
   </visual>
 </tile>
