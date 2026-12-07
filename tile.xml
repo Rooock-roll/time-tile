@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6db3061d42c3d0e373067af509bf5fbb31cf27c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d56049cf72160bff6ea54780fd9b4fc82ffe7179/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6db3061d42c3d0e373067af509bf5fbb31cf27c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d56049cf72160bff6ea54780fd9b4fc82ffe7179/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The January 2025 Los Angeles wildfires destroyed more than 16,000 structures . But the damage cannot be measured only by what burned. Thousands of homes remained st…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6db3061d42c3d0e373067af509bf5fbb31cf27c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activists and their supporters have called for the government to lower the voting age to 16. Their calls, which have gained steam among some politicians and academics, come after mid-September protests over a lack of funding for schools spiralled into weeks of nationwide demonstrations over the cost of living.…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d56049cf72160bff6ea54780fd9b4fc82ffe7179/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The January 2025 Los Angeles wildfires destroyed more than 16,000 structures . But the damage cannot be measured only by what burned. Thousands of homes remained standing as smoke and ash settled inside them. For many families, including my own, the fire left another disaster: the possibility that our homes, and the things inside them, are no longer safe and could make us very, very sick. The night of the Eaton Fire , my partner and I watched the flames get closer …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">French Teens Demand Rig…</text>
+      <text hint-style="caption">My Home Survived the Lo…</text>
     </binding>
   </visual>
 </tile>
