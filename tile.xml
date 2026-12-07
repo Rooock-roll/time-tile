@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1aa3e3ee600750d9d84a97df1d26addcb30fe97c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5cec647905bfc475b34d7eda76c1bf76b2791004/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Nathan Fielder Is TIME’s 2026 Entertainer of the Year</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1aa3e3ee600750d9d84a97df1d26addcb30fe97c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5cec647905bfc475b34d7eda76c1bf76b2791004/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Nathan Fielder Is TIME’s 2026 Entertainer of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the record, Nathan Fielder has not paid much mind to how he scrambles eggs. “I have never thought about, ‘Do I do it hard or soft?’” he says. “I think I, like, …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1aa3e3ee600750d9d84a97df1d26addcb30fe97c/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5cec647905bfc475b34d7eda76c1bf76b2791004/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Nathan Fielder Is TIME’s 2026 Entertainer of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the record, Nathan Fielder has not paid much mind to how he scrambles eggs. “I have never thought about, ‘Do I do it hard or soft?’” he says. “I think I, like, probably try to get it so the yellow part and the clear part, it all looks one color.” He certainly wouldn’t presume to push his method as the best. Some people have told him to add milk or cream. When a reporter suggests (erroneously) that that sounds more like an omelet, he does not correct her. Scramb…</text>
     </binding>
