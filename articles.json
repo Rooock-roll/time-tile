@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-07T21:15:44.027604+00:00",
+  "updated": "2026-12-07T21:31:05.589469+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
     "What to Know About Dr. Sara Brenner, the FDA's New Leader",
     "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
     "The 10 Best Movie Performances of 2026",
-    "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
-    "Short Bursts of Exercise May Be Better for Blood Sugar"
+    "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe"
   ],
   "articles": [
+    {
+      "title": "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
+      "summary": "Sen. Chris Murphy plans to head home from a rehabilitation facility on Tuesday, more than a month after a stroke appeared to sideline the Democratic rising star, who is in line for a powerful position when his party takes over the Senate in January. “Hey, Chris Murphy here letting you know that I'm going to be alright,” the Connecticut Democrat said in a video posted to social media on Monday. “I've luckily had one of those strokes that you can completely recover from. But my whole recovery has been easier because ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7b3439bfef840ed7/6b1715d228252646d67e7e23/GettyImages-2289530066.jpg?branch=production"
+    },
     {
       "title": "What to Know About Dr. Sara Brenner, the FDA's New Leader",
       "summary": "U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a physician by training and supporter of the Make America Healthy Again (MAHA) movement, has been appointed acting commissioner of the agency, Kennedy said in a social media post on Nov. 30. Brenner briefly held the same post at the beginning of President Donald Trump’s second term. She most recently served as an advisor to Kennedy in HHS. “Dr. Brenner know",
@@ -29,11 +34,6 @@
       "title": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
       "summary": "Ukrainian President Volodymyr Zelensky said Russia plans to increase hybrid attacks on the U.K. and other European nations as he issued a stark warning upon his arrival in London. “For [Moscow] it’s very important to destroy financial markets and this is one of the huge financial centers,” Zelensky told Britain’s Telegraph newspaper. “A lot of hybrid attacks will be on your country and on other countries.” Zelensky insisted that Moscow under Russian President Vladimir Putin “hates” the U.K. and views the nation—whi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blteb92d7e099a92cf6/6b16a9cbe1298048d68fd273/zelensky-russia-speech-dec7.jpg?branch=production"
-    },
-    {
-      "title": "Short Bursts of Exercise May Be Better for Blood Sugar",
-      "summary": "Exercise is good for you . Sitting is bad for you . These are mantras that scientists who study exercise have worked hard to get out into the world. But exactly how to best act on them is still being researched. Take walking, which has been established as a very healthy thing to do. But is it better to go for a long walk in the morning, say, or to take a handful of shorter walks that break up a day of sitting? That’s the question asked by researchers behind a new paper in the journal Obesity , where obese or overwe",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06faa90567864191/6b16868bf4bda5a014693931/GettyImages-2304468584.jpg?branch=production"
     }
   ]
 }
