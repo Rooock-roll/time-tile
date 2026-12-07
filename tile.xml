@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d20f9c965dfb99d6ccc9ddd6065b2ed9856ee80/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4880439baa604c6fc1ea39cbbcd32ba28ea8f28d/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d20f9c965dfb99d6ccc9ddd6065b2ed9856ee80/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4880439baa604c6fc1ea39cbbcd32ba28ea8f28d/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukrainian President Volodymyr Zelensky said Russia plans to increase hybrid attacks on the U.K. and other European nations as he issued a stark warning upon his arr…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9d20f9c965dfb99d6ccc9ddd6065b2ed9856ee80/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4880439baa604c6fc1ea39cbbcd32ba28ea8f28d/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukrainian President Volodymyr Zelensky said Russia plans to increase hybrid attacks on the U.K. and other European nations as he issued a stark warning upon his arrival in London. “For [Moscow] it’s very important to destroy financial markets and this is one of the huge financial centers,” Zelensky told Britain’s Telegraph newspaper. “A lot of hybrid attacks will be on your country and on other countries.” Zelensky insisted that Moscow under Russian President Vladi…</text>
     </binding>
