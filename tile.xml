@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@518ac058d5c6fcdca7ed0946a66d131f84babe40/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6ba72bc78ca01a1439603c5f77a467a9c167c3b9/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@518ac058d5c6fcdca7ed0946a66d131f84babe40/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6ba72bc78ca01a1439603c5f77a467a9c167c3b9/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@518ac058d5c6fcdca7ed0946a66d131f84babe40/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6ba72bc78ca01a1439603c5f77a467a9c167c3b9/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activists and their supporters have called for the government to lower the voting age to 16. Their calls, which have gained steam among some politicians and academics, come after mid-September protests over a lack of funding for schools spiralled into weeks of nationwide demonstrations over the cost of living.…</text>
     </binding>
