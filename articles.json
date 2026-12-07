@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-07T18:15:47.432104+00:00",
+  "updated": "2026-12-07T18:31:06.147417+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "What to Know About Dr. Sara Brenner, the FDA's New Leader",
+    "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
     "The 10 Best Movie Performances of 2026",
     "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
-    "Short Bursts of Exercise May Be Better for Blood Sugar",
-    "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
-    "Paid Leave Is Childcare"
+    "Short Bursts of Exercise May Be Better for Blood Sugar"
   ],
   "articles": [
+    {
+      "title": "What to Know About Dr. Sara Brenner, the FDA's New Leader",
+      "summary": "U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a physician by training and supporter of the Make America Healthy Again (MAHA) movement, has been appointed acting commissioner of the agency, Kennedy said in a social media post on Nov. 30. Brenner briefly held the same post at the beginning of President Donald Trump’s second term. She most recently served as an advisor to Kennedy in HHS. “Dr. Brenner know",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt86f13363318be7d1/6b16e90f1e6e9a744e946ced/Sara_Brenner.jpg?branch=production"
+    },
+    {
+      "title": "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
+      "summary": "At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six years later, the British singer is up for Best New Artist at the 2027 Grammy Awards . If her younger self could see her now, Spiro says, she’d likely “fall on the floor.” We talk over Zoom in mid-November, the day after she received her nomination. She’s just wrapped the first leg of her My House Tour in Los Angeles. She’s feeling worn out and homesick ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte6470bae2f9ebe96/6b16e40a282526b0d17e7bfb/time-2026-breakthrough-of-the-year-sienna-spiro-02.jpg?branch=production"
+    },
     {
       "title": "The 10 Best Movie Performances of 2026",
       "summary": "I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of view. We think a lot about who’s behind the camera, ",
@@ -24,16 +34,6 @@
       "title": "Short Bursts of Exercise May Be Better for Blood Sugar",
       "summary": "Exercise is good for you . Sitting is bad for you . These are mantras that scientists who study exercise have worked hard to get out into the world. But exactly how to best act on them is still being researched. Take walking, which has been established as a very healthy thing to do. But is it better to go for a long walk in the morning, say, or to take a handful of shorter walks that break up a day of sitting? That’s the question asked by researchers behind a new paper in the journal Obesity , where obese or overwe",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06faa90567864191/6b16868bf4bda5a014693931/GettyImages-2304468584.jpg?branch=production"
-    },
-    {
-      "title": "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
-      "summary": "For the record, Nathan Fielder has not paid much mind to how he scrambles eggs. “I have never thought about, ‘Do I do it hard or soft?’” he says. “I think I, like, probably try to get it so the yellow part and the clear part, it all looks one color.” He certainly wouldn’t presume to push his method as the best. Some people have told him to add milk or cream. When a reporter suggests (erroneously) that that sounds more like an omelet, he does not correct her. Scrambling eggs is very much a subject of discussion amon",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc62910b68de1ba86/6b16ac0dbd5a651dab027189/TIM261228-Entertainer-Cover.jpg?branch=production"
-    },
-    {
-      "title": "Paid Leave Is Childcare",
-      "summary": "In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink what counts as childcare. Childcare is covered when ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd5087a1dd2a4ca65/6b163565363a269d58874f7e/paid-leave-childcare.jpg?branch=production"
     }
   ]
 }
