@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-07T16:45:43.653723+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-07T17:01:21.844818+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The 10 Best Movie Performances of 2026",
+    "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
     "Short Bursts of Exercise May Be Better for Blood Sugar",
     "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
-    "Paid Leave Is Childcare",
-    "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
-    "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back"
+    "Paid Leave Is Childcare"
   ],
   "articles": [
+    {
+      "title": "The 10 Best Movie Performances of 2026",
+      "summary": "I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of view. We think a lot about who’s behind the camera, ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt11a4e077d55b7871/6b13373ce196fd7f76dcdc9a/Virginie-Efira-All-of-a-Sudden.jpg?branch=production"
+    },
+    {
+      "title": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe",
+      "summary": "Ukrainian President Volodymyr Zelensky said Russia plans to increase hybrid attacks on the U.K. and other European nations as he issued a stark warning upon his arrival in London. “For [Moscow] it’s very important to destroy financial markets and this is one of the huge financial centers,” Zelensky told Britain’s Telegraph newspaper. “A lot of hybrid attacks will be on your country and on other countries.” Zelensky insisted that Moscow under Russian President Vladimir Putin “hates” the U.K. and views the nation—whi",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blteb92d7e099a92cf6/6b16a9cbe1298048d68fd273/zelensky-russia-speech-dec7.jpg?branch=production"
+    },
     {
       "title": "Short Bursts of Exercise May Be Better for Blood Sugar",
       "summary": "Exercise is good for you . Sitting is bad for you . These are mantras that scientists who study exercise have worked hard to get out into the world. But exactly how to best act on them is still being researched. Take walking, which has been established as a very healthy thing to do. But is it better to go for a long walk in the morning, say, or to take a handful of shorter walks that break up a day of sitting? That’s the question asked by researchers behind a new paper in the journal Obesity , where obese or overwe",
@@ -24,16 +34,6 @@
       "title": "Paid Leave Is Childcare",
       "summary": "In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink what counts as childcare. Childcare is covered when ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd5087a1dd2a4ca65/6b163565363a269d58874f7e/paid-leave-childcare.jpg?branch=production"
-    },
-    {
-      "title": "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
-      "summary": "A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activists and their supporters have called for the government to lower the voting age to 16. Their calls, which have gained steam among some politicians and academics, come after mid-September protests over a lack of funding for schools spiralled into weeks of nationwide demonstrations over the cost of living. The demand has become an increasingly hot topic as",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00ced3a4e70cfe1/6b16924f679229c9a44763fa/france_strike.jpg?branch=production"
-    },
-    {
-      "title": "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
-      "summary": "The January 2025 Los Angeles wildfires destroyed more than 16,000 structures . But the damage cannot be measured only by what burned. Thousands of homes remained standing as smoke and ash settled inside them. For many families, including my own, the fire left another disaster: the possibility that our homes, and the things inside them, are no longer safe and could make us very, very sick. The night of the Eaton Fire , my partner and I watched the flames get closer and closer from our bedroom window. We did not slee",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd335f6b89fcf31e8/6b13263fede4c3e5bc6da50c/still-standing-altadena-fires.jpg?branch=production"
     }
   ]
 }

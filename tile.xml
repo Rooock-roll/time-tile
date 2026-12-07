@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@70699592e41990382e2e544154b8fcab85b2d2cb/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Paid Leave Is Childcare</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b863d1a9d944f4dec15123c842f425fb28806a9e/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@70699592e41990382e2e544154b8fcab85b2d2cb/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Paid Leave Is Childcare</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the to…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b863d1a9d944f4dec15123c842f425fb28806a9e/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@70699592e41990382e2e544154b8fcab85b2d2cb/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Paid Leave Is Childcare</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink w…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b863d1a9d944f4dec15123c842f425fb28806a9e/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of v…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Paid Leave Is Childcare</text>
+      <text hint-style="caption">The 10 Best Movie Perfo…</text>
     </binding>
   </visual>
 </tile>
