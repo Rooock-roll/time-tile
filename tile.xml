@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f32e48192922c4518c3c499d504124e2250d7e0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e5a4e4ccdc8e0bfbfea7251bc481b9240eb8dcf9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Paid Leave Is Childcare</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f32e48192922c4518c3c499d504124e2250d7e0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on D…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e5a4e4ccdc8e0bfbfea7251bc481b9240eb8dcf9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Paid Leave Is Childcare</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the to…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f32e48192922c4518c3c499d504124e2250d7e0/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on Dec. 4 when another American aircraft “incorrectly targeted” it. The U.S. F-16 pilot made an emergency ejection near the coast of Oman, according to the U.S. Central Command, which has operational jurisdiction over parts of the Middle East, and was rescued by a drone boat. The pilot is in “ good condition…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e5a4e4ccdc8e0bfbfea7251bc481b9240eb8dcf9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Paid Leave Is Childcare</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink w…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Defense Department Drop…</text>
+      <text hint-style="caption">Paid Leave Is Childcare</text>
     </binding>
   </visual>
 </tile>

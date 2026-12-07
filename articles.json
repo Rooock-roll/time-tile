@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-07T12:31:32.420508+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-07T12:45:54.838258+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Paid Leave Is Childcare",
     "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
     "My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back",
     "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
-    "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu"
+    "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’"
   ],
   "articles": [
+    {
+      "title": "Paid Leave Is Childcare",
+      "summary": "In January, a new Congress will be sworn in, and many of its members won by promising to make life more affordable for America’s families. Childcare was near the top of the list. Nearly every candidate who ran on childcare won, including almost every Democrat who flipped a Republican seat. When it comes to what families need and deserve, the Overton window has never been wider. Now the leaders we elected have to meet the moment with big ideas. Here’s one: Rethink what counts as childcare. Childcare is covered when ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd5087a1dd2a4ca65/6b163565363a269d58874f7e/paid-leave-childcare.jpg?branch=production"
+    },
     {
       "title": "French Teens Demand Right to Vote at 16 Amid Protests Over School Conditions",
       "summary": "A growing number of teenagers in France want a say at the ballot box. Ahead of the country’s presidential election next year, a number of high school student activists and their supporters have called for the government to lower the voting age to 16. Their calls, which have gained steam among some politicians and academics, come after mid-September protests over a lack of funding for schools spiralled into weeks of nationwide demonstrations over the cost of living. The demand has become an increasingly hot topic as",
@@ -29,11 +34,6 @@
       "title": "Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’",
       "summary": "The Pentagon said Sunday it will no longer use the term “friendly fire” after the U.S. military announced that an F-16 fighter jet went down in the Middle East on Dec. 4 when another American aircraft “incorrectly targeted” it. The U.S. F-16 pilot made an emergency ejection near the coast of Oman, according to the U.S. Central Command, which has operational jurisdiction over parts of the Middle East, and was rescued by a drone boat. The pilot is in “ good condition ,” CENTCOM added. An investigation into the incide",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb8d46a233b6e4fd7/6b1675171f48096f7388fa0b/fighter-jet-f-16.jpg?branch=production"
-    },
-    {
-      "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-      "summary": "Gadi Eisenkot told Israeli President Isaac Herzog on Sunday that he had formed a new government, moving closer to replacing Prime Minister Benjamin Netanyahu after weeks of negotiations following an inconclusive election . Read More: The Former General Who Could End the Netanyahu Era The former Israeli military chief still needs to win a confidence vote in the Knesset before taking office. His proposed minority government would bring together parties across Israel’s political spectrum, with support from Arab-led fa",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd6559a809ff7ea2e/6b15c7081e6e9a1ef0945d30/GettyImages-2306264187.jpg?branch=production"
     }
   ]
 }
