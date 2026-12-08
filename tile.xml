@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8258df786173abd3d02b6cd7aced024ff73668d/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96e9a0d92af94063d948935189631baccb529efa/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8258df786173abd3d02b6cd7aced024ff73668d/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96e9a0d92af94063d948935189631baccb529efa/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8258df786173abd3d02b6cd7aced024ff73668d/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six years later, the British singer is up for Best New Artist at the 2027 Grammy Awards . If her younger self could see her now, Spiro says, she’d likely “fall on the floor.” We talk over Zoom in mid-November, the day after she received her nomination. She’s just wrapped the first leg of her My House Tour i…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96e9a0d92af94063d948935189631baccb529efa/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Movie Performances of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of v…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Sienna Spiro Is TIME’s …</text>
+      <text hint-style="caption">The 10 Best Movie Perfo…</text>
     </binding>
   </visual>
 </tile>
