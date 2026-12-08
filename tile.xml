@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69b52a7072e8b925e86e2080fbdc1a0290083f06/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0f57b3135d982889637d533c4e221ac65502b900/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69b52a7072e8b925e86e2080fbdc1a0290083f06/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0f57b3135d982889637d533c4e221ac65502b900/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Donald Trump is defending his Administration’s funneling of money from legal settlements with the U.S., including $300 million paid by social media giant TikTok , i…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69b52a7072e8b925e86e2080fbdc1a0290083f06/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0f57b3135d982889637d533c4e221ac65502b900/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Donald Trump is defending his Administration’s funneling of money from legal settlements with the U.S., including $300 million paid by social media giant TikTok , into his capital makeover project —a move that has been criticized even by members of his own party. “I made $10 billion for the country with that, and I’m entitled to use it for the enhancement of Washington,” the President said on the red carpet at the annual Kennedy Center Honors Monday evening. The Pr…</text>
     </binding>
