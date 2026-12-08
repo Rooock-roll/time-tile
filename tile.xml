@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@85eb88dc9ec4c6719db65bd4bdba69b08704c8c6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7693d5bd85a23fa8c020ee29295d2c423432cc2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@85eb88dc9ec4c6719db65bd4bdba69b08704c8c6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7693d5bd85a23fa8c020ee29295d2c423432cc2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has offered to meet calls from New York to Beijing for a crackdown on crime in the wake of the deadly beating of a Chinese immigrant by three…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@85eb88dc9ec4c6719db65bd4bdba69b08704c8c6/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7693d5bd85a23fa8c020ee29295d2c423432cc2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has offered to meet calls from New York to Beijing for a crackdown on crime in the wake of the deadly beating of a Chinese immigrant by three teenagers in Brooklyn. Thousands marched in New York over the weekend, chanting “Justice for Jacky” and holding banners that read “Chinese Lives Matter.” Jie Cai “Jacky” Liang died in hospital on Friday, more than a week after a group of teenagers allegedly attacked him while he was commuting home after…</text>
     </binding>
