@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-08T19:31:05.140539+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-08T19:46:02.212525+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The 10 Best Nonfiction Books of 2026",
     "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid",
     "AOC's Decision Upends 2028 Presidential Race—and Leaves a Void on the Left",
     "New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond",
-    "Climate Action Can Make the American Dream More Affordable",
-    "How to Simplify Your Holiday To-Do List"
+    "Climate Action Can Make the American Dream More Affordable"
   ],
   "articles": [
+    {
+      "title": "The 10 Best Nonfiction Books of 2026",
+      "summary": "Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are populated with real-life characters whose stories become irresistible in the hands of journalists, biographers, cultural critics, and in the case of a few memoirs, their very own words. This year, Patrick Radden Keefe returned with gripping reporting on the mysterious suicide of a London teen. Namwali Serpell took readers on a literary investigation into the",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5033ec76eb34330b/6b1732102825264b617e7f72/The_Yahoo_Boys.png?branch=production"
+    },
     {
       "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid",
       "summary": "Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown. “I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press conference in Helsinki. “They are very important because t",
@@ -29,11 +34,6 @@
       "title": "Climate Action Can Make the American Dream More Affordable",
       "summary": "According to exit polling conducted by NBC News and other news organizations during last month’s midterm elections, nearly 9 in 10 voters said the cost of living was a crucial or major factor for them. Voters, it’s safe to say, didn’t have climate change at the top of their minds. They wanted to know whether their electric bills and fuel costs would keep climbing, whether the lights would stay on, and whether massive new data centers would make life better or more expensive where they live. Those of us who work on ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt23036b5ffa479e63/6b1836a3effca324a68545e5/wind-turbines-iowa.jpg?branch=production"
-    },
-    {
-      "title": "How to Simplify Your Holiday To-Do List",
-      "summary": "Rachel Dash-Dougherty starts preparing for the holidays in September. That doesn’t mean untangling the strings of lights or testing sugar cookie recipes three months early. Instead, she starts asking clients what they can take off their plates before the holiday to-do list starts multiplying. Dash-Dougherty, a licensed clinical social worker in East Lyme, Conn., encourages clients to look back at the previous season. “We talk about what things we could let go of or put down this year,” she says. “What were the top ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf62c7a41967793dd/6b1777a3363a2639c887609d/HolidayToDo.png?branch=production"
     }
   ]
 }
