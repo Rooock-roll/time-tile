@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b39467e0299ecf90afacd49655a0bc1e5615fde/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c647eb617f67c78c051d72c92074173c9f940447/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b39467e0299ecf90afacd49655a0bc1e5615fde/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c647eb617f67c78c051d72c92074173c9f940447/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b39467e0299ecf90afacd49655a0bc1e5615fde/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c647eb617f67c78c051d72c92074173c9f940447/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown. “I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press confere…</text>
     </binding>
