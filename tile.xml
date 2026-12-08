@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f59d099a6cae08a23296044f0cc7acb00a13c8c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@98f9773abecdd558fa9bec0d9ee17c5d631bd55e/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f59d099a6cae08a23296044f0cc7acb00a13c8c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@98f9773abecdd558fa9bec0d9ee17c5d631bd55e/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Nobody does travelogues like NASA does travelogues. Every time the space agency launches a new space telescope— Hubble , Spitzer , Kepler , Webb —comes the moment o…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f59d099a6cae08a23296044f0cc7acb00a13c8c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@98f9773abecdd558fa9bec0d9ee17c5d631bd55e/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Nobody does travelogues like NASA does travelogues. Every time the space agency launches a new space telescope— Hubble , Spitzer , Kepler , Webb —comes the moment of first light, when the spacecraft opens its eyes and gets its initial look at the cosmos it was sent to explore. What follows shortly after is the release of the first tranche of images the telescope has captured, which are reliable dazzlers. The latest example? The $4 billion Nancy Grace Roman Space Te…</text>
     </binding>
