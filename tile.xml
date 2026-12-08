@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f8750e25f6b48e45f11924869593da70384c3e3/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0528128b5b00612f8c7116ec933817aab9e3f4fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">AOC's Decision Upends 2028 Presidential Race—and Leaves a Void on the Left</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f8750e25f6b48e45f11924869593da70384c3e3/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0528128b5b00612f8c7116ec933817aab9e3f4fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">AOC's Decision Upends 2028 Presidential Race—and Leaves a Void on the Left</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Rep. Alexandria Ocasio-Cortez, a rockstar on the Left and a foil for the Right, has elected to seek an open Senate seat rather than chase the presidency in 2028. He…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8f8750e25f6b48e45f11924869593da70384c3e3/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown. “I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press confere…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0528128b5b00612f8c7116ec933817aab9e3f4fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">AOC's Decision Upends 2028 Presidential Race—and Leaves a Void on the Left</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Rep. Alexandria Ocasio-Cortez, a rockstar on the Left and a foil for the Right, has elected to seek an open Senate seat rather than chase the presidency in 2028. Her Tuesday morning announcement resets the White House race’s progressive lane while potentially cementing a new generation of leadership led by the 37-year-old firebrand who, in recent years, has sanded down some of her sharper edges in order to play nice with her party’s longstanding insiders. AOC’s mov…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Zelensky Calls for Euro…</text>
+      <text hint-style="caption">AOC's Decision Upends 2…</text>
     </binding>
   </visual>
 </tile>
