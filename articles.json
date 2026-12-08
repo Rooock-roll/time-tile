@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-08T10:45:47.548414+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-08T11:01:16.849146+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang",
     "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects",
     "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance",
     "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
-    "What to Know About Dr. Sara Brenner, the FDA's New Leader",
-    "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year"
+    "What to Know About Dr. Sara Brenner, the FDA's New Leader"
   ],
   "articles": [
+    {
+      "title": "Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang",
+      "summary": "President Donald Trump has offered to meet calls from New York to Beijing for a crackdown on crime in the wake of the deadly beating of a Chinese immigrant by three teenagers in Brooklyn. Thousands marched in New York over the weekend, chanting “Justice for Jacky” and holding banners that read “Chinese Lives Matter.” Jie Cai “Jacky” Liang died in hospital on Friday, more than a week after a group of teenagers allegedly attacked him while he was commuting home after an 11-hour shift at a Cantonese restaurant. Two bo",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte14e644107e790aa/6b17da9cd0ef43f5ac4eb022/jacky_liang_protests.jpg?branch=production"
+    },
     {
       "title": "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects",
       "summary": "Donald Trump is defending his Administration’s funneling of money from legal settlements with the U.S., including $300 million paid by social media giant TikTok , into his capital makeover project —a move that has been criticized even by members of his own party. “I made $10 billion for the country with that, and I’m entitled to use it for the enhancement of Washington,” the President said on the red carpet at the annual Kennedy Center Honors Monday evening. The President appeared to be referring to the $10 billion",
@@ -29,11 +34,6 @@
       "title": "What to Know About Dr. Sara Brenner, the FDA's New Leader",
       "summary": "U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a physician by training and supporter of the Make America Healthy Again (MAHA) movement, has been appointed acting commissioner of the agency, Kennedy said in a social media post on Nov. 30. Brenner briefly held the same post at the beginning of President Donald Trump’s second term. She most recently served as an advisor to Kennedy in HHS. “Dr. Brenner know",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt86f13363318be7d1/6b16e90f1e6e9a744e946ced/Sara_Brenner.jpg?branch=production"
-    },
-    {
-      "title": "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
-      "summary": "At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six years later, the British singer is up for Best New Artist at the 2027 Grammy Awards . If her younger self could see her now, Spiro says, she’d likely “fall on the floor.” We talk over Zoom in mid-November, the day after she received her nomination. She’s just wrapped the first leg of her My House Tour in Los Angeles. She’s feeling worn out and homesick ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte6470bae2f9ebe96/6b16e40a282526b0d17e7bfb/time-2026-breakthrough-of-the-year-sienna-spiro-02.jpg?branch=production"
     }
   ]
 }
