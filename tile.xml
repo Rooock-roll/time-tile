@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e61b2a331e04add2467643f1b2aab4ecd2b3637d/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f81921c9b946c74dcd1cb3dab68ec7744c92a2/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e61b2a331e04add2467643f1b2aab4ecd2b3637d/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Sen. Chris Murphy plans to head home from a rehabilitation facility on Tuesday, more than a month after a stroke appeared to sideline the Democratic rising star, wh…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f81921c9b946c74dcd1cb3dab68ec7744c92a2/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a p…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e61b2a331e04add2467643f1b2aab4ecd2b3637d/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Sen. Chris Murphy plans to head home from a rehabilitation facility on Tuesday, more than a month after a stroke appeared to sideline the Democratic rising star, who is in line for a powerful position when his party takes over the Senate in January. “Hey, Chris Murphy here letting you know that I'm going to be alright,” the Connecticut Democrat said in a video posted to social media on Monday. “I've luckily had one of those strokes that you can completely recover f…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@66f81921c9b946c74dcd1cb3dab68ec7744c92a2/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a physician by training and supporter of the Make America Healthy Again (MAHA) movement, has been appointed acting commissioner of the agency, Kennedy said in a social media post on Nov. 30. Brenner briefly held the same post at the beginning of President Donald Trump’s second term. She most recently served…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Senator Chris Murphy Po…</text>
+      <text hint-style="caption">What to Know About Dr. …</text>
     </binding>
   </visual>
 </tile>
