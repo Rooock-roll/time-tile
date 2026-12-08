@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2b4e490a7071be95f77fa953fc24de78e29d335/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Climate Action Can Make the American Dream More Affordable</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@27461e9bcf935c087dd87edb68a508370cd3fba5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2b4e490a7071be95f77fa953fc24de78e29d335/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Climate Action Can Make the American Dream More Affordable</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">According to exit polling conducted by NBC News and other news organizations during last month’s midterm elections, nearly 9 in 10 voters said the cost of living wa…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@27461e9bcf935c087dd87edb68a508370cd3fba5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are popu…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2b4e490a7071be95f77fa953fc24de78e29d335/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Climate Action Can Make the American Dream More Affordable</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">According to exit polling conducted by NBC News and other news organizations during last month’s midterm elections, nearly 9 in 10 voters said the cost of living was a crucial or major factor for them. Voters, it’s safe to say, didn’t have climate change at the top of their minds. They wanted to know whether their electric bills and fuel costs would keep climbing, whether the lights would stay on, and whether massive new data centers would make life better or more …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@27461e9bcf935c087dd87edb68a508370cd3fba5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are populated with real-life characters whose stories become irresistible in the hands of journalists, biographers, cultural critics, and in the case of a few memoirs, their very own words. This year, Patrick Radden Keefe returned with gripping reporting on the mysterious suicide of a London teen. Namwali Serpel…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Climate Action Can Make…</text>
+      <text hint-style="caption">The 10 Best Nonfiction …</text>
     </binding>
   </visual>
 </tile>
