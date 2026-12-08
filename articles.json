@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-08T10:15:45.685537+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-08T10:31:03.220220+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects",
     "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance",
     "Senator Chris Murphy Posts First Video Since Stroke: 'I'm Going to be Alright'",
     "What to Know About Dr. Sara Brenner, the FDA's New Leader",
-    "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
-    "The 10 Best Movie Performances of 2026"
+    "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year"
   ],
   "articles": [
+    {
+      "title": "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects",
+      "summary": "Donald Trump is defending his Administration’s funneling of money from legal settlements with the U.S., including $300 million paid by social media giant TikTok , into his capital makeover project —a move that has been criticized even by members of his own party. “I made $10 billion for the country with that, and I’m entitled to use it for the enhancement of Washington,” the President said on the red carpet at the annual Kennedy Center Honors Monday evening. The President appeared to be referring to the $10 billion",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0aa9a43ef309b1be/6b17c83bd0ef430ee44ead20/donald-trump.jpg?branch=production"
+    },
     {
       "title": "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance",
       "summary": "Leaders on the House and Senate agriculture committees have reached an agreement to delay major changes in how Supplemental Nutrition Assistance Program (SNAP) benefits are funded for two years as part of the long-awaited Farm Bill , marking a significant win for Democrats in negotiations over the legislation. The bipartisan bill, which lawmakers are seeking to pass by the end of the year, would push the start date for new SNAP requirements outlined under President Donald Trump’s One Big Beautiful Bill from fiscal ",
@@ -29,11 +34,6 @@
       "title": "Sienna Spiro Is TIME’s 2026 Breakthrough of the Year",
       "summary": "At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six years later, the British singer is up for Best New Artist at the 2027 Grammy Awards . If her younger self could see her now, Spiro says, she’d likely “fall on the floor.” We talk over Zoom in mid-November, the day after she received her nomination. She’s just wrapped the first leg of her My House Tour in Los Angeles. She’s feeling worn out and homesick ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte6470bae2f9ebe96/6b16e40a282526b0d17e7bfb/time-2026-breakthrough-of-the-year-sienna-spiro-02.jpg?branch=production"
-    },
-    {
-      "title": "The 10 Best Movie Performances of 2026",
-      "summary": "I used to write about music, but I stopped because it became too difficult: I felt I was running out of adjectives. I switched over to writing about movies , which I loved and continue to love, only to realize that the thing I loved most about movies was watching actors —and writing about actors is just like writing about music, only harder. Lots of people who love movies, me included, focus heavily on directors, especially when it comes to technique and point of view. We think a lot about who’s behind the camera, ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt11a4e077d55b7871/6b13373ce196fd7f76dcdc9a/Virginie-Efira-All-of-a-Sudden.jpg?branch=production"
     }
   ]
 }
