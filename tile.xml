@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9414ca2169443a7f54e12984a0c4ab50bac65886/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@644ebd587909887daf3f060a515ea51348242bc0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9414ca2169443a7f54e12984a0c4ab50bac65886/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@644ebd587909887daf3f060a515ea51348242bc0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9414ca2169443a7f54e12984a0c4ab50bac65886/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About Dr. Sara Brenner, the FDA's New Leader</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">U.S. Secretary of Health and Human Services (HHS) Robert F. Kennedy Jr. has named a new leader of the U.S. Food and Drug Administration (FDA). Dr. Sara Brenner, a physician by training and supporter of the Make America Healthy Again (MAHA) movement, has been appointed acting commissioner of the agency, Kennedy said in a social media post on Nov. 30. Brenner briefly held the same post at the beginning of President Donald Trump’s second term. She most recently served…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@644ebd587909887daf3f060a515ea51348242bc0/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Sienna Spiro Is TIME’s 2026 Breakthrough of the Year</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At 15, all Sienna Spiro wanted was the freedom to write and record music. Getting to skip school for a studio session, she tells me, felt like winning a Grammy. Six years later, the British singer is up for Best New Artist at the 2027 Grammy Awards . If her younger self could see her now, Spiro says, she’d likely “fall on the floor.” We talk over Zoom in mid-November, the day after she received her nomination. She’s just wrapped the first leg of her My House Tour i…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What to Know About Dr. …</text>
+      <text hint-style="caption">Sienna Spiro Is TIME’s …</text>
     </binding>
   </visual>
 </tile>
