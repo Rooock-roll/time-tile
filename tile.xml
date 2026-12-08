@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04afb46ce801a52b6b547da2366e84472cec3a38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50043328d4eb826ca0348baa0c1b5f38b205046c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04afb46ce801a52b6b547da2366e84472cec3a38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50043328d4eb826ca0348baa0c1b5f38b205046c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Leaders on the House and Senate agriculture committees have reached an agreement to delay major changes in how Supplemental Nutrition Assistance Program (SNAP) bene…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04afb46ce801a52b6b547da2366e84472cec3a38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50043328d4eb826ca0348baa0c1b5f38b205046c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Key Lawmakers Strike a Deal to Delay SNAP Changes. Here’s What It Could Mean for Food Assistance</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Leaders on the House and Senate agriculture committees have reached an agreement to delay major changes in how Supplemental Nutrition Assistance Program (SNAP) benefits are funded for two years as part of the long-awaited Farm Bill , marking a significant win for Democrats in negotiations over the legislation. The bipartisan bill, which lawmakers are seeking to pass by the end of the year, would push the start date for new SNAP requirements outlined under President…</text>
     </binding>
