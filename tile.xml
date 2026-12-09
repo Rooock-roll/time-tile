@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6923c63fd96531589cdbaf575550242cff38783c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49122e8f760757c898211efbdb5c428d1e66c86e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6923c63fd96531589cdbaf575550242cff38783c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49122e8f760757c898211efbdb5c428d1e66c86e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump directly criticized the U.S. Federal Reserve a day before an expected interest rate hike as he continues to try to pressure the central bank …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6923c63fd96531589cdbaf575550242cff38783c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49122e8f760757c898211efbdb5c428d1e66c86e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump directly criticized the U.S. Federal Reserve a day before an expected interest rate hike as he continues to try to pressure the central bank to stop increasing borrowing costs. “Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate,” Trump said in a post on Truth Social on Tuesday evening. “It should be the opposite.” The post, which opened with, “To Members of the Federal R…</text>
     </binding>
