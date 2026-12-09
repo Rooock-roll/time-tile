@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52ebba6d2a76516dc5efb1b296e9aff47ea7ee89/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52ebba6d2a76516dc5efb1b296e9aff47ea7ee89/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday will lay out plans to push for safeguards against AI when the new, Democratically controlled Congr…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee c…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@52ebba6d2a76516dc5efb1b296e9aff47ea7ee89/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday will lay out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, is set to warn against the dangers of allowing Big Tech companies to regulate themselves and argue that the government must protect against threats AI poses to individual users of the technology, intern…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee chains turn the unveiling of their holiday cups into anticipated annual events. Social media feeds overflow with user-generated videos showcasing the latest must-have trinkets on TikTok Shop. The commercial appeal of the season has become so powerful that even businesses with little connection to the holi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">How Elizabeth Warren Pl…</text>
+      <text hint-style="caption">How Christmas Became a …</text>
     </binding>
   </visual>
 </tile>
