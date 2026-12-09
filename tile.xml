@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e1f3efc44722a6c6d8df51fc8cbf14ac5a6a98a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cee5435635d8aeb8deb01c3302cb645c52dd650/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e1f3efc44722a6c6d8df51fc8cbf14ac5a6a98a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cee5435635d8aeb8deb01c3302cb645c52dd650/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">White House Communications Director Steven Cheung on Tuesday announced his upcoming departure from the post. “After two wonderful years at the White House, and 10 y…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e1f3efc44722a6c6d8df51fc8cbf14ac5a6a98a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cee5435635d8aeb8deb01c3302cb645c52dd650/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">White House Communications Director Steven Cheung on Tuesday announced his upcoming departure from the post. “After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector and focus on outside projects,” Cheung said in a social media post, while also expressing gratitude to President Donald Trump and the MAGA movement. Cheung will be leaving as UN Amba…</text>
     </binding>
