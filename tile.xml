@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@76c56acfb8e83748dda7e6e6b1ac4108d0b0c591/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddb7e262645594c96a7d36e636b4df2b534b9fb9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@76c56acfb8e83748dda7e6e6b1ac4108d0b0c591/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are popu…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddb7e262645594c96a7d36e636b4df2b534b9fb9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@76c56acfb8e83748dda7e6e6b1ac4108d0b0c591/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are populated with real-life characters whose stories become irresistible in the hands of journalists, biographers, cultural critics, and in the case of a few memoirs, their very own words. This year, Patrick Radden Keefe returned with gripping reporting on the mysterious suicide of a London teen. Namwali Serpel…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddb7e262645594c96a7d36e636b4df2b534b9fb9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown. “I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press confere…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 10 Best Nonfiction …</text>
+      <text hint-style="caption">Zelensky Calls for Euro…</text>
     </binding>
   </visual>
 </tile>
