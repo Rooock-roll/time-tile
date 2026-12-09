@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d53e11a85212d6e1fe2513075d5b0752630a2e09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manne…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d53e11a85212d6e1fe2513075d5b0752630a2e09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">New York City Mayor Zohran Mamdani unveiled a proposal to tax the city’s wealthiest residents and businesses on Tuesday as part of his &quot;tax the rich&quot; push. The reve…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manner of environmental damage , and the risk of explosions or break-ups during flight pose significant safety issues to the public. It’s no accident that the U.S. launches most of its rockets over water, and Russia conducts theirs in a remote region of Kazakhstan. Now, as reported by Axios , the Trump Admini…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d53e11a85212d6e1fe2513075d5b0752630a2e09/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">New York City Mayor Zohran Mamdani unveiled a proposal to tax the city’s wealthiest residents and businesses on Tuesday as part of his &quot;tax the rich&quot; push. The revenue, alongside additional state aid, would help fund some of his campaign promises —including free childcare, affordable housing, and free buses. Mamdani’s office has estimated that his tax increases would generate more than $8 billion in new city revenue each year, according to a statement . Read more: …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Administration Mo…</text>
+      <text hint-style="caption">Zohran Mamdani Unveils …</text>
     </binding>
   </visual>
 </tile>
