@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f57b74aced8f2099627bbe8fde868ec5feb317f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f57b74aced8f2099627bbe8fde868ec5feb317f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee c…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7d7754b8d95ea93ec312e0d10347e433ef4d4d66/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f57b74aced8f2099627bbe8fde868ec5feb317f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Christmas Became a Brand That Controls the Calendar</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee chains turn the unveiling of their holiday cups into anticipated annual events. Social media feeds overflow with user-generated videos showcasing the latest must-have trinkets on TikTok Shop. The commercial appeal of the season has become so powerful that even businesses with little connection to the holi…</text>
     </binding>
