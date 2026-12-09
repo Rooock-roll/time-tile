@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-09T11:01:19.641196+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-09T11:15:47.238663+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The War on Abortion Pills Is Making Miscarriages More Dangerous",
+    "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
     "Trump Administration Moves to Ease Rocket Launch Safety Laws",
     "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work",
-    "White House Communications Director Stephen Cheung Leaving White House",
-    "The 10 Best Nonfiction Books of 2026",
-    "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid"
+    "White House Communications Director Stephen Cheung Leaving White House"
   ],
   "articles": [
+    {
+      "title": "The War on Abortion Pills Is Making Miscarriages More Dangerous",
+      "summary": "As her car barreled up the interstate, Jessica Adkins could tell that something was very wrong with her body. She felt the “worst pain I’ve had in my life” as her uterus cramped, and she had a high fever. By the time she stopped at an emergency room along her route, she could barely walk. An emergency medicine doctor, Adkins knew what was causing the pain. A month before she and her husband had left Kentucky that day for the long drive to Boston, where they were moving for her to begin a health-policy fellowship, s",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt10fe939be43c9f1a/6b16eaa76a44176b20bc63b0/Mifepristoneaccess.jpg?branch=production"
+    },
+    {
+      "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+      "summary": "President Donald Trump directly criticized the U.S. Federal Reserve a day before an expected interest rate hike as he continues to try to pressure the central bank to stop increasing borrowing costs. “Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate,” Trump said in a post on Truth Social on Tuesday evening. “It should be the opposite.” The post, which opened with, “To Members of the Federal Reserve Board,” also attached an image showing the c",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf5f3dbb3d90e10cc/6b191fe017eec3131211146f/trump-warsh.jpg?branch=production"
+    },
     {
       "title": "Trump Administration Moves to Ease Rocket Launch Safety Laws",
       "summary": "Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manner of environmental damage , and the risk of explosions or break-ups during flight pose significant safety issues to the public. It’s no accident that the U.S. launches most of its rockets over water, and Russia conducts theirs in a remote region of Kazakhstan. Now, as reported by Axios , the Trump Administration is working to relax or undo some of the ru",
@@ -24,16 +34,6 @@
       "title": "White House Communications Director Stephen Cheung Leaving White House",
       "summary": "White House Communications Director Steven Cheung on Tuesday announced his upcoming departure from the post. “After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector and focus on outside projects,” Cheung said in a social media post, while also expressing gratitude to President Donald Trump and the MAGA movement. Cheung will be leaving as UN Ambassador Mike Walz is set to begin work as the third ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbba88afef8569ae0/6b1869f6a6672c1c8f31e042/GettyImages-2301215583.jpg?branch=production"
-    },
-    {
-      "title": "The 10 Best Nonfiction Books of 2026",
-      "summary": "Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are populated with real-life characters whose stories become irresistible in the hands of journalists, biographers, cultural critics, and in the case of a few memoirs, their very own words. This year, Patrick Radden Keefe returned with gripping reporting on the mysterious suicide of a London teen. Namwali Serpell took readers on a literary investigation into the",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5033ec76eb34330b/6b1732102825264b617e7f72/The_Yahoo_Boys.png?branch=production"
-    },
-    {
-      "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid",
-      "summary": "Ukrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown. “I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press conference in Helsinki. “They are very important because t",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt813503f83c02ba72/6b1849d7a6672cb18c31df17/GettyImages-2296063659.jpg?branch=production"
     }
   ]
 }
