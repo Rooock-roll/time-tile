@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5aada44cfd5f410589345103496cea23363db874/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">AI Could Create Jobs or Destroy Them. What if it’s Both?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ba5d8adbb1ae91f762cb8136a2ff46ed3b9e995d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5aada44cfd5f410589345103496cea23363db874/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">AI Could Create Jobs or Destroy Them. What if it’s Both?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The debate over artificial intelligence and the labor market has become deeply polarized between “doomers” warning of mass unemployment and techno-optimists excited…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ba5d8adbb1ae91f762cb8136a2ff46ed3b9e995d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5aada44cfd5f410589345103496cea23363db874/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">AI Could Create Jobs or Destroy Them. What if it’s Both?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The debate over artificial intelligence and the labor market has become deeply polarized between “doomers” warning of mass unemployment and techno-optimists excited about the opportunities AI could create . One irony of this apparent divide is that it obscures the fact that both sides actually share a fundamental assumption: AI is going to transform the economy. The truth is that AI has the potential to create jobs and destroy them—and arguably, both dynamics are a…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ba5d8adbb1ae91f762cb8136a2ff46ed3b9e995d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">AI Could Create Jobs or…</text>
+      <text hint-style="caption">How to Tell Someone The…</text>
     </binding>
   </visual>
 </tile>
