@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3651961c351e5110b69c57ceaf4e4e69dbdffb87/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3651961c351e5110b69c57ceaf4e4e69dbdffb87/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manne…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3651961c351e5110b69c57ceaf4e4e69dbdffb87/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c48fb24ff343013053ef53e09917b97767dce480/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Administration Moves to Ease Rocket Launch Safety Laws</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manner of environmental damage , and the risk of explosions or break-ups during flight pose significant safety issues to the public. It’s no accident that the U.S. launches most of its rockets over water, and Russia conducts theirs in a remote region of Kazakhstan. Now, as reported by Axios , the Trump Admini…</text>
     </binding>
