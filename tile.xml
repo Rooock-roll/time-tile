@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57ee012291a6e60fddf7561efecea698ee8e9b7a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f45e3df87a832a8f5e6ed815748689ad0192125/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57ee012291a6e60fddf7561efecea698ee8e9b7a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f45e3df87a832a8f5e6ed815748689ad0192125/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">New York City Mayor Zohran Mamdani unveiled a proposal to tax the city’s wealthiest residents and businesses on Tuesday as part of his &quot;tax the rich&quot; push. The reve…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57ee012291a6e60fddf7561efecea698ee8e9b7a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3f45e3df87a832a8f5e6ed815748689ad0192125/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">New York City Mayor Zohran Mamdani unveiled a proposal to tax the city’s wealthiest residents and businesses on Tuesday as part of his &quot;tax the rich&quot; push. The revenue, alongside additional state aid, would help fund some of his campaign promises —including free childcare, affordable housing, and free buses. Mamdani’s office has estimated that his tax increases would generate more than $8 billion in new city revenue each year, according to a statement . Read more: …</text>
     </binding>
