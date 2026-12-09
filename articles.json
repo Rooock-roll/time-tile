@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-09T18:15:46.286883+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-09T18:31:08.857808+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "How Elizabeth Warren Plans to Rein In AI Companies",
+    "How Christmas Became a Brand That Controls the Calendar",
+    "AI Could Create Jobs or Destroy Them. What if it’s Both?",
     "How to Tell Someone Their Plus-One Isn't Invited",
-    "What to Know About the Last Two Uncalled House Races",
-    "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
-    "Jalen Brunson Is TIME’s 2026 Athlete of the Year",
-    "Japanese Prime Minister Takaichi’s Spending on Appearance Sparks Debate Over Misogyny, Affordability"
+    "What to Know About the Last Two Uncalled House Races"
   ],
   "articles": [
+    {
+      "title": "How Elizabeth Warren Plans to Rein In AI Companies",
+      "summary": "Democratic Senator Elizabeth Warren of Massachusetts on Wednesday will lay out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, is set to warn against the dangers of allowing Big Tech companies to regulate themselves and argue that the government must protect against threats AI poses to individual users of the technology, international security, and the economy while speaking at",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8af24e0f68b5e443/6b199210bb340700e2e11229/elizabeth-warren-huang-ai-big-tech.jpg?branch=production"
+    },
+    {
+      "title": "How Christmas Became a Brand That Controls the Calendar",
+      "summary": "It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee chains turn the unveiling of their holiday cups into anticipated annual events. Social media feeds overflow with user-generated videos showcasing the latest must-have trinkets on TikTok Shop. The commercial appeal of the season has become so powerful that even businesses with little connection to the holidays have found ways to make themselves part of the",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt79494f5e2afd23b5/6b187121effca3fa06854852/christmas-brand-holiday-shopping.jpg?branch=production"
+    },
+    {
+      "title": "AI Could Create Jobs or Destroy Them. What if it’s Both?",
+      "summary": "The debate over artificial intelligence and the labor market has become deeply polarized between “doomers” warning of mass unemployment and techno-optimists excited about the opportunities AI could create . One irony of this apparent divide is that it obscures the fact that both sides actually share a fundamental assumption: AI is going to transform the economy. The truth is that AI has the potential to create jobs and destroy them—and arguably, both dynamics are already happening. So why does the conversation abou",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb652a5f8a13f27cb/6b197e59caa84441b7a7d719/Equinix-Data-Center-Virginia.jpg?branch=production"
+    },
     {
       "title": "How to Tell Someone Their Plus-One Isn't Invited",
       "summary": "You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working with a limited budget, hosting an adults-only even",
@@ -19,21 +34,6 @@
       "title": "What to Know About the Last Two Uncalled House Races",
       "summary": "More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the likely next Speaker. But two runoffs still remain in the deep-red state of Louisiana that will determine the final composition of the lower chamber. Louisiana voters are set to once again head to the polls this Saturday, Dec. 12, to cast ballots in the contests, the last undetermined House races of this election cycle. In the state’s 5th District, Democrat",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06a14d0c2878828b/6b1960e0937f40cd318ce7e3/GettyImages-2306040933.jpg?branch=production"
-    },
-    {
-      "title": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
-      "summary": "Yemen’s Houthi rebels struck one of the tallest skyscrapers in Saudi Arabia’s capital Riyadh early Wednesday, local time, injuring at least 13 people, according to local authorities. Saudi Arabia's Civil Defense authority said seven Saudi citizens and six residents had been injured as a result of the projectile fired by the “Houthi militia.” It also reported material damage to the building, but did not elaborate on the extent. The authority did not name the skyscraper, but included a picture of the Kingdom Tower al",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc80226f8b3bf72f5/6b193f90df0a95d0677a2c73/saudi-kingdom-tower-dec9.jpg?branch=production"
-    },
-    {
-      "title": "Jalen Brunson Is TIME’s 2026 Athlete of the Year",
-      "summary": "The New York native comedian and Knick superfan wept in his Madison Square Garden front-row seat after Game 4 of the NBA Finals. He got misty again at the championship parade, which drew an estimated 2 million people, when he started to think about late family members and friends who could not share the moment with him. Now reflecting by phone, months after the victory, on what Knicks star and NBA Finals MVP Jalen Brunson means to his city, a quarter-century after 9/11 , he still can’t hold back the tears. “He repr",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69c9c68ec6320e24/6b195cc73d86cbbe95be4e07/time-2026-athlete-of-the-year-jalen-brunson-04.jpg?branch=production"
-    },
-    {
-      "title": "Japanese Prime Minister Takaichi’s Spending on Appearance Sparks Debate Over Misogyny, Affordability",
-      "summary": "Japanese families are cutting back on their spending amid a weak yen , rising prices , and sluggish wage growth. It’s no wonder, critics say, that the public is angry over revelations that Prime Minister Sanae Takaichi spent more than the average annual salary of a Japanese private-sector worker on her appearance. The 2025 political funds report, released on Nov. 27, showed that Takaichi’s political fund management organization paid 12.9 million yen (approximately $80,000) to a Tokyo-based company for services rang",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt304a26a2fe6c39fa/6b19392eecf0a955313ae3cd/sanae_takaichi.jpg?branch=production"
     }
   ]
 }
