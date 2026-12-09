@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-09T14:45:53.534037+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-09T15:01:23.923342+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
     "Japanese Prime Minister Takaichi’s Spending on Appearance Sparks Debate Over Misogyny, Affordability",
     "The War on Abortion Pills Is Making Miscarriages More Dangerous",
     "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
-    "Trump Administration Moves to Ease Rocket Launch Safety Laws",
-    "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work"
+    "Trump Administration Moves to Ease Rocket Launch Safety Laws"
   ],
   "articles": [
+    {
+      "title": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
+      "summary": "Yemen’s Houthi rebels struck one of the tallest skyscrapers in Saudi Arabia’s capital Riyadh early Wednesday, local time, injuring at least 13 people, according to local authorities. Saudi Arabia's Civil Defense authority said seven Saudi citizens and six residents had been injured as a result of the projectile fired by the “Houthi militia.” It also reported material damage to the building, but did not elaborate on the extent. The authority did not name the skyscraper, but included a picture of the Kingdom Tower al",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc80226f8b3bf72f5/6b193f90df0a95d0677a2c73/saudi-kingdom-tower-dec9.jpg?branch=production"
+    },
     {
       "title": "Japanese Prime Minister Takaichi’s Spending on Appearance Sparks Debate Over Misogyny, Affordability",
       "summary": "Japanese families are cutting back on their spending amid a weak yen , rising prices , and sluggish wage growth. It’s no wonder, critics say, that the public is angry over revelations that Prime Minister Sanae Takaichi spent more than the average annual salary of a Japanese private-sector worker on her appearance. The 2025 political funds report, released on Nov. 27, showed that Takaichi’s political fund management organization paid 12.9 million yen (approximately $80,000) to a Tokyo-based company for services rang",
@@ -29,11 +34,6 @@
       "title": "Trump Administration Moves to Ease Rocket Launch Safety Laws",
       "summary": "Commercial and government rocket launches are some of America’s most highly regulated activities—and with good reason. Noise, light, and exhaust can cause all manner of environmental damage , and the risk of explosions or break-ups during flight pose significant safety issues to the public. It’s no accident that the U.S. launches most of its rockets over water, and Russia conducts theirs in a remote region of Kazakhstan. Now, as reported by Axios , the Trump Administration is working to relax or undo some of the ru",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt87ba04645a7f08bf/6b186fbbc06045313ce9c8f3/GettyImages-2277182781.jpg?branch=production"
-    },
-    {
-      "title": "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work",
-      "summary": "New York City Mayor Zohran Mamdani unveiled a proposal to tax the city’s wealthiest residents and businesses on Tuesday as part of his \"tax the rich\" push. The revenue, alongside additional state aid, would help fund some of his campaign promises —including free childcare, affordable housing, and free buses. Mamdani’s office has estimated that his tax increases would generate more than $8 billion in new city revenue each year, according to a statement . Read more: Tax the Rich. They’re Not Going Anywhere “City taxe",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef32b5551569d3ca/6b184cfbeffca3d0bb8546e8/GettyImages-2305555588.jpg?branch=production"
     }
   ]
 }
