@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd08f053dbd5f1ad27276708a2136fb375350ec0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Dune: Part Three Is an Ambitious Let-Down</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2a8cd32bd0d7f3cd0dc8eacd3177244f06210bf6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd08f053dbd5f1ad27276708a2136fb375350ec0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Dune: Part Three Is an Ambitious Let-Down</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2a8cd32bd0d7f3cd0dc8eacd3177244f06210bf6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd08f053dbd5f1ad27276708a2136fb375350ec0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Dune: Part Three Is an Ambitious Let-Down</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way, or come out of the gate at a weak trot and shoot to the finish in a blaze of glory. That’s the thrill of them, and the risk. They can’t just entertain us; they also need to sustain us. How you feel about Denis Villeneuve’s incredibly earnest Dune: Part Three will depend largely on your response to Part …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2a8cd32bd0d7f3cd0dc8eacd3177244f06210bf6/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, warned against the dangers of allowing Big Tech companies to regulate themselves and argued that the government must protect against threats AI poses to individual users of the technology, international sec…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Dune: Part Three Is an …</text>
+      <text hint-style="caption">How Elizabeth Warren Pl…</text>
     </binding>
   </visual>
 </tile>
