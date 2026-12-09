@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1dfec2e686d44c13b509db9e08a6abbb40bfbafc/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fdc219d4cbf38774cc9ce05c7b1c7236e03ccae4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1dfec2e686d44c13b509db9e08a6abbb40bfbafc/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fdc219d4cbf38774cc9ce05c7b1c7236e03ccae4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the li…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1dfec2e686d44c13b509db9e08a6abbb40bfbafc/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fdc219d4cbf38774cc9ce05c7b1c7236e03ccae4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the likely next Speaker. But two runoffs still remain in the deep-red state of Louisiana that will determine the final composition of the lower chamber. Louisiana voters are set to once again head to the polls this Saturday, Dec. 12, to cast ballots in the contests, the last undetermined House races of this el…</text>
     </binding>
