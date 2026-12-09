@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-09T23:31:03.503545+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-09T23:45:42.739887+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Dune: Part Three Is an Ambitious Let-Down",
     "How Elizabeth Warren Plans to Rein In AI Companies",
     "How Christmas Became a Brand That Controls the Calendar",
     "AI Could Create Jobs or Destroy Them. What if it’s Both?",
-    "How to Tell Someone Their Plus-One Isn't Invited",
-    "What to Know About the Last Two Uncalled House Races"
+    "How to Tell Someone Their Plus-One Isn't Invited"
   ],
   "articles": [
+    {
+      "title": "Dune: Part Three Is an Ambitious Let-Down",
+      "summary": "The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way, or come out of the gate at a weak trot and shoot to the finish in a blaze of glory. That’s the thrill of them, and the risk. They can’t just entertain us; they also need to sustain us. How you feel about Denis Villeneuve’s incredibly earnest Dune: Part Three will depend largely on your response to Part One (from 2021) and Part Two (2024). If you already",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltccd5bad4960bbe70/6b19aa05d0ef4345314eca7e/rev-1-DUN3-T2-0007_High_Res_JPEG.jpeg?branch=production"
+    },
     {
       "title": "How Elizabeth Warren Plans to Rein In AI Companies",
       "summary": "Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, warned against the dangers of allowing Big Tech companies to regulate themselves and argued that the government must protect against threats AI poses to individual users of the technology, international security, and the economy while speaking at the Counci",
@@ -29,11 +34,6 @@
       "title": "How to Tell Someone Their Plus-One Isn't Invited",
       "summary": "You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working with a limited budget, hosting an adults-only even",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9c392b9349783760/6b187e743d86cb4f3abe40e4/T2T-How_to_Tell_Someone_Their_Plus-One_Isn_t_Invited-1.png?branch=production"
-    },
-    {
-      "title": "What to Know About the Last Two Uncalled House Races",
-      "summary": "More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the likely next Speaker. But two runoffs still remain in the deep-red state of Louisiana that will determine the final composition of the lower chamber. Louisiana voters are set to once again head to the polls this Saturday, Dec. 12, to cast ballots in the contests, the last undetermined House races of this election cycle. In the state’s 5th District, Democrat",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06a14d0c2878828b/6b1960e0937f40cd318ce7e3/GettyImages-2306040933.jpg?branch=production"
     }
   ]
 }
