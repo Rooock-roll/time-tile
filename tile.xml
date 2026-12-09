@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@871f63b43c95a2c7b3dd6dffcba60c5d9bd7d8e9/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49036a22d035df361fd2363be0af59b89058ca14/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@871f63b43c95a2c7b3dd6dffcba60c5d9bd7d8e9/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49036a22d035df361fd2363be0af59b89058ca14/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the li…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@871f63b43c95a2c7b3dd6dffcba60c5d9bd7d8e9/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49036a22d035df361fd2363be0af59b89058ca14/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Last Two Uncalled House Races</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">More than a month after the midterm elections, Democrats have already secured a very comfortable House majority in the next Congress and convened to nominate the likely next Speaker. But two runoffs still remain in the deep-red state of Louisiana that will determine the final composition of the lower chamber. Louisiana voters are set to once again head to the polls this Saturday, Dec. 12, to cast ballots in the contests, the last undetermined House races of this el…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">How to Tell Someone The…</text>
+      <text hint-style="caption">What to Know About the …</text>
     </binding>
   </visual>
 </tile>
