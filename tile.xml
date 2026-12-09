@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bf9de7f1bb3610c95d5ee985ad31fedacbe51037/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@20fe7dc38d6b97db19fdfc4c2f564e0d69cba2f2/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bf9de7f1bb3610c95d5ee985ad31fedacbe51037/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@20fe7dc38d6b97db19fdfc4c2f564e0d69cba2f2/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Yemen’s Houthi rebels struck one of the tallest skyscrapers in Saudi Arabia’s capital Riyadh early Wednesday, local time, injuring at least 13 people, according to …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bf9de7f1bb3610c95d5ee985ad31fedacbe51037/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@20fe7dc38d6b97db19fdfc4c2f564e0d69cba2f2/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Yemen’s Houthi rebels struck one of the tallest skyscrapers in Saudi Arabia’s capital Riyadh early Wednesday, local time, injuring at least 13 people, according to local authorities. Saudi Arabia's Civil Defense authority said seven Saudi citizens and six residents had been injured as a result of the projectile fired by the “Houthi militia.” It also reported material damage to the building, but did not elaborate on the extent. The authority did not name the skyscra…</text>
     </binding>
