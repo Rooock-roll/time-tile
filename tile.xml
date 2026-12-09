@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@488ed2cde67b72db7df30c0e65cf4607cf2e62a6/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@876de274c20273fb0276c9a2930df7a964975df9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@488ed2cde67b72db7df30c0e65cf4607cf2e62a6/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">White House Communications Director Steven Cheung on Tuesday announced his upcoming departure from the post. “After two wonderful years at the White House, and 10 y…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@876de274c20273fb0276c9a2930df7a964975df9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are popu…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@488ed2cde67b72db7df30c0e65cf4607cf2e62a6/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">White House Communications Director Stephen Cheung Leaving White House</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">White House Communications Director Steven Cheung on Tuesday announced his upcoming departure from the post. “After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector and focus on outside projects,” Cheung said in a social media post, while also expressing gratitude to President Donald Trump and the MAGA movement. Cheung will be leaving as UN Amba…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@876de274c20273fb0276c9a2930df7a964975df9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Nonfiction Books of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Scammers and con artists, sharp-tongued politicos, parents pushed to their limits, everyday people turned revolutionaries—this year’s best nonfiction books are populated with real-life characters whose stories become irresistible in the hands of journalists, biographers, cultural critics, and in the case of a few memoirs, their very own words. This year, Patrick Radden Keefe returned with gripping reporting on the mysterious suicide of a London teen. Namwali Serpel…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">White House Communicati…</text>
+      <text hint-style="caption">The 10 Best Nonfiction …</text>
     </binding>
   </visual>
 </tile>
