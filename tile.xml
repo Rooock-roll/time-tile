@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57a394fa5d9b10f1024787c1ed90a300538c80b7/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15c1763e48c0007b5cb4ae3efe8f74ab7480fccb/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57a394fa5d9b10f1024787c1ed90a300538c80b7/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15c1763e48c0007b5cb4ae3efe8f74ab7480fccb/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@57a394fa5d9b10f1024787c1ed90a300538c80b7/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15c1763e48c0007b5cb4ae3efe8f74ab7480fccb/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Tell Someone Their Plus-One Isn't Invited</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working…</text>
     </binding>
