@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-10T11:01:21.475663+00:00",
+  "updated": "2026-12-10T11:15:43.990581+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
+    "Why Iran’s Government Shut Down for a Day",
     "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
     "Bad Bunny Is Still Surprised by His Success",
-    "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
-    "Nathan Fielder Questions if There Is an Authentic Self",
-    "Dune: Part Three Is an Ambitious Let-Down"
+    "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’"
   ],
   "articles": [
+    {
+      "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
+      "summary": "From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to “crowdfunding” donations through a smartphone app. A broadcast aired on state-run Korean Central TV (KCTV) last week showed residents using an electronic donation app called “Paekok” to make donations to a range of state programs like childcare, rural construction, and education. Also among the options: “warship construction fund” and “national defense ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e4700d3adeacd3f/6b1a84aa03bc096af8ff3ee2/kim_jong_un.jpg?branch=production"
+    },
+    {
+      "title": "Why Iran’s Government Shut Down for a Day",
+      "summary": "Iran largely shut down on Wednesday to stem an influenza outbreak and to conserve heating gas, signaling the war-torn nation ’s potential struggles heading into winter as the U.S. maintains an economic and naval blockade . Government spokesperson Fatemeh Mohajerani said in her regular news conference Tuesday that the shutdown was to “stop the cycle of the outbreak of flu,” according to state news agency IRNA. Iranian news outlets have reported that the flu outbreak has hospitalized hundreds. Government offices were",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt97a71a402abfe505/6b1a79a280bddbd1ff937639/iran-shut-down.jpg?branch=production"
+    },
     {
       "title": "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
       "summary": "Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movies and messy dispatches from the New York City drunk tank . But what about the new Netflix docudrama series The Murder of JonBenét Ramsey , which embellishes with “Deck the Halls” singalongs and tangles of string lights the notorious tragedy of a six-year-old girl slaughtered in her family home after returning from a party on Christmas night, 1996—a crim",
@@ -24,16 +34,6 @@
       "title": "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
       "summary": "In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to be a part of: NASA’s Artemis II , the first crewed mission to the moon in more than half a century. “Let’s get to splashdown successfully,” he said. “Then maybe we can revisit the question.” Almost exactly eight months after the Artemis II crew landed safely in the Pacific Ocean after a ten-day trip through space in April 2026, Glover—who piloted the mis",
       "image": "https://cdn.jwplayer.com/manifests/enI5HdKQ.m3u8"
-    },
-    {
-      "title": "Nathan Fielder Questions if There Is an Authentic Self",
-      "summary": "The wizard of loneliness, an unconventional consultant who graduated from one of Canada’s top business schools with really good grades, a certified commercial pilot— Nathan Fielder, TIME’s 2026 Entertainer of the Year , is a modern comedian unlike any other. But this year, he reached new heights with the film You Can See Everything , which uses an unexpected blend of nonfiction and artificial staging to explore the life of the disgraced Theranos founder Elizabeth Holmes before and after she went to prison in 2023; ",
-      "image": "https://cdn.jwplayer.com/manifests/nQ7sMbpX.m3u8"
-    },
-    {
-      "title": "Dune: Part Three Is an Ambitious Let-Down",
-      "summary": "The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way, or come out of the gate at a weak trot and shoot to the finish in a blaze of glory. That’s the thrill of them, and the risk. They can’t just entertain us; they also need to sustain us. How you feel about Denis Villeneuve’s incredibly earnest Dune: Part Three will depend largely on your response to Part One (from 2021) and Part Two (2024). If you already",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltccd5bad4960bbe70/6b19aa05d0ef4345314eca7e/rev-1-DUN3-T2-0007_High_Res_JPEG.jpeg?branch=production"
     }
   ]
 }

@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aeea804da6d45bdc3227c60be0c285d94a83ab93/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@302b2438b0da28a83520b52295dd100110338ea0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aeea804da6d45bdc3227c60be0c285d94a83ab93/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@302b2438b0da28a83520b52295dd100110338ea0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aeea804da6d45bdc3227c60be0c285d94a83ab93/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 when he performed the Super Bowl Halftime show in February in front of 128 million live viewers. Even though Martínez has been a superstar for years, he reached new heights in 2026. The Puerto Rican singer performed record-breaking shows in stadiums across five continents, becoming the first non-English …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@302b2438b0da28a83520b52295dd100110338ea0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to “crowdfunding” donations through a smartphone app. A broadcast aired on state-run Korean Central TV (KCTV) last week showed residents using an electronic donation app called “Paekok” to make donations to a range of state programs like childcare, rural construction, and education. Also among the options:…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Bad Bunny Is Still Surp…</text>
+      <text hint-style="caption">Kim Jong Un Crowdfunds …</text>
     </binding>
   </visual>
 </tile>
