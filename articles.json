@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-10T22:01:15.609637+00:00",
+  "updated": "2026-12-10T22:15:47.779397+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "The Devastating True Story Behind The Murder of JonBenét Ramsey",
     "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
     "Why Dario Amodei Is TIME’s 2026 Person of the Year",
     "Dario Amodei Is TIME’s 2026 Person of the Year",
-    "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-    "House Votes to Ban Sale of Chinese Cars in U.S."
+    "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?"
   ],
   "articles": [
+    {
+      "title": "The Devastating True Story Behind The Murder of JonBenét Ramsey",
+      "summary": "On Dec. 26, 1996, 6-year-old JonBenét Ramsey was reported missing from her family's home in Boulder, Colo. Her mother, Patsy Ramsey, had discovered a handwritten ransom note demanding $118,000 for the safe return of her daughter. Hours later, JonBenét's body was found in the basement of the house. Nearly 30 years later, her murder remains unsolved, and questions persist around the evidence, the handling of the case, and the intense media scrutiny that engulfed the family. Netflix's new limited series The Murder of ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7108fd57d8f39993/6b103007bdb22b5abccbbb8d/JBR_106_db_1212_0192r.jpg?branch=production"
+    },
     {
       "title": "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
       "summary": "The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Loving Grace,” extolling the potential for what he call",
@@ -29,11 +34,6 @@
       "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
       "summary": "A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Marc Johnson, a professor of molecular microbiology a",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd7dd8fbee4f63c4a/6b19b52e850936949c8d5fe9/GettyImages-2304156151.jpg?branch=production"
-    },
-    {
-      "title": "House Votes to Ban Sale of Chinese Cars in U.S.",
-      "summary": "The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The Connected Vehicle Security Act of 2026 , which passed the house by a unanimous voice vote on Wednesday, would ban the sale of vehicles made in China or by a carmaker with more than 20% Chinese ownership for at least the next 15 years. The legislation would also ban the sale of vehicles from North Korea, Russia, and Iran, which are under heavy U.S. sanct",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4ab793c7e43136fe/6b1a8ae417eec314241129da/chinese_EVs.jpg?branch=production"
     }
   ]
 }
