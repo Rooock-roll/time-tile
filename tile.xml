@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6d95f586f40183d87f7a66c714edff319f58640/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a4fc527c2ee9af321961ee84413f92b449287840/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6d95f586f40183d87f7a66c714edff319f58640/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a4fc527c2ee9af321961ee84413f92b449287840/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d6d95f586f40183d87f7a66c714edff319f58640/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a4fc527c2ee9af321961ee84413f92b449287840/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Elizabeth Warren Plans to Rein In AI Companies</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, warned against the dangers of allowing Big Tech companies to regulate themselves and argued that the government must protect against threats AI poses to individual users of the technology, international sec…</text>
     </binding>
