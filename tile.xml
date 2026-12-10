@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1db4881bd89a86c836eac24c02abe2413cfdb10/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fd67c20469160654fbb0cabc96790b503d7452a2/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1db4881bd89a86c836eac24c02abe2413cfdb10/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fd67c20469160654fbb0cabc96790b503d7452a2/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1db4881bd89a86c836eac24c02abe2413cfdb10/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@fd67c20469160654fbb0cabc96790b503d7452a2/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Ma…</text>
     </binding>
