@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce9ccdede5a6de62a04aefbfd39d9b308860d391/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceff8adac3f368e19c19d1d494a0f1a00849ad54/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce9ccdede5a6de62a04aefbfd39d9b308860d391/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceff8adac3f368e19c19d1d494a0f1a00849ad54/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce9ccdede5a6de62a04aefbfd39d9b308860d391/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceff8adac3f368e19c19d1d494a0f1a00849ad54/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movies and messy dispatches from the New York City drunk tank . But what about the new Netflix docudrama series The Murder of JonBenét Ramsey , which embellishes with “Deck the Halls” singalongs and tangles of string lights the notorious tragedy of a six-year-old girl slaughtered in her family home after ret…</text>
     </binding>
