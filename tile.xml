@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@366027c2afa1f86cee0e34625782ad9f29903e4f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure t…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@366027c2afa1f86cee0e34625782ad9f29903e4f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure the future. In the summer of 2015, it was the setting for one such meeting, a gathering of a dozen or so technology entrepreneurs, engineers, and researchers whose friendships and resentments would come to alter the course of the world. Sam Altman was the organizer; Elon Musk was the guest of honor and wo…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@366027c2afa1f86cee0e34625782ad9f29903e4f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Ma…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Dario Amodei Is TIME’s …</text>
+      <text hint-style="caption">A ‘Bewildering’ New COV…</text>
     </binding>
   </visual>
 </tile>
