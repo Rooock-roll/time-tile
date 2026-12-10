@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@03298c5ed168516026be6f85946642e91475462f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@090e9de60bfc259a86dac714c3da8d88d958f7c8/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Iran’s Government Shut Down for a Day</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@03298c5ed168516026be6f85946642e91475462f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@090e9de60bfc259a86dac714c3da8d88d958f7c8/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Iran’s Government Shut Down for a Day</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Iran largely shut down on Wednesday to stem an influenza outbreak and to conserve heating gas, signaling the war-torn nation ’s potential struggles heading into win…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@03298c5ed168516026be6f85946642e91475462f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@090e9de60bfc259a86dac714c3da8d88d958f7c8/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Iran’s Government Shut Down for a Day</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Iran largely shut down on Wednesday to stem an influenza outbreak and to conserve heating gas, signaling the war-torn nation ’s potential struggles heading into winter as the U.S. maintains an economic and naval blockade . Government spokesperson Fatemeh Mohajerani said in her regular news conference Tuesday that the shutdown was to “stop the cycle of the outbreak of flu,” according to state news agency IRNA. Iranian news outlets have reported that the flu outbreak…</text>
     </binding>
