@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d451b2ddd0d9e444e450ad9585e08ba427434037/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@649542385c82d6297a58d01a1b762008bcda59a1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d451b2ddd0d9e444e450ad9585e08ba427434037/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@649542385c82d6297a58d01a1b762008bcda59a1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d451b2ddd0d9e444e450ad9585e08ba427434037/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@649542385c82d6297a58d01a1b762008bcda59a1/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Lovi…</text>
     </binding>
