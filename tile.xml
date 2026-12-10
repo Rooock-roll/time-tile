@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3daabda7438fa387c4edf8d21cc520a57d85b894/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c080357d37e54927758581a0dbbe2adc46ff310/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3daabda7438fa387c4edf8d21cc520a57d85b894/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c080357d37e54927758581a0dbbe2adc46ff310/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3daabda7438fa387c4edf8d21cc520a57d85b894/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The Connected Vehicle Security Act of 2026 , which passed the house by a unanimous voice vote on Wednesday, would ban the sale of vehicles made in China or by a carmaker with more than 20% Chinese ownership for at least the next 15 years. The legislation would also ban the sale of vehicles from North Korea,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c080357d37e54927758581a0dbbe2adc46ff310/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Behind the Scenes of TIME’s 2026 Person of the Year Issue</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Lovi…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">House Votes to Ban Sale…</text>
+      <text hint-style="caption">Behind the Scenes of TI…</text>
     </binding>
   </visual>
 </tile>
