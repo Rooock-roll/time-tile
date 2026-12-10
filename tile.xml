@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec8d1784f367fb9bce2267f74b121b5f3d5687fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec8d1784f367fb9bce2267f74b121b5f3d5687fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure t…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec8d1784f367fb9bce2267f74b121b5f3d5687fe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e8334b97c0d3a566c025820b65c3929e9a6a6516/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Dario Amodei Is TIME’s 2026 Person of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure the future. In the summer of 2015, it was the setting for one such meeting, a gathering of a dozen or so technology entrepreneurs, engineers, and researchers whose friendships and resentments would come to alter the course of the world. Sam Altman was the organizer; Elon Musk was the guest of honor and wo…</text>
     </binding>
