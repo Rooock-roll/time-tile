@@ -1,19 +1,29 @@
 {
-  "updated": "2026-12-10T05:45:55.085166+00:00",
+  "updated": "2026-12-10T06:01:17.812040+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Bad Bunny Is Still Surprised by His Success",
+    "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
     "Nathan Fielder Questions if There Is an Authentic Self",
     "Dune: Part Three Is an Ambitious Let-Down",
-    "How Elizabeth Warren Plans to Rein In AI Companies",
-    "How Christmas Became a Brand That Controls the Calendar",
-    "AI Could Create Jobs or Destroy Them. What if it’s Both?"
+    "How Elizabeth Warren Plans to Rein In AI Companies"
   ],
   "articles": [
     {
+      "title": "Bad Bunny Is Still Surprised by His Success",
+      "summary": "Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 when he performed the Super Bowl Halftime show in February in front of 128 million live viewers. Even though Martínez has been a superstar for years, he reached new heights in 2026. The Puerto Rican singer performed record-breaking shows in stadiums across five continents, becoming the first non-English artist to surpass $1 billion in tour revenue, and w",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4a8664c373d87a8f/6b1a2e41ecf0a92d8b3aef2b/2309114182.jpg?branch=production"
+    },
+    {
+      "title": "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
+      "summary": "In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to be a part of: NASA’s Artemis II , the first crewed mission to the moon in more than half a century. “Let’s get to splashdown successfully,” he said. “Then maybe we can revisit the question.” Almost exactly eight months after the Artemis II crew landed safely in the Pacific Ocean after a ten-day trip through space in April 2026, Glover—who piloted the mis",
+      "image": "https://cdn.jwplayer.com/manifests/enI5HdKQ.m3u8"
+    },
+    {
       "title": "Nathan Fielder Questions if There Is an Authentic Self",
       "summary": "The wizard of loneliness, an unconventional consultant who graduated from one of Canada’s top business schools with really good grades, a certified commercial pilot— Nathan Fielder, TIME’s 2026 Entertainer of the Year , is a modern comedian unlike any other. But this year, he reached new heights with the film You Can See Everything , which uses an unexpected blend of nonfiction and artificial staging to explore the life of the disgraced Theranos founder Elizabeth Holmes before and after she went to prison in 2023; ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef59df006e43896d/6b1a10f8c060458f74e9de61/2309111191.jpg?branch=production"
+      "image": "https://cdn.jwplayer.com/manifests/nQ7sMbpX.m3u8"
     },
     {
       "title": "Dune: Part Three Is an Ambitious Let-Down",
@@ -24,16 +34,6 @@
       "title": "How Elizabeth Warren Plans to Rein In AI Companies",
       "summary": "Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, warned against the dangers of allowing Big Tech companies to regulate themselves and argued that the government must protect against threats AI poses to individual users of the technology, international security, and the economy while speaking at the Counci",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8af24e0f68b5e443/6b199210bb340700e2e11229/elizabeth-warren-huang-ai-big-tech.jpg?branch=production"
-    },
-    {
-      "title": "How Christmas Became a Brand That Controls the Calendar",
-      "summary": "It’s that time of year again: strip malls are decked with deals, television commercials tease luxury cars topped with the requisite supersized red bow, and coffee chains turn the unveiling of their holiday cups into anticipated annual events. Social media feeds overflow with user-generated videos showcasing the latest must-have trinkets on TikTok Shop. The commercial appeal of the season has become so powerful that even businesses with little connection to the holidays have found ways to make themselves part of the",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt79494f5e2afd23b5/6b187121effca3fa06854852/christmas-brand-holiday-shopping.jpg?branch=production"
-    },
-    {
-      "title": "AI Could Create Jobs or Destroy Them. What if it’s Both?",
-      "summary": "The debate over artificial intelligence and the labor market has become deeply polarized between “doomers” warning of mass unemployment and techno-optimists excited about the opportunities AI could create . One irony of this apparent divide is that it obscures the fact that both sides actually share a fundamental assumption: AI is going to transform the economy. The truth is that AI has the potential to create jobs and destroy them—and arguably, both dynamics are already happening. So why does the conversation abou",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb652a5f8a13f27cb/6b197e59caa84441b7a7d719/Equinix-Data-Center-Virginia.jpg?branch=production"
     }
   ]
 }
