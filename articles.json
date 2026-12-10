@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-10T04:15:57.015830+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-10T04:31:01.343931+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Nathan Fielder Questions if There Is an Authentic Self",
     "Dune: Part Three Is an Ambitious Let-Down",
     "How Elizabeth Warren Plans to Rein In AI Companies",
     "How Christmas Became a Brand That Controls the Calendar",
-    "AI Could Create Jobs or Destroy Them. What if it’s Both?",
-    "How to Tell Someone Their Plus-One Isn't Invited"
+    "AI Could Create Jobs or Destroy Them. What if it’s Both?"
   ],
   "articles": [
+    {
+      "title": "Nathan Fielder Questions if There Is an Authentic Self",
+      "summary": "The wizard of loneliness, an unconventional consultant who graduated from one of Canada’s top business schools with really good grades, a certified commercial pilot— Nathan Fielder, TIME’s 2026 Entertainer of the Year , is a modern comedian unlike any other. But this year, he reached new heights with the film You Can See Everything , which uses an unexpected blend of nonfiction and artificial staging to explore the life of the disgraced Theranos founder Elizabeth Holmes before and after she went to prison in 2023; ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef59df006e43896d/6b1a10f8c060458f74e9de61/2309111191.jpg?branch=production"
+    },
     {
       "title": "Dune: Part Three Is an Ambitious Let-Down",
       "summary": "The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way, or come out of the gate at a weak trot and shoot to the finish in a blaze of glory. That’s the thrill of them, and the risk. They can’t just entertain us; they also need to sustain us. How you feel about Denis Villeneuve’s incredibly earnest Dune: Part Three will depend largely on your response to Part One (from 2021) and Part Two (2024). If you already",
@@ -29,11 +34,6 @@
       "title": "AI Could Create Jobs or Destroy Them. What if it’s Both?",
       "summary": "The debate over artificial intelligence and the labor market has become deeply polarized between “doomers” warning of mass unemployment and techno-optimists excited about the opportunities AI could create . One irony of this apparent divide is that it obscures the fact that both sides actually share a fundamental assumption: AI is going to transform the economy. The truth is that AI has the potential to create jobs and destroy them—and arguably, both dynamics are already happening. So why does the conversation abou",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb652a5f8a13f27cb/6b197e59caa84441b7a7d719/Equinix-Data-Center-Virginia.jpg?branch=production"
-    },
-    {
-      "title": "How to Tell Someone Their Plus-One Isn't Invited",
-      "summary": "You were delighted when your friend said she could come to dinner . You were slightly less enthused when she added: “Can’t wait for you to meet Brad!” Brad was not invited. You might not have anything against Brad; you just weren’t expecting a second guest, and your table is already full. So how do you say “please come” and “please don’t bring him” in the same breath? We asked etiquette and mental-health experts how to handle the conversation—whether you’re working with a limited budget, hosting an adults-only even",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9c392b9349783760/6b187e743d86cb4f3abe40e4/T2T-How_to_Tell_Someone_Their_Plus-One_Isn_t_Invited-1.png?branch=production"
     }
   ]
 }
