@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8abacd4afb8078982b77da6f37ee88ec8477cec/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1915907ba8802899f200c90e044585b0bf303326/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Nathan Fielder Questions if There Is an Authentic Self</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8abacd4afb8078982b77da6f37ee88ec8477cec/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1915907ba8802899f200c90e044585b0bf303326/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Nathan Fielder Questions if There Is an Authentic Self</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The wizard of loneliness, an unconventional consultant who graduated from one of Canada’s top business schools with really good grades, a certified commercial pilot…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c8abacd4afb8078982b77da6f37ee88ec8477cec/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to be a part of: NASA’s Artemis II , the first crewed mission to the moon in more than half a century. “Let’s get to splashdown successfully,” he said. “Then maybe we can revisit the question.” Almost exactly eight months after the Artemis II crew landed safely in the Pacific Ocean after a ten-day trip thro…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1915907ba8802899f200c90e044585b0bf303326/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Nathan Fielder Questions if There Is an Authentic Self</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The wizard of loneliness, an unconventional consultant who graduated from one of Canada’s top business schools with really good grades, a certified commercial pilot— Nathan Fielder, TIME’s 2026 Entertainer of the Year , is a modern comedian unlike any other. But this year, he reached new heights with the film You Can See Everything , which uses an unexpected blend of nonfiction and artificial staging to explore the life of the disgraced Theranos founder Elizabeth H…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Astronaut Victor Glover…</text>
+      <text hint-style="caption">Nathan Fielder Question…</text>
     </binding>
   </visual>
 </tile>
