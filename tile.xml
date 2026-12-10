@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@55e83e105958d10b22d161a972796fc581eb1281/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e96f79ce8b3b90adf8ef4ff9b352415e7259f02e/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@55e83e105958d10b22d161a972796fc581eb1281/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e96f79ce8b3b90adf8ef4ff9b352415e7259f02e/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@55e83e105958d10b22d161a972796fc581eb1281/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e96f79ce8b3b90adf8ef4ff9b352415e7259f02e/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">House Votes to Ban Sale of Chinese Cars in U.S.</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The Connected Vehicle Security Act of 2026 , which passed the house by a unanimous voice vote on Wednesday, would ban the sale of vehicles made in China or by a carmaker with more than 20% Chinese ownership for at least the next 15 years. The legislation would also ban the sale of vehicles from North Korea,…</text>
     </binding>
