@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-10T23:01:21.760278+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-10T23:15:55.010704+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
     "The Devastating True Story Behind The Murder of JonBenét Ramsey",
     "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
     "Why Dario Amodei Is TIME’s 2026 Person of the Year",
-    "Dario Amodei Is TIME’s 2026 Person of the Year",
-    "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?"
+    "Dario Amodei Is TIME’s 2026 Person of the Year"
   ],
   "articles": [
+    {
+      "title": "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
+      "summary": "Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalition government including parties from across the co",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt151db1dcb4ced7b8/6b1b1220d0ef43c0504edb40/netanyahu-eisenkot-israel-prime-minister.jpg?branch=production"
+    },
     {
       "title": "The Devastating True Story Behind The Murder of JonBenét Ramsey",
       "summary": "On Dec. 26, 1996, 6-year-old JonBenét Ramsey was reported missing from her family's home in Boulder, Colo. Her mother, Patsy Ramsey, had discovered a handwritten ransom note demanding $118,000 for the safe return of her daughter. Hours later, JonBenét's body was found in the basement of the house. Nearly 30 years later, her murder remains unsolved, and questions persist around the evidence, the handling of the case, and the intense media scrutiny that engulfed the family. Netflix's new limited series The Murder of ",
@@ -29,11 +34,6 @@
       "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
       "summary": "The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure the future. In the summer of 2015, it was the setting for one such meeting, a gathering of a dozen or so technology entrepreneurs, engineers, and researchers whose friendships and resentments would come to alter the course of the world. Sam Altman was the organizer; Elon Musk was the guest of honor and would-be patron. Huddled for dinner in a private room",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt22d695e45dfd1c14/6b1a9b48d441125116df529e/p-0-y-20-26.jpg?branch=production"
-    },
-    {
-      "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-      "summary": "A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Marc Johnson, a professor of molecular microbiology a",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd7dd8fbee4f63c4a/6b19b52e850936949c8d5fe9/GettyImages-2304156151.jpg?branch=production"
     }
   ]
 }
