@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@51ceda46626614a14afb425af00c8317b60854ba/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a941d8bcab23ea232a77db38270fee403d79dccd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@51ceda46626614a14afb425af00c8317b60854ba/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a941d8bcab23ea232a77db38270fee403d79dccd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@51ceda46626614a14afb425af00c8317b60854ba/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Bad Bunny Is Still Surprised by His Success</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 when he performed the Super Bowl Halftime show in February in front of 128 million live viewers. Even though Martínez has been a superstar for years, he reached new heights in 2026. The Puerto Rican singer performed record-breaking shows in stadiums across five continents, becoming the first non-English …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a941d8bcab23ea232a77db38270fee403d79dccd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to be a part of: NASA’s Artemis II , the first crewed mission to the moon in more than half a century. “Let’s get to splashdown successfully,” he said. “Then maybe we can revisit the question.” Almost exactly eight months after the Artemis II crew landed safely in the Pacific Ocean after a ten-day trip thro…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Bad Bunny Is Still Surp…</text>
+      <text hint-style="caption">Astronaut Victor Glover…</text>
     </binding>
   </visual>
 </tile>
