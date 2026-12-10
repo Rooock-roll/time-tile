@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be1e8b435bba3fd8c8f64311e2504d2647fb0fb8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@48227a7b1e7ce42fafe03d3f87372b1c7c20c259/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be1e8b435bba3fd8c8f64311e2504d2647fb0fb8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@48227a7b1e7ce42fafe03d3f87372b1c7c20c259/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@be1e8b435bba3fd8c8f64311e2504d2647fb0fb8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to “crowdfunding” donations through a smartphone app. A broadcast aired on state-run Korean Central TV (KCTV) last week showed residents using an electronic donation app called “Paekok” to make donations to a range of state programs like childcare, rural construction, and education. Also among the options:…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@48227a7b1e7ce42fafe03d3f87372b1c7c20c259/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Ma…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Kim Jong Un Crowdfunds …</text>
+      <text hint-style="caption">A ‘Bewildering’ New COV…</text>
     </binding>
   </visual>
 </tile>

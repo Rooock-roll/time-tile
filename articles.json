@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-10T12:15:45.602471+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-10T12:31:04.842815+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+    "House Votes to Ban Sale of Chinese Cars in U.S.",
     "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
     "Why Iran’s Government Shut Down for a Day",
-    "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
-    "Bad Bunny Is Still Surprised by His Success",
-    "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’"
+    "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason"
   ],
   "articles": [
+    {
+      "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+      "summary": "A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Marc Johnson, a professor of molecular microbiology a",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd7dd8fbee4f63c4a/6b19b52e850936949c8d5fe9/GettyImages-2304156151.jpg?branch=production"
+    },
+    {
+      "title": "House Votes to Ban Sale of Chinese Cars in U.S.",
+      "summary": "The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The Connected Vehicle Security Act of 2026 , which passed the house by a unanimous voice vote on Wednesday, would ban the sale of vehicles made in China or by a carmaker with more than 20% Chinese ownership for at least the next 15 years. The legislation would also ban the sale of vehicles from North Korea, Russia, and Iran, which are under heavy U.S. sanct",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4ab793c7e43136fe/6b1a8ae417eec314241129da/chinese_EVs.jpg?branch=production"
+    },
     {
       "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
       "summary": "From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to “crowdfunding” donations through a smartphone app. A broadcast aired on state-run Korean Central TV (KCTV) last week showed residents using an electronic donation app called “Paekok” to make donations to a range of state programs like childcare, rural construction, and education. Also among the options: “warship construction fund” and “national defense ",
@@ -24,16 +34,6 @@
       "title": "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
       "summary": "Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movies and messy dispatches from the New York City drunk tank . But what about the new Netflix docudrama series The Murder of JonBenét Ramsey , which embellishes with “Deck the Halls” singalongs and tangles of string lights the notorious tragedy of a six-year-old girl slaughtered in her family home after returning from a party on Christmas night, 1996—a crim",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a06c5165d23c831/6b1821583d86cb4dc3be3cd6/JBR_106_db_1212_0192r.jpg?branch=production"
-    },
-    {
-      "title": "Bad Bunny Is Still Surprised by His Success",
-      "summary": "Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 when he performed the Super Bowl Halftime show in February in front of 128 million live viewers. Even though Martínez has been a superstar for years, he reached new heights in 2026. The Puerto Rican singer performed record-breaking shows in stadiums across five continents, becoming the first non-English artist to surpass $1 billion in tour revenue, and w",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4a8664c373d87a8f/6b1a2e41ecf0a92d8b3aef2b/2309114182.jpg?branch=production"
-    },
-    {
-      "title": "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
-      "summary": "In a 2023 interview with TIME, astronaut Victor Glover was asked what he thought about the larger meaning of the mission he had then only recently been selected to be a part of: NASA’s Artemis II , the first crewed mission to the moon in more than half a century. “Let’s get to splashdown successfully,” he said. “Then maybe we can revisit the question.” Almost exactly eight months after the Artemis II crew landed safely in the Pacific Ocean after a ten-day trip through space in April 2026, Glover—who piloted the mis",
-      "image": "https://cdn.jwplayer.com/manifests/enI5HdKQ.m3u8"
     }
   ]
 }
