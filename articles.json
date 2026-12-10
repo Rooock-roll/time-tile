@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-10T14:15:46.113779+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-10T14:31:14.594956+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
+    "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+    "Dario Amodei Is TIME’s 2026 Person of the Year",
     "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-    "House Votes to Ban Sale of Chinese Cars in U.S.",
-    "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
-    "Why Iran’s Government Shut Down for a Day",
-    "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason"
+    "House Votes to Ban Sale of Chinese Cars in U.S."
   ],
   "articles": [
+    {
+      "title": "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
+      "summary": "The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Loving Grace,” extolling the potential for what he call",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5e645e381e25360c/6b1a9e9503bc098cd8ff411b/263011_Time_0705.jpg?branch=production"
+    },
+    {
+      "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+      "summary": "At 9 a.m. on Nov. 19, the mood at the NASDAQ stock exchange in Manhattan was giddy—and this was before the champagne came out. Some of the world’s richest people had come to see a six-year-old technology company enter the public markets, at a cork-popping initial value of $1.5 trillion. Among those taking in the scene: former Google boss Eric Schmidt , whose 1% stake of Anthropic would be worth north of $11 billion on paper by the end of the day; entrepreneur Brad Gerstner, the architect of the so-called Trump Acco",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1681ab6fcb0f1097/6b1a9b49caa84479ffa7e7b2/01193-time-main.jpg?branch=production"
+    },
+    {
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "summary": "The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure the future. In the summer of 2015, it was the setting for one such meeting, a gathering of a dozen or so technology entrepreneurs, engineers, and researchers whose friendships and resentments would come to alter the course of the world. Sam Altman was the organizer; Elon Musk was the guest of honor and would-be patron. Huddled for dinner in a private room",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt22d695e45dfd1c14/6b1a9b48d441125116df529e/p-0-y-20-26.jpg?branch=production"
+    },
     {
       "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
       "summary": "A new variant of COVID with a troubling origin story is spreading across the U.S. and globally. P.J.2.1, nicknamed “ Perijove ” after an astronomy term, is a highly mutated variant that emerged in mid-2026 following a dramatic evolutionary leap. It is expected to be the most dominant COVID variant in North America this winter, according to researchers who study the disease. “It first got into the U.S. in early June and has been steadily growing ever since,” says Marc Johnson, a professor of molecular microbiology a",
@@ -19,21 +34,6 @@
       "title": "House Votes to Ban Sale of Chinese Cars in U.S.",
       "summary": "The House has voted to ban the sale of Chinese cars in the U.S. in an effort to protect American automakers from what lawmakers call unfair Chinese competition. The Connected Vehicle Security Act of 2026 , which passed the house by a unanimous voice vote on Wednesday, would ban the sale of vehicles made in China or by a carmaker with more than 20% Chinese ownership for at least the next 15 years. The legislation would also ban the sale of vehicles from North Korea, Russia, and Iran, which are under heavy U.S. sanct",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4ab793c7e43136fe/6b1a8ae417eec314241129da/chinese_EVs.jpg?branch=production"
-    },
-    {
-      "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
-      "summary": "From crypto theft to remote worker schemes, North Korea has diversified its revenue sources in recent years to finance its military ambitions—and now it’s turned to “crowdfunding” donations through a smartphone app. A broadcast aired on state-run Korean Central TV (KCTV) last week showed residents using an electronic donation app called “Paekok” to make donations to a range of state programs like childcare, rural construction, and education. Also among the options: “warship construction fund” and “national defense ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e4700d3adeacd3f/6b1a84aa03bc096af8ff3ee2/kim_jong_un.jpg?branch=production"
-    },
-    {
-      "title": "Why Iran’s Government Shut Down for a Day",
-      "summary": "Iran largely shut down on Wednesday to stem an influenza outbreak and to conserve heating gas, signaling the war-torn nation ’s potential struggles heading into winter as the U.S. maintains an economic and naval blockade . Government spokesperson Fatemeh Mohajerani said in her regular news conference Tuesday that the shutdown was to “stop the cycle of the outbreak of flu,” according to state news agency IRNA. Iranian news outlets have reported that the flu outbreak has hospitalized hundreds. Government offices were",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt97a71a402abfe505/6b1a79a280bddbd1ff937639/iran-shut-down.jpg?branch=production"
-    },
-    {
-      "title": "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
-      "summary": "Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movies and messy dispatches from the New York City drunk tank . But what about the new Netflix docudrama series The Murder of JonBenét Ramsey , which embellishes with “Deck the Halls” singalongs and tangles of string lights the notorious tragedy of a six-year-old girl slaughtered in her family home after returning from a party on Christmas night, 1996—a crim",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a06c5165d23c831/6b1821583d86cb4dc3be3cd6/JBR_106_db_1212_0192r.jpg?branch=production"
     }
   ]
 }
