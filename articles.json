@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-10T08:31:05.366327+00:00",
+  "updated": "2026-12-10T08:45:50.845085+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
     "Bad Bunny Is Still Surprised by His Success",
     "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
     "Nathan Fielder Questions if There Is an Authentic Self",
-    "Dune: Part Three Is an Ambitious Let-Down",
-    "How Elizabeth Warren Plans to Rein In AI Companies"
+    "Dune: Part Three Is an Ambitious Let-Down"
   ],
   "articles": [
+    {
+      "title": "Why Can’t We Let JonBenét Ramsey Rest in Peace? A Well-Intentioned New Netflix Drama Can’t Find a Reason",
+      "summary": "Christmas stories come in all varieties, as Die Hard fans never stop reminding us. The holiday canon has made space for midcentury lesbian romances and slasher movies and messy dispatches from the New York City drunk tank . But what about the new Netflix docudrama series The Murder of JonBenét Ramsey , which embellishes with “Deck the Halls” singalongs and tangles of string lights the notorious tragedy of a six-year-old girl slaughtered in her family home after returning from a party on Christmas night, 1996—a crim",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a06c5165d23c831/6b1821583d86cb4dc3be3cd6/JBR_106_db_1212_0192r.jpg?branch=production"
+    },
     {
       "title": "Bad Bunny Is Still Surprised by His Success",
       "summary": "Rapper and singer Benito Antonio Martínez Ocasio, known professionally as Bad Bunny , is having a spectacular year. TIME’s Icon of the Year defined culture in 2026 when he performed the Super Bowl Halftime show in February in front of 128 million live viewers. Even though Martínez has been a superstar for years, he reached new heights in 2026. The Puerto Rican singer performed record-breaking shows in stadiums across five continents, becoming the first non-English artist to surpass $1 billion in tour revenue, and w",
@@ -29,11 +34,6 @@
       "title": "Dune: Part Three Is an Ambitious Let-Down",
       "summary": "The pleasures of the multi-part epic are fragile. Any series— Twilight, Harry Potter, The Lord of the Rings —can start out strong and falter anywhere along the way, or come out of the gate at a weak trot and shoot to the finish in a blaze of glory. That’s the thrill of them, and the risk. They can’t just entertain us; they also need to sustain us. How you feel about Denis Villeneuve’s incredibly earnest Dune: Part Three will depend largely on your response to Part One (from 2021) and Part Two (2024). If you already",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltccd5bad4960bbe70/6b19aa05d0ef4345314eca7e/rev-1-DUN3-T2-0007_High_Res_JPEG.jpeg?branch=production"
-    },
-    {
-      "title": "How Elizabeth Warren Plans to Rein In AI Companies",
-      "summary": "Democratic Senator Elizabeth Warren of Massachusetts on Wednesday laid out plans to push for safeguards against AI when the new, Democratically controlled Congress begins in the new year. Warren, who is poised to become the chair of the Senate Banking Committee, warned against the dangers of allowing Big Tech companies to regulate themselves and argued that the government must protect against threats AI poses to individual users of the technology, international security, and the economy while speaking at the Counci",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8af24e0f68b5e443/6b199210bb340700e2e11229/elizabeth-warren-huang-ai-big-tech.jpg?branch=production"
     }
   ]
 }
