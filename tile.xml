@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dcf56ba92a23569de1bda316f3dc5b0ce1f0ff5/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dcf56ba92a23569de1bda316f3dc5b0ce1f0ff5/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department fra…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9dcf56ba92a23569de1bda316f3dc5b0ce1f0ff5/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, i…</text>
     </binding>
