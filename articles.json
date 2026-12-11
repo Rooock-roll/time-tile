@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T19:15:43.596507+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-11T19:30:59.592955+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Youth Mental Health Belongs in Climate Action",
     "You Can See Elon Musk's AI Data Center Pollution From Space",
     "Vox and Spain’s Age of Anger",
     "The 10 Best Fiction Books of 2026",
-    "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
-    "The Growing Threat of Measles During Pregnancy"
+    "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?"
   ],
   "articles": [
+    {
+      "title": "Youth Mental Health Belongs in Climate Action",
+      "summary": "Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if there was a wildfire, that school recess would change, sports would be cancelled, and that’s just how life went. After extreme weather events—like the 2014 “Pineapple Express” atmospheric river that flooded the Bay Area, and San Francisco’s “ Orange Skies Day ” in 2020, when a thick mixture of wildfire smoke and fog filled the air—we would address any physi",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc7df9e5d4e0347e0/6b1c43f0caa8445fcba7f10b/2020-wildfires.jpg?branch=production"
+    },
     {
       "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
       "summary": "Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceedings of the National Academy of Sciences , it may be possible to see something else from space: data centers, or at least their polluting footprint. The study focused its attention on the nation’s largest AI data center, the SpaceXSI Colossus 2 located in Memphis, Tenn. The data center’s giant power plant, the scientists found, is a significant source of",
@@ -29,11 +34,6 @@
       "title": "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
       "summary": "The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, including taking too long to make changes to its div",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc8c440174b842682/6b1c17a2bb34076df3e12913/GettyImages-103309160.jpg?branch=production"
-    },
-    {
-      "title": "The Growing Threat of Measles During Pregnancy",
-      "summary": "So far in 2026, 12 people in the U.S. have died from measles , according to the U.S. Centers for Disease Control and Prevention. States, which use different confirmatory criteria for determining cause of death, put that tally higher, at 17 deaths . With the virus circulating in the U.S., anyone who has never had measles or who is not vaccinated with two doses of the MMR shot, given as part of routine childhood immunizations, is at risk of getting infected. With cases growing, on Dec. 9, the American Academy of Pedi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt218721140fe90bf0/6b1b23c5ecf0a9d22d3afa55/GettyImages-2237388220.jpg?branch=production"
     }
   ]
 }
