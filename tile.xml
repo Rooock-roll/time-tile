@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@685ac48740b6245f95e12cbd435908a2fa2854d8/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Growing Threat of Measles During Pregnancy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3eafebc82395ce4503cee27b9746267b36f6fb63/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@685ac48740b6245f95e12cbd435908a2fa2854d8/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Growing Threat of Measles During Pregnancy</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">So far in 2026, 12 people in the U.S. have died from measles , according to the U.S. Centers for Disease Control and Prevention. States, which use different confirm…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3eafebc82395ce4503cee27b9746267b36f6fb63/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Getting involved in community theater is ostensibly an act of generosity. You love singing, dancing, and emoting so much—or helping others do so—that you feel an ov…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@685ac48740b6245f95e12cbd435908a2fa2854d8/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Growing Threat of Measles During Pregnancy</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">So far in 2026, 12 people in the U.S. have died from measles , according to the U.S. Centers for Disease Control and Prevention. States, which use different confirmatory criteria for determining cause of death, put that tally higher, at 17 deaths . With the virus circulating in the U.S., anyone who has never had measles or who is not vaccinated with two doses of the MMR shot, given as part of routine childhood immunizations, is at risk of getting infected. With cas…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3eafebc82395ce4503cee27b9746267b36f6fb63/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Getting involved in community theater is ostensibly an act of generosity. You love singing, dancing, and emoting so much—or helping others do so—that you feel an overwhelming need to bring your joy to the people. Up on that stage, with your shiny eyes and arm-pumping, Fosse-style dance moves, you feel fully alive. You’re making zero dollars, but that’s exactly the point. You’re doing it all for those stalwart, cheerful citizens who’ve bought tickets, who cherish th…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Growing Threat of M…</text>
+      <text hint-style="caption">The Debut Is an Ode to …</text>
     </binding>
   </visual>
 </tile>
