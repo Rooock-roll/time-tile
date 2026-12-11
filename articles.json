@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T20:34:31.641761+00:00",
+  "updated": "2026-12-11T20:45:42.198618+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "El Niño is Giving Companies a Preview of a 2°C World",
     "Youth Mental Health Belongs in Climate Action",
     "You Can See Elon Musk's AI Data Center Pollution From Space",
     "Vox and Spain’s Age of Anger",
-    "The 10 Best Fiction Books of 2026",
-    "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?"
+    "The 10 Best Fiction Books of 2026"
   ],
   "articles": [
+    {
+      "title": "El Niño is Giving Companies a Preview of a 2°C World",
+      "summary": "For the first time ever, the monthly global average temperature was more than 2°C above preindustrial levels in November. The news, released by the European Union’s climate monitoring agency this week, represents a grim marker. For decades, 2°C was seen as the threshold for when we would start experiencing the worst effects of climate change —though later research suggested that many of those effects might come much earlier. The temperature anomaly is driven by the combination of long-term global warming and the El",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3949de9d8159ef10/6b1c559780bddb682c938567/El_Nino_california_flooding.jpg?branch=production"
+    },
     {
       "title": "Youth Mental Health Belongs in Climate Action",
       "summary": "Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if there was a wildfire, that school recess would change, sports would be cancelled, and that’s just how life went. After extreme weather events—like the 2014 “Pineapple Express” atmospheric river that flooded the Bay Area, and San Francisco’s “ Orange Skies Day ” in 2020, when a thick mixture of wildfire smoke and fog filled the air—we would address any physi",
@@ -29,11 +34,6 @@
       "title": "The 10 Best Fiction Books of 2026",
       "summary": "The characters in many of this year’s best novels have been going through it. And really, isn’t that one of the great gifts of reading fiction—to find solace in stories about people who have it worse than we do, or have endured our same woes and made it to the other side? Julie Orringer masterfully probes the sorrow of watching a loved one descend into dementia. T Kira Madden shows how the impacts of childhood sexual abuse can linger into adulthood. Min Jin Lee tunes into the reverberations of a major financial cri",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1252bd08ff033940/6b19d887a6672cfc3231f263/A_Real_Animal_Emeline_Atwood.png?branch=production"
-    },
-    {
-      "title": "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
-      "summary": "The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, including taking too long to make changes to its div",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc8c440174b842682/6b1c17a2bb34076df3e12913/GettyImages-103309160.jpg?branch=production"
     }
   ]
 }
