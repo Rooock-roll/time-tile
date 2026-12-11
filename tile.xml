@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd8a28530ac7747713c73a5d4a843e37d93bc4ca/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0aa9597b4f9a07f65fd70576036f7831322fb5ad/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Vox and Spain’s Age of Anger</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd8a28530ac7747713c73a5d4a843e37d93bc4ca/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0aa9597b4f9a07f65fd70576036f7831322fb5ad/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Vox and Spain’s Age of Anger</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd8a28530ac7747713c73a5d4a843e37d93bc4ca/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0aa9597b4f9a07f65fd70576036f7831322fb5ad/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Vox and Spain’s Age of Anger</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult party leaders and will likely nominate Alberto Núñez Feijóo for prime minister. Feijóo leads the center-right People’s Party, which won 132 seats in the Nov. 29 election, more than any other party. He could form a government after the Christmas holidays, in January, but he would need support from the far…</text>
     </binding>
