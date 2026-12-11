@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5139088379dc92bf36657ec3fd5687f61df3c1de/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2aef3ab40b1a407b28ac042568225bd8cc074305/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5139088379dc92bf36657ec3fd5687f61df3c1de/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2aef3ab40b1a407b28ac042568225bd8cc074305/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Canada unveiled a new foreign policy strategy this week, its first in over 20 years, outlining its aims to protect Canadian sovereignty and curb reliance on the U.S…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5139088379dc92bf36657ec3fd5687f61df3c1de/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2aef3ab40b1a407b28ac042568225bd8cc074305/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Canada unveiled a new foreign policy strategy this week, its first in over 20 years, outlining its aims to protect Canadian sovereignty and curb reliance on the U.S. at a time when tensions remain high amid an ongoing trade war . The “North Star” plan unveiled Wednesday has two core goals of “building strategic autonomy and bolstering national resilience,” according to Canadian Foreign Affairs Minister Anita Anand. In a press conference on the new policy, Anand sai…</text>
     </binding>
