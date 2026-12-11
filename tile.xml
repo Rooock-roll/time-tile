@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@30615d40e3340a7a350fc591ff3a351b8da21d0c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best Fiction Books of 2026</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@30615d40e3340a7a350fc591ff3a351b8da21d0c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best Fiction Books of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The characters in many of this year’s best novels have been going through it. And really, isn’t that one of the great gifts of reading fiction—to find solace in sto…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department fra…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@30615d40e3340a7a350fc591ff3a351b8da21d0c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best Fiction Books of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The characters in many of this year’s best novels have been going through it. And really, isn’t that one of the great gifts of reading fiction—to find solace in stories about people who have it worse than we do, or have endured our same woes and made it to the other side? Julie Orringer masterfully probes the sorrow of watching a loved one descend into dementia. T Kira Madden shows how the impacts of childhood sexual abuse can linger into adulthood. Min Jin Lee tun…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b0ef18e2ec6b67f05902aab826d9b608e49ac8a2/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, i…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 10 Best Fiction Boo…</text>
+      <text hint-style="caption">Trump Administration Re…</text>
     </binding>
   </visual>
 </tile>
