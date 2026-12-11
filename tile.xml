@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aed81a319b54c4a0bd59b73e6688603d48e8c590/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">You Can See Elon Musk's AI Data Center Pollution From Space</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56c65c15070269b23af528315060eae719991e2f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Vox and Spain’s Age of Anger</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aed81a319b54c4a0bd59b73e6688603d48e8c590/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">You Can See Elon Musk's AI Data Center Pollution From Space</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceed…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56c65c15070269b23af528315060eae719991e2f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Vox and Spain’s Age of Anger</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@aed81a319b54c4a0bd59b73e6688603d48e8c590/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">You Can See Elon Musk's AI Data Center Pollution From Space</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceedings of the National Academy of Sciences , it may be possible to see something else from space: data centers, or at least their polluting footprint. The study focused its attention on the nation’s largest AI data center, the SpaceXSI Colossus 2 located in Memphis, Tenn. The data center’s giant power plan…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@56c65c15070269b23af528315060eae719991e2f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Vox and Spain’s Age of Anger</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult party leaders and will likely nominate Alberto Núñez Feijóo for prime minister. Feijóo leads the center-right People’s Party, which won 132 seats in the Nov. 29 election, more than any other party. He could form a government after the Christmas holidays, in January, but he would need support from the far…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">You Can See Elon Musk's…</text>
+      <text hint-style="caption">Vox and Spain’s Age of …</text>
     </binding>
   </visual>
 </tile>
