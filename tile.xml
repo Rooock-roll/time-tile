@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7873a398c342b7013151f43dc61ace9eb458815b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4643b40ae3d0aeb85aa6621cc4d10d80e58cc3b4/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7873a398c342b7013151f43dc61ace9eb458815b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4643b40ae3d0aeb85aa6621cc4d10d80e58cc3b4/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward P…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7873a398c342b7013151f43dc61ace9eb458815b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4643b40ae3d0aeb85aa6621cc4d10d80e58cc3b4/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalit…</text>
     </binding>
