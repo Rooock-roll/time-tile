@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T23:30:58.225770+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-11T23:45:40.763387+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The History Behind Netflix's K-Drama Tantara",
     "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
     "El Niño is Giving Companies a Preview of a 2°C World",
     "Youth Mental Health Belongs in Climate Action",
-    "You Can See Elon Musk's AI Data Center Pollution From Space",
-    "Vox and Spain’s Age of Anger"
+    "You Can See Elon Musk's AI Data Center Pollution From Space"
   ],
   "articles": [
+    {
+      "title": "The History Behind Netflix's K-Drama Tantara",
+      "summary": "Tantara is one of the major Korean dramas events of 2026. Starring The Glory’ s Song Hye-kyo and Squid Game’ s Goo Yong as childhood friends who try to make it in the cutthroat music industry, the Netflix series takes place across three decades in a rapidly industrializing South Korea. With a 22-episode story written by Our Blues ’ scriptwriter Noh Hee-kyung and directed by Cheese in the Trap’ s Lee Yoon-jung, the series took roughly a year to film. “In the past, 20 or 24-episode dramas were the norm, and since I c",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb4edfbc50cf75e25/6b1c723f937f4032b38d031b/Tantara_Unit_108_-08255-re.jpg?branch=production"
+    },
     {
       "title": "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
       "summary": "Canada unveiled a new foreign policy strategy this week, its first in over 20 years, outlining its aims to protect Canadian sovereignty and curb reliance on the U.S. at a time when tensions remain high amid an ongoing trade war . The “North Star” plan unveiled Wednesday has two core goals of “building strategic autonomy and bolstering national resilience,” according to Canadian Foreign Affairs Minister Anita Anand. In a press conference on the new policy, Anand said “global economic integration” is being “weaponize",
@@ -29,11 +34,6 @@
       "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
       "summary": "Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceedings of the National Academy of Sciences , it may be possible to see something else from space: data centers, or at least their polluting footprint. The study focused its attention on the nation’s largest AI data center, the SpaceXSI Colossus 2 located in Memphis, Tenn. The data center’s giant power plant, the scientists found, is a significant source of",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3f19e6419635781/6b1c356217eec3b4a9113388/colossus2-spacexai-pollution-study-data-center.jpg?branch=production"
-    },
-    {
-      "title": "Vox and Spain’s Age of Anger",
-      "summary": "Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult party leaders and will likely nominate Alberto Núñez Feijóo for prime minister. Feijóo leads the center-right People’s Party, which won 132 seats in the Nov. 29 election, more than any other party. He could form a government after the Christmas holidays, in January, but he would need support from the far-right Vox party, which increased its seat count fr",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf4ab2dc24029a911/6b1c1ec4c06045a360e9f044/GettyImages-2306975118.jpg?branch=production"
     }
   ]
 }
