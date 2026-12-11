@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2cc2d277b2b7fa4eb7764a533ab04f05dac7f074/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6ee2478059410de14eb17fb6d83a7033630825b/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Dario Amodei Is TIME’s 2026 Person of the Year</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2cc2d277b2b7fa4eb7764a533ab04f05dac7f074/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6ee2478059410de14eb17fb6d83a7033630825b/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Dario Amodei Is TIME’s 2026 Person of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At 9 a.m. on Nov. 19, the mood at the NASDAQ stock exchange in Manhattan was giddy—and this was before the champagne came out. Some of the world’s richest people ha…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2cc2d277b2b7fa4eb7764a533ab04f05dac7f074/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e6ee2478059410de14eb17fb6d83a7033630825b/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Dario Amodei Is TIME’s 2026 Person of the Year</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At 9 a.m. on Nov. 19, the mood at the NASDAQ stock exchange in Manhattan was giddy—and this was before the champagne came out. Some of the world’s richest people had come to see a six-year-old technology company enter the public markets, at a cork-popping initial value of $1.5 trillion. Among those taking in the scene: former Google boss Eric Schmidt , whose 1% stake of Anthropic would be worth north of $11 billion on paper by the end of the day; entrepreneur Brad …</text>
     </binding>
