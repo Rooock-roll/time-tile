@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f75e7c803679b40de32b40c8927ad0871d0bb38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f2a1069cff1e57a942bcccd16123b87eaaf0b57/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f75e7c803679b40de32b40c8927ad0871d0bb38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f2a1069cff1e57a942bcccd16123b87eaaf0b57/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. Bu…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5f75e7c803679b40de32b40c8927ad0871d0bb38/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f2a1069cff1e57a942bcccd16123b87eaaf0b57/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. But humanity—that unique combination of gifts and flaws, experiences and feelings that makes us each at once a discrete person and a relatable member of society—is just the thing that the relentlessly opinionated agglomeration of millions of individuals that we call the public fails to perceive in celebrit…</text>
     </binding>
