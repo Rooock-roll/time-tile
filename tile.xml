@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5de9d09880007a5458f32e5108bce88a7851df7b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15f958dbcae11ed19a6650e7afcd56c24114e400/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5de9d09880007a5458f32e5108bce88a7851df7b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. Bu…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15f958dbcae11ed19a6650e7afcd56c24114e400/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward P…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5de9d09880007a5458f32e5108bce88a7851df7b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. But humanity—that unique combination of gifts and flaws, experiences and feelings that makes us each at once a discrete person and a relatable member of society—is just the thing that the relentlessly opinionated agglomeration of millions of individuals that we call the public fails to perceive in celebrit…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@15f958dbcae11ed19a6650e7afcd56c24114e400/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalit…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Apple's Revealing Justi…</text>
+      <text hint-style="caption">Gadi Eisenkot Ousts Ben…</text>
     </binding>
   </visual>
 </tile>
