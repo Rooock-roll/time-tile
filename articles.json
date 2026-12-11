@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T18:01:12.975832+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-11T18:15:46.299618+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "You Can See Elon Musk's AI Data Center Pollution From Space",
     "Vox and Spain’s Age of Anger",
     "The 10 Best Fiction Books of 2026",
     "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
-    "The Growing Threat of Measles During Pregnancy",
-    "The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't"
+    "The Growing Threat of Measles During Pregnancy"
   ],
   "articles": [
+    {
+      "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
+      "summary": "Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceedings of the National Academy of Sciences , it may be possible to see something else from space: data centers, or at least their polluting footprint. The study focused its attention on the nation’s largest AI data center, the SpaceXSI Colossus 2 located in Memphis, Tenn. The data center’s giant power plant, the scientists found, is a significant source of",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3f19e6419635781/6b1c356217eec3b4a9113388/colossus2-spacexai-pollution-study-data-center.jpg?branch=production"
+    },
     {
       "title": "Vox and Spain’s Age of Anger",
       "summary": "Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult party leaders and will likely nominate Alberto Núñez Feijóo for prime minister. Feijóo leads the center-right People’s Party, which won 132 seats in the Nov. 29 election, more than any other party. He could form a government after the Christmas holidays, in January, but he would need support from the far-right Vox party, which increased its seat count fr",
@@ -29,11 +34,6 @@
       "title": "The Growing Threat of Measles During Pregnancy",
       "summary": "So far in 2026, 12 people in the U.S. have died from measles , according to the U.S. Centers for Disease Control and Prevention. States, which use different confirmatory criteria for determining cause of death, put that tally higher, at 17 deaths . With the virus circulating in the U.S., anyone who has never had measles or who is not vaccinated with two doses of the MMR shot, given as part of routine childhood immunizations, is at risk of getting infected. With cases growing, on Dec. 9, the American Academy of Pedi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt218721140fe90bf0/6b1b23c5ecf0a9d22d3afa55/GettyImages-2237388220.jpg?branch=production"
-    },
-    {
-      "title": "The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't",
-      "summary": "Getting involved in community theater is ostensibly an act of generosity. You love singing, dancing, and emoting so much—or helping others do so—that you feel an overwhelming need to bring your joy to the people. Up on that stage, with your shiny eyes and arm-pumping, Fosse-style dance moves, you feel fully alive. You’re making zero dollars, but that’s exactly the point. You’re doing it all for those stalwart, cheerful citizens who’ve bought tickets, who cherish the thrill of supporting local performers who do it a",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb2e45e414debea4b/6b1c0aa599cb53cda75fb1d2/THE_DEBUT_04.jpg?branch=production"
     }
   ]
 }
