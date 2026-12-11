@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83b9ddd36a842b3a2cfadcb17373ca4b5e302c06/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@536dbb49b6759c09ff3f880477c0e91fccd58935/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83b9ddd36a842b3a2cfadcb17373ca4b5e302c06/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward P…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@536dbb49b6759c09ff3f880477c0e91fccd58935/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable an…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@83b9ddd36a842b3a2cfadcb17373ca4b5e302c06/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalit…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@536dbb49b6759c09ff3f880477c0e91fccd58935/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable and plentiful showers that occur each year. If you want the chance to admire the celestial phenomenon, here’s everything you need to know about how to watch it. Meteors—commonly known as “shooting stars” or “falling stars”—refer to the streaks of light you see in the sky that are a product of space debris …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Gadi Eisenkot Ousts Ben…</text>
+      <text hint-style="caption">One of the Best Meteor …</text>
     </binding>
   </visual>
 </tile>

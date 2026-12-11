@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T05:01:18.285104+00:00",
+  "updated": "2026-12-11T05:15:52.120298+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It",
     "Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There",
     "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
     "The Devastating True Story Behind The Murder of JonBenét Ramsey",
-    "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
-    "Why Dario Amodei Is TIME’s 2026 Person of the Year"
+    "Behind the Scenes of TIME’s 2026 Person of the Year Issue"
   ],
   "articles": [
+    {
+      "title": "One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It",
+      "summary": "One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable and plentiful showers that occur each year. If you want the chance to admire the celestial phenomenon, here’s everything you need to know about how to watch it. Meteors—commonly known as “shooting stars” or “falling stars”—refer to the streaks of light you see in the sky that are a product of space debris entering the Earth’s atmosphere. You could see “sho",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt28d37f36200ff7f6/6b18293ecaa8448269a7c5c1/Geminid-Meteor-Shower.jpg?branch=production"
+    },
     {
       "title": "Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There",
       "summary": "Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. But humanity—that unique combination of gifts and flaws, experiences and feelings that makes us each at once a discrete person and a relatable member of society—is just the thing that the relentlessly opinionated agglomeration of millions of individuals that we call the public fails to perceive in celebrities. The longer someone is famous, and, ironically,",
@@ -29,11 +34,6 @@
       "title": "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
       "summary": "The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Loving Grace,” extolling the potential for what he call",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5e645e381e25360c/6b1a9e9503bc098cd8ff411b/263011_Time_0705.jpg?branch=production"
-    },
-    {
-      "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
-      "summary": "At 9 a.m. on Nov. 19, the mood at the NASDAQ stock exchange in Manhattan was giddy—and this was before the champagne came out. Some of the world’s richest people had come to see a six-year-old technology company enter the public markets, at a cork-popping initial value of $1.5 trillion. Among those taking in the scene: former Google boss Eric Schmidt , whose 1% stake of Anthropic would be worth north of $11 billion on paper by the end of the day; entrepreneur Brad Gerstner, the architect of the so-called Trump Acco",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1681ab6fcb0f1097/6b1a9b49caa84479ffa7e7b2/01193-time-main.jpg?branch=production"
     }
   ]
 }
