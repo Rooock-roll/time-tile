@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-11T17:31:01.762456+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-11T17:45:47.979776+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Vox and Spain’s Age of Anger",
+    "The 10 Best Fiction Books of 2026",
     "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
     "The Growing Threat of Measles During Pregnancy",
-    "The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't",
-    "South Korea Impeaches Chief Justice in Unprecedented Move",
-    "Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults"
+    "The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't"
   ],
   "articles": [
+    {
+      "title": "Vox and Spain’s Age of Anger",
+      "summary": "Christmas in Spain is bound to feel different this year. The newly elected parliament of the country will convene on Dec. 23. King Felipe VI is expected to consult party leaders and will likely nominate Alberto Núñez Feijóo for prime minister. Feijóo leads the center-right People’s Party, which won 132 seats in the Nov. 29 election, more than any other party. He could form a government after the Christmas holidays, in January, but he would need support from the far-right Vox party, which increased its seat count fr",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf4ab2dc24029a911/6b1c1ec4c06045a360e9f044/GettyImages-2306975118.jpg?branch=production"
+    },
+    {
+      "title": "The 10 Best Fiction Books of 2026",
+      "summary": "The characters in many of this year’s best novels have been going through it. And really, isn’t that one of the great gifts of reading fiction—to find solace in stories about people who have it worse than we do, or have endured our same woes and made it to the other side? Julie Orringer masterfully probes the sorrow of watching a loved one descend into dementia. T Kira Madden shows how the impacts of childhood sexual abuse can linger into adulthood. Min Jin Lee tunes into the reverberations of a major financial cri",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1252bd08ff033940/6b19d887a6672cfc3231f263/A_Real_Animal_Emeline_Atwood.png?branch=production"
+    },
     {
       "title": "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
       "summary": "The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, including taking too long to make changes to its div",
@@ -24,16 +34,6 @@
       "title": "The Debut Is an Ode to Every Theater Amateur Who Sings and Dances for Love—And Maybe Shouldn't",
       "summary": "Getting involved in community theater is ostensibly an act of generosity. You love singing, dancing, and emoting so much—or helping others do so—that you feel an overwhelming need to bring your joy to the people. Up on that stage, with your shiny eyes and arm-pumping, Fosse-style dance moves, you feel fully alive. You’re making zero dollars, but that’s exactly the point. You’re doing it all for those stalwart, cheerful citizens who’ve bought tickets, who cherish the thrill of supporting local performers who do it a",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb2e45e414debea4b/6b1c0aa599cb53cda75fb1d2/THE_DEBUT_04.jpg?branch=production"
-    },
-    {
-      "title": "South Korea Impeaches Chief Justice in Unprecedented Move",
-      "summary": "South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote centered on Jo’s handling of cases linked to former President Yoon Suk Yeol’s 2024 martial law declaration . The 299-member parliament passed the motion with 169 votes in favor, four against, three abstentions, and four invalid ballots. The remaining 119 lawmakers, who opposed the motion, boycotted the vote. It’s the first time in modern history that Sout",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5cfdf582f48b7409/6b1bcb7a937f40ea018cfe7e/Jo_Hee-de.jpg?branch=production"
-    },
-    {
-      "title": "Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults",
-      "summary": "Following the recent death of a Chinese immigrant after he was allegedly beaten by teenagers on the subway in Brooklyn, President Donald Trump issued an executive order on Thursday seeking to establish a compact with state governors and lawmakers to combat violent crime—including through legislative reform that would allow young offenders to be tried as adults. Trump signed the order on Thursday, before FBI Academy graduates, to whom he described in gruesome detail several incidents of violence, including the fatal",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt468278105b185775/6b1bc074c060450dfbe9ed94/trump-signs-eo.jpg?branch=production"
     }
   ]
 }
