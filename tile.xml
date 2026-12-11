@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74c9fbc6654ca84194bb375a3cb0c8da078e1ded/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c73a63e79214ac3b7de91a54cc3ad4cf3bd89cb/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74c9fbc6654ca84194bb375a3cb0c8da078e1ded/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote c…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c73a63e79214ac3b7de91a54cc3ad4cf3bd89cb/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Following the recent death of a Chinese immigrant after he was allegedly beaten by teenagers on the subway in Brooklyn, President Donald Trump issued an executive o…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74c9fbc6654ca84194bb375a3cb0c8da078e1ded/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote centered on Jo’s handling of cases linked to former President Yoon Suk Yeol’s 2024 martial law declaration . The 299-member parliament passed the motion with 169 votes in favor, four against, three abstentions, and four invalid ballots. The remaining 119 lawmakers, who opposed the motion, boycotted the vo…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c73a63e79214ac3b7de91a54cc3ad4cf3bd89cb/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Following the recent death of a Chinese immigrant after he was allegedly beaten by teenagers on the subway in Brooklyn, President Donald Trump issued an executive order on Thursday seeking to establish a compact with state governors and lawmakers to combat violent crime—including through legislative reform that would allow young offenders to be tried as adults. Trump signed the order on Thursday, before FBI Academy graduates, to whom he described in gruesome detail…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">South Korea Impeaches C…</text>
+      <text hint-style="caption">Trump Signs Executive O…</text>
     </binding>
   </visual>
 </tile>
