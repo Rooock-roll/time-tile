@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@212c5ab24709e847f83c86d3ac1434cee8f0db2a/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4d0f31e22750b28202fedc7f9885e8b3fd80a482/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@212c5ab24709e847f83c86d3ac1434cee8f0db2a/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable an…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4d0f31e22750b28202fedc7f9885e8b3fd80a482/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. Bu…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@212c5ab24709e847f83c86d3ac1434cee8f0db2a/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable and plentiful showers that occur each year. If you want the chance to admire the celestial phenomenon, here’s everything you need to know about how to watch it. Meteors—commonly known as “shooting stars” or “falling stars”—refer to the streaks of light you see in the sky that are a product of space debris …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4d0f31e22750b28202fedc7f9885e8b3fd80a482/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. But humanity—that unique combination of gifts and flaws, experiences and feelings that makes us each at once a discrete person and a relatable member of society—is just the thing that the relentlessly opinionated agglomeration of millions of individuals that we call the public fails to perceive in celebrit…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">One of the Best Meteor …</text>
+      <text hint-style="caption">Apple's Revealing Justi…</text>
     </binding>
   </visual>
 </tile>
