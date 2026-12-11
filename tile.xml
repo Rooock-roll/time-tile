@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4e457b0cf802f05e7b7494e855d9a9ef644bde95/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@827df6bc77218c1981e2205b7fd86a12df2b95df/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4e457b0cf802f05e7b7494e855d9a9ef644bde95/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote c…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@827df6bc77218c1981e2205b7fd86a12df2b95df/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department fra…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4e457b0cf802f05e7b7494e855d9a9ef644bde95/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">South Korea Impeaches Chief Justice in Unprecedented Move</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote centered on Jo’s handling of cases linked to former President Yoon Suk Yeol’s 2024 martial law declaration . The 299-member parliament passed the motion with 169 votes in favor, four against, three abstentions, and four invalid ballots. The remaining 119 lawmakers, who opposed the motion, boycotted the vo…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@827df6bc77218c1981e2205b7fd86a12df2b95df/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department framed as a failure by the organization to separate its political agenda from its role as an independent oversight body. In a Wednesday letter to the ABA informing the organization of the decision, Education Undersecretary Nicholas Kent outlined 26 alleged points of noncompliance with federal regulations, i…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">South Korea Impeaches C…</text>
+      <text hint-style="caption">Trump Administration Re…</text>
     </binding>
   </visual>
 </tile>
