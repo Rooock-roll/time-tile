@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-11T11:15:47.760686+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-11T11:31:01.920716+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "South Korea Impeaches Chief Justice in Unprecedented Move",
+    "Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults",
     "One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It",
     "Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There",
-    "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
-    "The Devastating True Story Behind The Murder of JonBenét Ramsey",
-    "Behind the Scenes of TIME’s 2026 Person of the Year Issue"
+    "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister"
   ],
   "articles": [
+    {
+      "title": "South Korea Impeaches Chief Justice in Unprecedented Move",
+      "summary": "South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that faced fierce objections from opposition lawmakers. Thursday’s vote centered on Jo’s handling of cases linked to former President Yoon Suk Yeol’s 2024 martial law declaration . The 299-member parliament passed the motion with 169 votes in favor, four against, three abstentions, and four invalid ballots. The remaining 119 lawmakers, who opposed the motion, boycotted the vote. It’s the first time in modern history that Sout",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5cfdf582f48b7409/6b1bcb7a937f40ea018cfe7e/Jo_Hee-de.jpg?branch=production"
+    },
+    {
+      "title": "Trump Signs Executive Order Calling for Minors Charged With Violent Crimes to Be Tried as Adults",
+      "summary": "Following the recent death of a Chinese immigrant after he was allegedly beaten by teenagers on the subway in Brooklyn, President Donald Trump issued an executive order on Thursday seeking to establish a compact with state governors and lawmakers to combat violent crime—including through legislative reform that would allow young offenders to be tried as adults. Trump signed the order on Thursday, before FBI Academy graduates, to whom he described in gruesome detail several incidents of violence, including the fatal",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt468278105b185775/6b1bc074c060450dfbe9ed94/trump-signs-eo.jpg?branch=production"
+    },
     {
       "title": "One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It",
       "summary": "One of the best meteor showers of the year is underway, and the optimal time to see it is fast approaching. The Geminid meteor shower is one of the most reliable and plentiful showers that occur each year. If you want the chance to admire the celestial phenomenon, here’s everything you need to know about how to watch it. Meteors—commonly known as “shooting stars” or “falling stars”—refer to the streaks of light you see in the sky that are a product of space debris entering the Earth’s atmosphere. You could see “sho",
@@ -24,16 +34,6 @@
       "title": "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
       "summary": "Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalition government including parties from across the co",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt151db1dcb4ced7b8/6b1b1220d0ef43c0504edb40/netanyahu-eisenkot-israel-prime-minister.jpg?branch=production"
-    },
-    {
-      "title": "The Devastating True Story Behind The Murder of JonBenét Ramsey",
-      "summary": "On Dec. 26, 1996, 6-year-old JonBenét Ramsey was reported missing from her family's home in Boulder, Colo. Her mother, Patsy Ramsey, had discovered a handwritten ransom note demanding $118,000 for the safe return of her daughter. Hours later, JonBenét's body was found in the basement of the house. Nearly 30 years later, her murder remains unsolved, and questions persist around the evidence, the handling of the case, and the intense media scrutiny that engulfed the family. Netflix's new limited series The Murder of ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7108fd57d8f39993/6b103007bdb22b5abccbbb8d/JBR_106_db_1212_0192r.jpg?branch=production"
-    },
-    {
-      "title": "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
-      "summary": "The first time I spoke to Anthropic CEO Dario Amodei was on the day of Donald Trump ’s second Inauguration. While many of the top tech leaders had gathered in Washington to toast the new Administration, Amodei was thousands of miles away, in Davos, Switzerland, trying to get people at the World Economic Forum excited about artificial intelligence . He’d gained a reputation as a bit of a downer—but, three months earlier, he had published an essay , “Machines of Loving Grace,” extolling the potential for what he call",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5e645e381e25360c/6b1a9e9503bc098cd8ff411b/263011_Time_0705.jpg?branch=production"
     }
   ]
 }
