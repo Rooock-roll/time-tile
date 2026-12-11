@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-11T02:30:59.102986+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-11T02:45:48.196108+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There",
     "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
     "The Devastating True Story Behind The Murder of JonBenét Ramsey",
     "Behind the Scenes of TIME’s 2026 Person of the Year Issue",
-    "Why Dario Amodei Is TIME’s 2026 Person of the Year",
-    "Dario Amodei Is TIME’s 2026 Person of the Year"
+    "Why Dario Amodei Is TIME’s 2026 Person of the Year"
   ],
   "articles": [
+    {
+      "title": "Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There",
+      "summary": "Justin Timberlake is a human being. This fundamental fact of his existence should not need underlining as the premise of a four-part Apple TV documentary series. But humanity—that unique combination of gifts and flaws, experiences and feelings that makes us each at once a discrete person and a relatable member of society—is just the thing that the relentlessly opinionated agglomeration of millions of individuals that we call the public fails to perceive in celebrities. The longer someone is famous, and, ironically,",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltea4735d814b1e518/6b1aca02effca3ddd4856866/Timberlake_101_F00164F_f.jpg?branch=production"
+    },
     {
       "title": "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
       "summary": "Gadi Eisenkot has been sworn in as Israel’s new Prime Minister, unseating long-time leader Benjamin Netanyahu in a shift that could reshape Israel’s policy toward Palestinians and the broader region. Read more: The Former General Who Could End the Netanyahu Era Eisenkot, a retired general and former head of the Israel Defense Forces (IDF), narrowly won a pivotal confidence vote in Israel’s parliament, the Knesset, 58-50 on Thursday after he formed a minority coalition government including parties from across the co",
@@ -29,11 +34,6 @@
       "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
       "summary": "At 9 a.m. on Nov. 19, the mood at the NASDAQ stock exchange in Manhattan was giddy—and this was before the champagne came out. Some of the world’s richest people had come to see a six-year-old technology company enter the public markets, at a cork-popping initial value of $1.5 trillion. Among those taking in the scene: former Google boss Eric Schmidt , whose 1% stake of Anthropic would be worth north of $11 billion on paper by the end of the day; entrepreneur Brad Gerstner, the architect of the so-called Trump Acco",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1681ab6fcb0f1097/6b1a9b49caa84479ffa7e7b2/01193-time-main.jpg?branch=production"
-    },
-    {
-      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
-      "summary": "The Rosewood hotel on Sand Hill Road is one of Silicon Valley’s classic haunts, a $1,000-per-night oasis where venture capitalists gather to cut deals and conjure the future. In the summer of 2015, it was the setting for one such meeting, a gathering of a dozen or so technology entrepreneurs, engineers, and researchers whose friendships and resentments would come to alter the course of the world. Sam Altman was the organizer; Elon Musk was the guest of honor and would-be patron. Huddled for dinner in a private room",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt22d695e45dfd1c14/6b1a9b48d441125116df529e/p-0-y-20-26.jpg?branch=production"
     }
   ]
 }
