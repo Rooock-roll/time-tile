@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f209bf7ae14a2b9cd69368a71ae24ab6f10babb5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ad7fd3c2d12e6c22cf3522c7a8c321bfe3f425c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The History Behind Netflix's K-Drama Tantara</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f209bf7ae14a2b9cd69368a71ae24ab6f10babb5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ad7fd3c2d12e6c22cf3522c7a8c321bfe3f425c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The History Behind Netflix's K-Drama Tantara</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Tantara is one of the major Korean dramas events of 2026. Starring The Glory’ s Song Hye-kyo and Squid Game’ s Goo Yong as childhood friends who try to make it in t…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f209bf7ae14a2b9cd69368a71ae24ab6f10babb5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ad7fd3c2d12e6c22cf3522c7a8c321bfe3f425c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The History Behind Netflix's K-Drama Tantara</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Tantara is one of the major Korean dramas events of 2026. Starring The Glory’ s Song Hye-kyo and Squid Game’ s Goo Yong as childhood friends who try to make it in the cutthroat music industry, the Netflix series takes place across three decades in a rapidly industrializing South Korea. With a 22-episode story written by Our Blues ’ scriptwriter Noh Hee-kyung and directed by Cheese in the Trap’ s Lee Yoon-jung, the series took roughly a year to film. “In the past, 2…</text>
     </binding>
