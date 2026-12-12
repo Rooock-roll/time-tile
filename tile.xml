@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4cc7e3a3f69e8fa47c69e39f5b7bdb8c900564c1/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Youth Mental Health Belongs in Climate Action</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1daf9b4a7cc525ae59879a7980c484f34235d8a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4cc7e3a3f69e8fa47c69e39f5b7bdb8c900564c1/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Youth Mental Health Belongs in Climate Action</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1daf9b4a7cc525ae59879a7980c484f34235d8a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcom…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4cc7e3a3f69e8fa47c69e39f5b7bdb8c900564c1/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Youth Mental Health Belongs in Climate Action</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if there was a wildfire, that school recess would change, sports would be cancelled, and that’s just how life went. After extreme weather events—like the 2014 “Pineapple Express” atmospheric river that flooded the Bay Area, and San Francisco’s “ Orange Skies Day ” in 2020, when a thick mixture of wildfire smok…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1daf9b4a7cc525ae59879a7980c484f34235d8a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Problem With Toxic Resilience</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees rep…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Youth Mental Health Bel…</text>
+      <text hint-style="caption">The Problem With Toxic …</text>
     </binding>
   </visual>
 </tile>
