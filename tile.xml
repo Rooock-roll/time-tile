@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@84bde0aa74a55f3c9cae89ff09844e73443ce685/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@84bde0aa74a55f3c9cae89ff09844e73443ce685/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower ,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcom…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@84bde0aa74a55f3c9cae89ff09844e73443ce685/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people. Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Problem With Toxic Resilience</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees rep…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Red Sea Rising: The Hou…</text>
+      <text hint-style="caption">The Problem With Toxic …</text>
     </binding>
   </visual>
 </tile>
