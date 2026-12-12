@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61264623acb1abd7ecd09c213c85ae2c20217f05/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61264623acb1abd7ecd09c213c85ae2c20217f05/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Problem With Toxic Resilience</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcom…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2766e141a9a9e6e0413ebd1bff79b66a742aaf35/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61264623acb1abd7ecd09c213c85ae2c20217f05/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Problem With Toxic Resilience</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees rep…</text>
     </binding>
