@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-12T13:15:47.394934+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-12T13:31:02.131396+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
     "The Problem With Toxic Resilience",
     "The History Behind Netflix's K-Drama Tantara",
     "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
-    "El Niño is Giving Companies a Preview of a 2°C World",
-    "Youth Mental Health Belongs in Climate Action"
+    "El Niño is Giving Companies a Preview of a 2°C World"
   ],
   "articles": [
+    {
+      "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
+      "summary": "Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people. Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack, the Houthis had struck a tower housing the offices",
+      "image": ""
+    },
     {
       "title": "The Problem With Toxic Resilience",
       "summary": "You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees report feeling stressed about the state of the world. ",
@@ -29,11 +34,6 @@
       "title": "El Niño is Giving Companies a Preview of a 2°C World",
       "summary": "For the first time ever, the monthly global average temperature was more than 2°C above preindustrial levels in November. The news, released by the European Union’s climate monitoring agency this week, represents a grim marker. For decades, 2°C was seen as the threshold for when we would start experiencing the worst effects of climate change —though later research suggested that many of those effects might come much earlier. The temperature anomaly is driven by the combination of long-term global warming and the El",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3949de9d8159ef10/6b1c559780bddb682c938567/El_Nino_california_flooding.jpg?branch=production"
-    },
-    {
-      "title": "Youth Mental Health Belongs in Climate Action",
-      "summary": "Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if there was a wildfire, that school recess would change, sports would be cancelled, and that’s just how life went. After extreme weather events—like the 2014 “Pineapple Express” atmospheric river that flooded the Bay Area, and San Francisco’s “ Orange Skies Day ” in 2020, when a thick mixture of wildfire smoke and fog filled the air—we would address any physi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc7df9e5d4e0347e0/6b1c43f0caa8445fcba7f10b/2020-wildfires.jpg?branch=production"
     }
   ]
 }
