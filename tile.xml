@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@24a2ebd51a22254e278dd7aebc30522c74f52973/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819ecf231baef76cd974a0a73c409ec7c8fd261d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">El Niño is Giving Companies a Preview of a 2°C World</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@24a2ebd51a22254e278dd7aebc30522c74f52973/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819ecf231baef76cd974a0a73c409ec7c8fd261d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">El Niño is Giving Companies a Preview of a 2°C World</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the first time ever, the monthly global average temperature was more than 2°C above preindustrial levels in November. The news, released by the European Union’s…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@24a2ebd51a22254e278dd7aebc30522c74f52973/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@819ecf231baef76cd974a0a73c409ec7c8fd261d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">El Niño is Giving Companies a Preview of a 2°C World</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the first time ever, the monthly global average temperature was more than 2°C above preindustrial levels in November. The news, released by the European Union’s climate monitoring agency this week, represents a grim marker. For decades, 2°C was seen as the threshold for when we would start experiencing the worst effects of climate change —though later research suggested that many of those effects might come much earlier. The temperature anomaly is driven by the…</text>
     </binding>
