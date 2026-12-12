@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-12T21:01:10.232837+00:00",
+  "updated": "2026-12-12T21:15:38.714004+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
     "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
     "The Problem With Toxic Resilience",
     "The History Behind Netflix's K-Drama Tantara",
-    "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
-    "El Niño is Giving Companies a Preview of a 2°C World"
+    "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S."
   ],
   "articles": [
+    {
+      "title": "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
+      "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday after cybersecurity incidents that he said were driven by artificial intelligence (AI) affected government systems across at least 17 states last week. The attacks impacted state-level benefits and payment portals, while a potential cybersecurity incident disrupted health insurance marketplaces. The incidents prompted officials to take several systems offline to protect them, leaving some people unable to apply for benefits or access other services. About",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf397ecb7efee8e81/6b1db316caa8449a97a7f726/GettyImages-2288380589.jpg?branch=production"
+    },
     {
       "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
       "summary": "Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people. Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack, the Houthis had struck a tower housing the offices",
@@ -29,11 +34,6 @@
       "title": "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
       "summary": "Canada unveiled a new foreign policy strategy this week, its first in over 20 years, outlining its aims to protect Canadian sovereignty and curb reliance on the U.S. at a time when tensions remain high amid an ongoing trade war . The “North Star” plan unveiled Wednesday has two core goals of “building strategic autonomy and bolstering national resilience,” according to Canadian Foreign Affairs Minister Anita Anand. In a press conference on the new policy, Anand said “global economic integration” is being “weaponize",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte467e43654d49802/6b1c14799ae749014380dd4b/Canada_U.S.jpg?branch=production"
-    },
-    {
-      "title": "El Niño is Giving Companies a Preview of a 2°C World",
-      "summary": "For the first time ever, the monthly global average temperature was more than 2°C above preindustrial levels in November. The news, released by the European Union’s climate monitoring agency this week, represents a grim marker. For decades, 2°C was seen as the threshold for when we would start experiencing the worst effects of climate change —though later research suggested that many of those effects might come much earlier. The temperature anomaly is driven by the combination of long-term global warming and the El",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3949de9d8159ef10/6b1c559780bddb682c938567/El_Nino_california_flooding.jpg?branch=production"
     }
   ]
 }
