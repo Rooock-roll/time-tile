@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-12T11:30:57.502458+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-12T11:45:39.392519+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Problem With Toxic Resilience",
     "The History Behind Netflix's K-Drama Tantara",
     "How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.",
     "El Niño is Giving Companies a Preview of a 2°C World",
-    "Youth Mental Health Belongs in Climate Action",
-    "You Can See Elon Musk's AI Data Center Pollution From Space"
+    "Youth Mental Health Belongs in Climate Action"
   ],
   "articles": [
+    {
+      "title": "The Problem With Toxic Resilience",
+      "summary": "You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees report feeling stressed about the state of the world. ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltca700d64f122e2ec/6b1b10cb937f400e028cfb84/hustle-culture-toxic-resilience.jpg?branch=production"
+    },
     {
       "title": "The History Behind Netflix's K-Drama Tantara",
       "summary": "Tantara is one of the major Korean dramas events of 2026. Starring The Glory’ s Song Hye-kyo and Squid Game’ s Goo Yong as childhood friends who try to make it in the cutthroat music industry, the Netflix series takes place across three decades in a rapidly industrializing South Korea. With a 22-episode story written by Our Blues ’ scriptwriter Noh Hee-kyung and directed by Cheese in the Trap’ s Lee Yoon-jung, the series took roughly a year to film. “In the past, 20 or 24-episode dramas were the norm, and since I c",
@@ -29,11 +34,6 @@
       "title": "Youth Mental Health Belongs in Climate Action",
       "summary": "Growing up in San Francisco, I was used to occasional wildfires that would fill the air with heavy smoke and rainy days that would cancel school. I knew that if there was a wildfire, that school recess would change, sports would be cancelled, and that’s just how life went. After extreme weather events—like the 2014 “Pineapple Express” atmospheric river that flooded the Bay Area, and San Francisco’s “ Orange Skies Day ” in 2020, when a thick mixture of wildfire smoke and fog filled the air—we would address any physi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc7df9e5d4e0347e0/6b1c43f0caa8445fcba7f10b/2020-wildfires.jpg?branch=production"
-    },
-    {
-      "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
-      "summary": "Earth orbit has always afforded astronauts and satellites a dramatic view of the continents, islands, and oceans below. Now, according to a new study in the Proceedings of the National Academy of Sciences , it may be possible to see something else from space: data centers, or at least their polluting footprint. The study focused its attention on the nation’s largest AI data center, the SpaceXSI Colossus 2 located in Memphis, Tenn. The data center’s giant power plant, the scientists found, is a significant source of",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc3f19e6419635781/6b1c356217eec3b4a9113388/colossus2-spacexai-pollution-study-data-center.jpg?branch=production"
     }
   ]
 }
