@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-13T11:15:45.097252+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-13T11:30:56.755937+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The False Promise of Period Tracking Apps for Women Athletes",
     "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
     "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
     "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
-    "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
-    "The Problem With Toxic Resilience"
+    "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping"
   ],
   "articles": [
+    {
+      "title": "The False Promise of Period Tracking Apps for Women Athletes",
+      "summary": "Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help athletes optimize performance are often designed with men in mind. But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field? Promoters of this technology suggest that women’s bodies are drasticall",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0114e0afe8fa5bfd/6b1c727e99cb53a9715fb4b0/period-tracking-apps-women-athletes.jpg?branch=production"
+    },
     {
       "title": "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
       "summary": "Hundreds gathered Saturday at the Jio World Convention Centre in Mumbai to celebrate the honorees of TIME100 Next India 2026 , the first regional breakout of TIME100 Next . The event celebrated Indian changemakers shaping the future of science, technology, outer space, and the arts. “In 2011, my husband, Mukesh [Ambani], was one of the TIME100 global honorees. I sat in the audience as a proud wife, and a proud Indian,” recalled Nita Ambani, the founder and chairperson of Reliance Foundation, a sponsor of the event.",
@@ -29,11 +34,6 @@
       "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
       "summary": "Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people. Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack, the Houthis had struck a tower housing the offices",
       "image": ""
-    },
-    {
-      "title": "The Problem With Toxic Resilience",
-      "summary": "You are living through a new normal. Humans in the past, when faced with a challenging period, would rely on their biological ability to adapt, recover, and overcome. This is known as resilience. It works well when there’s a temporary challenge that you rise to meet, and then eventually return to a baseline of regular day-to-day functioning. However, according to a poll released earlier this year by the National Alliance on Mental Illness, seven in 10 employees report feeling stressed about the state of the world. ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltca700d64f122e2ec/6b1b10cb937f400e028cfb84/hustle-culture-toxic-resilience.jpg?branch=production"
     }
   ]
 }
