@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-13T22:30:58.796733+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-13T22:45:39.907326+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
     "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
     "The False Promise of Period Tracking Apps for Women Athletes",
     "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
-    "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
-    "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems"
+    "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown"
   ],
   "articles": [
+    {
+      "title": "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
+      "summary": "Vice President JD Vance emphasized the need for companies to share their success with American workers in his remarks to CEOs at a Business Roundtable gathering Dec. 12 in Doral, Florida. The gathering came ahead of the Group of 20 (G20) summit, an annual meeting of leaders from the world’s major economies that begins Monday at Trump National Doral Miami. Vance, who is widely seen as a top Republican contender for the 2028 presidential election, urged business leaders to offer workers better wages and a stake in th",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd487dd5a6240fe46/6b1ed2f2aa4696475ca15288/GettyImages-2309045932.jpg?branch=production"
+    },
     {
       "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
       "summary": "Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Administration must restore operations at East Potomac Golf Links . U.S. District Judge Ana Reyes issued a preliminary injunction that both extended an existing block on the renovations and ordered the government to maintain the property so that parkgoers could continue using it while the legal challenge proceeds. Although the park and golf course have remained",
@@ -23,17 +28,12 @@
     {
       "title": "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
       "summary": "Hundreds gathered Saturday at the Jio World Convention Centre in Mumbai to celebrate the honorees of TIME100 Next India 2026 , the first regional breakout of TIME100 Next . The event celebrated Indian changemakers shaping the future of science, technology, outer space, and the arts. “In 2011, my husband, Mukesh [Ambani], was one of the TIME100 global honorees. I sat in the audience as a proud wife, and a proud Indian,” recalled Nita Ambani, the founder and chairperson of Reliance Foundation, a sponsor of the event.",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9fb1216c43e16cb2/6b1e1117937f40a3fc8d0939/DSC02654.jpg?branch=production"
+      "image": "https://cdn.jwplayer.com/manifests/kn9Wn3a2.m3u8"
     },
     {
       "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
       "summary": "President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Speaker Mike Johnson , a Republican, in the final weeks of his tenure. Johnson had pushed for a narrower funding bill, while Senate Republicans had sought a broader package that included other year-end priorities. The legislation, pushed by the House of Representatives, will fund most federal agencies through March 19, 2027, at which point Congress will need",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt359a5edceff4e35b/6b1db92944f4dea0fc219792/GettyImages-2308980040.jpg?branch=production"
-    },
-    {
-      "title": "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
-      "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday after cybersecurity incidents that he said were driven by artificial intelligence (AI) affected government systems across at least 17 states last week. The attacks impacted state-level benefits and payment portals, while a potential cybersecurity incident disrupted health insurance marketplaces. The incidents prompted officials to take several systems offline to protect them, leaving some people unable to apply for benefits or access other services. About",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf397ecb7efee8e81/6b1db316caa8449a97a7f726/GettyImages-2288380589.jpg?branch=production"
     }
   ]
 }
