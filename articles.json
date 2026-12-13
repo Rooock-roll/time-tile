@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-13T18:45:46.522726+00:00",
+  "updated": "2026-12-13T19:01:12.304606+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
     "The False Promise of Period Tracking Apps for Women Athletes",
     "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
     "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
-    "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
-    "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping"
+    "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems"
   ],
   "articles": [
+    {
+      "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
+      "summary": "Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Administration must restore operations at East Potomac Golf Links . U.S. District Judge Ana Reyes issued a preliminary injunction that both extended an existing block on the renovations and ordered the government to maintain the property so that parkgoers could continue using it while the legal challenge proceeds. Although the park and golf course have remained",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9940018b62bb7958/6b1ec6f2f7911f2f10f8cf4b/GettyImages-2307161757.jpg?branch=production"
+    },
     {
       "title": "The False Promise of Period Tracking Apps for Women Athletes",
       "summary": "Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help athletes optimize performance are often designed with men in mind. But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field? Promoters of this technology suggest that women’s bodies are drasticall",
@@ -29,11 +34,6 @@
       "title": "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
       "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday after cybersecurity incidents that he said were driven by artificial intelligence (AI) affected government systems across at least 17 states last week. The attacks impacted state-level benefits and payment portals, while a potential cybersecurity incident disrupted health insurance marketplaces. The incidents prompted officials to take several systems offline to protect them, leaving some people unable to apply for benefits or access other services. About",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf397ecb7efee8e81/6b1db316caa8449a97a7f726/GettyImages-2288380589.jpg?branch=production"
-    },
-    {
-      "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
-      "summary": "Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people. Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack, the Houthis had struck a tower housing the offices",
-      "image": ""
     }
   ]
 }
