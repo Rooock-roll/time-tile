@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4b027313ed8c4ccb20c1738b0a9880f119a14f52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7255dd34882f369a505d43d4709de9c290ed1ca8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4b027313ed8c4ccb20c1738b0a9880f119a14f52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7255dd34882f369a505d43d4709de9c290ed1ca8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Maryland Gov. Wes Moore declared a state of emergency Friday after cybersecurity incidents that he said were driven by artificial intelligence (AI) affected governm…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4b027313ed8c4ccb20c1738b0a9880f119a14f52/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7255dd34882f369a505d43d4709de9c290ed1ca8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Maryland Gov. Wes Moore declared a state of emergency Friday after cybersecurity incidents that he said were driven by artificial intelligence (AI) affected government systems across at least 17 states last week. The attacks impacted state-level benefits and payment portals, while a potential cybersecurity incident disrupted health insurance marketplaces. The incidents prompted officials to take several systems offline to protect them, leaving some people unable to…</text>
     </binding>
