@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0ad67f2fa44f2cc7d2ec80e22252b8d96dcad84/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@08ed24b57a5993333fec5e09ee0206d596aa596c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0ad67f2fa44f2cc7d2ec80e22252b8d96dcad84/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Hundreds gathered Saturday at the Jio World Convention Centre in Mumbai to celebrate the honorees of TIME100 Next India 2026 , the first regional breakout of TIME10…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@08ed24b57a5993333fec5e09ee0206d596aa596c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Spea…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0ad67f2fa44f2cc7d2ec80e22252b8d96dcad84/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Hundreds gathered Saturday at the Jio World Convention Centre in Mumbai to celebrate the honorees of TIME100 Next India 2026 , the first regional breakout of TIME100 Next . The event celebrated Indian changemakers shaping the future of science, technology, outer space, and the arts. “In 2011, my husband, Mukesh [Ambani], was one of the TIME100 global honorees. I sat in the audience as a proud wife, and a proud Indian,” recalled Nita Ambani, the founder and chairper…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@08ed24b57a5993333fec5e09ee0206d596aa596c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Speaker Mike Johnson , a Republican, in the final weeks of his tenure. Johnson had pushed for a narrower funding bill, while Senate Republicans had sought a broader package that included other year-end priorities. The legislation, pushed by the House of Representatives, will fund most federal agencies throug…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">TIME100 Next India Hono…</text>
+      <text hint-style="caption">Trump Signs Stopgap Fun…</text>
     </binding>
   </visual>
 </tile>
