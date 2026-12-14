@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b8ea29db0550340c88c14fa564e0ac17cda2c504/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d286d90e4ebec024f817bb03043aaa5e68ba6d0a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b8ea29db0550340c88c14fa564e0ac17cda2c504/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Russian President Vladimir Putin on Monday told world leaders at the G20 summit that Europe was suffering on account of isolating itself from, and imposing sanction…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d286d90e4ebec024f817bb03043aaa5e68ba6d0a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and som…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b8ea29db0550340c88c14fa564e0ac17cda2c504/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Russian President Vladimir Putin on Monday told world leaders at the G20 summit that Europe was suffering on account of isolating itself from, and imposing sanctions against, Russia. “A case in point is Russia’s relationship with the E.U., severing ties with Russia, endless sanctions against our country , in particular in energy,” Putin said, dialing into the Miami gathering via a video link. “All of that has burdened Europe with deindustrialization, higher levels …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d286d90e4ebec024f817bb03043aaa5e68ba6d0a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and sometimes nausea. Some start feeling better for a few days and then decline again into the same swirl of misery. With self-testing more available this season than ever before, they're often seeing negative tests for the most common causes of illness this season—flu, COVID, and RSV. So what’s going around no…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Putin Criticizes Sancti…</text>
+      <text hint-style="caption">What Is the 'Mystery Vi…</text>
     </binding>
   </visual>
 </tile>
