@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fa5838e44642feb8bbb58c7281cc6034f0a7cec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2d66ce540f162ec7bfcded1d5bedb767865b6ed/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fa5838e44642feb8bbb58c7281cc6034f0a7cec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2d66ce540f162ec7bfcded1d5bedb767865b6ed/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Adminis…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8fa5838e44642feb8bbb58c7281cc6034f0a7cec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c2d66ce540f162ec7bfcded1d5bedb767865b6ed/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Administration must restore operations at East Potomac Golf Links . U.S. District Judge Ana Reyes issued a preliminary injunction that both extended an existing block on the renovations and ordered the government to maintain the property so that parkgoers could continue using it while the legal challenge procee…</text>
     </binding>
