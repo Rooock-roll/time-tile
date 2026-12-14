@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-14T12:31:03.652927+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-14T12:45:41.782110+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return",
     "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
     "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
     "The False Promise of Period Tracking Apps for Women Athletes",
-    "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
-    "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown"
+    "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai"
   ],
   "articles": [
+    {
+      "title": "Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return",
+      "summary": "Israel’s new Prime Minister Gadi Eisenkot has moved to reverse or scrutinize many of Benjamin Netanyahu’s most controversial policies, even as the country’s far right staged a violent protest calling for his predecessor’s return. Thousands of Netanyahu’s supporters gathered at Kaplan Street in Tel Aviv on Saturday overnight into Sunday, yelling racist slogans, attacking Arab citizens, and blocking a highway. Police said they arrested 32 protesters “following violent disturbances, stone-throwing and attacks on polic",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt38ba2a77bc9d96cc/6b1fca8a810524eda95ae0b1/israel_protest.jpg?branch=production"
+    },
     {
       "title": "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
       "summary": "Vice President JD Vance emphasized the need for companies to share their success with American workers in his remarks to CEOs at a Business Roundtable gathering Dec. 12 in Doral, Florida. The gathering came ahead of the Group of 20 (G20) summit, an annual meeting of leaders from the world’s major economies that begins Monday at Trump National Doral Miami. Vance, who is widely seen as a top Republican contender for the 2028 presidential election, urged business leaders to offer workers better wages and a stake in th",
@@ -29,11 +34,6 @@
       "title": "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
       "summary": "Hundreds gathered Saturday at the Jio World Convention Centre in Mumbai to celebrate the honorees of TIME100 Next India 2026 , the first regional breakout of TIME100 Next . The event celebrated Indian changemakers shaping the future of science, technology, outer space, and the arts. “In 2011, my husband, Mukesh [Ambani], was one of the TIME100 global honorees. I sat in the audience as a proud wife, and a proud Indian,” recalled Nita Ambani, the founder and chairperson of Reliance Foundation, a sponsor of the event.",
       "image": "https://cdn.jwplayer.com/manifests/kn9Wn3a2.m3u8"
-    },
-    {
-      "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
-      "summary": "President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Speaker Mike Johnson , a Republican, in the final weeks of his tenure. Johnson had pushed for a narrower funding bill, while Senate Republicans had sought a broader package that included other year-end priorities. The legislation, pushed by the House of Representatives, will fund most federal agencies through March 19, 2027, at which point Congress will need",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt359a5edceff4e35b/6b1db92944f4dea0fc219792/GettyImages-2308980040.jpg?branch=production"
     }
   ]
 }
