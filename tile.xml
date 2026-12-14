@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7de0b8d925ef6f867ed484601fc46136c91543ce/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a43a14d85cf0014d4664893378491db9f239bda7/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7de0b8d925ef6f867ed484601fc46136c91543ce/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump said he expects world leaders to be &quot;respectful&quot; during Russian President Vladimir Putin 's planned virtual appearance at the G20 summit in M…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a43a14d85cf0014d4664893378491db9f239bda7/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Israel’s new Prime Minister Gadi Eisenkot has moved to reverse or scrutinize many of Benjamin Netanyahu’s most controversial policies, even as the country’s far rig…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7de0b8d925ef6f867ed484601fc46136c91543ce/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump said he expects world leaders to be &quot;respectful&quot; during Russian President Vladimir Putin 's planned virtual appearance at the G20 summit in Miami. “I’m sure they’ll be respectful. I would think they’d be respectful,” Trump told reporters after arriving in Florida late Sunday. Trump gave the response when asked about British Prime Minister Andy Burnham’s plans to confront Putin during his virtual dial-in to the annual gathering of world leader…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a43a14d85cf0014d4664893378491db9f239bda7/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Israel’s new Prime Minister Gadi Eisenkot has moved to reverse or scrutinize many of Benjamin Netanyahu’s most controversial policies, even as the country’s far right staged a violent protest calling for his predecessor’s return. Thousands of Netanyahu’s supporters gathered at Kaplan Street in Tel Aviv on Saturday overnight into Sunday, yelling racist slogans, attacking Arab citizens, and blocking a highway. Police said they arrested 32 protesters “following violen…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Expects World Lea…</text>
+      <text hint-style="caption">Eisenkot Makes First Mo…</text>
     </binding>
   </visual>
 </tile>
