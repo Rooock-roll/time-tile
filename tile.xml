@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@118c51a58c56e2d7b95f0f9e7189858649fd1348/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44dd31f097063c77c476e86aa278f281b2729a5d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@118c51a58c56e2d7b95f0f9e7189858649fd1348/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Spea…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44dd31f097063c77c476e86aa278f281b2729a5d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Vice President JD Vance emphasized the need for companies to share their success with American workers in his remarks to CEOs at a Business Roundtable gathering Dec…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@118c51a58c56e2d7b95f0f9e7189858649fd1348/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Speaker Mike Johnson , a Republican, in the final weeks of his tenure. Johnson had pushed for a narrower funding bill, while Senate Republicans had sought a broader package that included other year-end priorities. The legislation, pushed by the House of Representatives, will fund most federal agencies throug…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@44dd31f097063c77c476e86aa278f281b2729a5d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Vice President JD Vance emphasized the need for companies to share their success with American workers in his remarks to CEOs at a Business Roundtable gathering Dec. 12 in Doral, Florida. The gathering came ahead of the Group of 20 (G20) summit, an annual meeting of leaders from the world’s major economies that begins Monday at Trump National Doral Miami. Vance, who is widely seen as a top Republican contender for the 2028 presidential election, urged business lead…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Signs Stopgap Fun…</text>
+      <text hint-style="caption">JD Vance Has a Warning …</text>
     </binding>
   </visual>
 </tile>
