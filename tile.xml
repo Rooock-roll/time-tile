@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceaafd3a038b7cf799d7ec729ab938d8097a2561/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@650b343456fa4292975f498bb108478a678e499b/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceaafd3a038b7cf799d7ec729ab938d8097a2561/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Adminis…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@650b343456fa4292975f498bb108478a678e499b/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ceaafd3a038b7cf799d7ec729ab938d8097a2561/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Administration must restore operations at East Potomac Golf Links . U.S. District Judge Ana Reyes issued a preliminary injunction that both extended an existing block on the renovations and ordered the government to maintain the property so that parkgoers could continue using it while the legal challenge procee…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@650b343456fa4292975f498bb108478a678e499b/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help athletes optimize performance are often designed with men in mind. But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field? Promoters of this te…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Judge Blocks Trump’s Pl…</text>
+      <text hint-style="caption">The False Promise of Pe…</text>
     </binding>
   </visual>
 </tile>
