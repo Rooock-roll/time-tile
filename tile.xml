@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f834741e079d6be78ce37da7bf62c0c92cd665a5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1b3586ae59407a149848425c4009b79e8426f5ad/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f834741e079d6be78ce37da7bf62c0c92cd665a5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Adminis…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1b3586ae59407a149848425c4009b79e8426f5ad/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump said he expects world leaders to be &quot;respectful&quot; during Russian President Vladimir Putin 's planned virtual appearance at the G20 summit in M…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f834741e079d6be78ce37da7bf62c0c92cd665a5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Adding another setback to President Donald Trump’s plans to transform a public golf course in Washington, D.C., a federal judge ruled Dec. 12 that the Trump Administration must restore operations at East Potomac Golf Links . U.S. District Judge Ana Reyes issued a preliminary injunction that both extended an existing block on the renovations and ordered the government to maintain the property so that parkgoers could continue using it while the legal challenge procee…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1b3586ae59407a149848425c4009b79e8426f5ad/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Expects World Leaders to Be 'Respectful' During Putin’s Virtual G20 Appearance</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump said he expects world leaders to be &quot;respectful&quot; during Russian President Vladimir Putin 's planned virtual appearance at the G20 summit in Miami. “I’m sure they’ll be respectful. I would think they’d be respectful,” Trump told reporters after arriving in Florida late Sunday. Trump gave the response when asked about British Prime Minister Andy Burnham’s plans to confront Putin during his virtual dial-in to the annual gathering of world leader…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Judge Blocks Trump’s Pl…</text>
+      <text hint-style="caption">Trump Expects World Lea…</text>
     </binding>
   </visual>
 </tile>
