@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e48c45229fb7ad592273da2a450682e6d636f73/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3a6ef9803f7a97d800d5a702d86e5f4c9064ef6b/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e48c45229fb7ad592273da2a450682e6d636f73/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3a6ef9803f7a97d800d5a702d86e5f4c9064ef6b/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Israel’s new Prime Minister Gadi Eisenkot has moved to reverse or scrutinize many of Benjamin Netanyahu’s most controversial policies, even as the country’s far rig…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8e48c45229fb7ad592273da2a450682e6d636f73/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3a6ef9803f7a97d800d5a702d86e5f4c9064ef6b/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Eisenkot Makes First Moves as Israel PM Amid Violent Protests Calling for Netanyahu’s Return</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Israel’s new Prime Minister Gadi Eisenkot has moved to reverse or scrutinize many of Benjamin Netanyahu’s most controversial policies, even as the country’s far right staged a violent protest calling for his predecessor’s return. Thousands of Netanyahu’s supporters gathered at Kaplan Street in Tel Aviv on Saturday overnight into Sunday, yelling racist slogans, attacking Arab citizens, and blocking a highway. Police said they arrested 32 protesters “following violen…</text>
     </binding>
