@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@62595a3cdacc6989f5e153d057e3d78ba65696ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31d013ca70479e817f295bf362722bd272f3c2d5/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@62595a3cdacc6989f5e153d057e3d78ba65696ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31d013ca70479e817f295bf362722bd272f3c2d5/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Spea…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@62595a3cdacc6989f5e153d057e3d78ba65696ea/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31d013ca70479e817f295bf362722bd272f3c2d5/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Signs Stopgap Funding Bill to Prevent Government Shutdown</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump signed a three-month stopgap spending bill on Saturday to avert a government shutdown over the holidays, handing a win to outgoing House Speaker Mike Johnson , a Republican, in the final weeks of his tenure. Johnson had pushed for a narrower funding bill, while Senate Republicans had sought a broader package that included other year-end priorities. The legislation, pushed by the House of Representatives, will fund most federal agencies throug…</text>
     </binding>
