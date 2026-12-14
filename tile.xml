@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a8b9f8134de3c36486c7a36ec09b078282088c2d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80a13a7fbec26861ad509af3b94ba987c595b1cd/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a8b9f8134de3c36486c7a36ec09b078282088c2d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80a13a7fbec26861ad509af3b94ba987c595b1cd/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a8b9f8134de3c36486c7a36ec09b078282088c2d/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80a13a7fbec26861ad509af3b94ba987c595b1cd/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The False Promise of Period Tracking Apps for Women Athletes</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help athletes optimize performance are often designed with men in mind. But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field? Promoters of this te…</text>
     </binding>
