@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3be72e3f4aff72e8f2b94b7fb2e9a9d7ac311461/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fd544459243aa8a45944d6e18ca0dc05087cbb0/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3be72e3f4aff72e8f2b94b7fb2e9a9d7ac311461/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fd544459243aa8a45944d6e18ca0dc05087cbb0/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market v…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3be72e3f4aff72e8f2b94b7fb2e9a9d7ac311461/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fd544459243aa8a45944d6e18ca0dc05087cbb0/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market value of Apollo 8’s poetic broadcast from lunar orbit on Christmas Eve, 1968. Do you pay by the word for Neil Armstrong’s “One small step” announcement? They’re priceless—literally. America’s space program has always been an enterprise that pays spiritual dividends first, financial ones second. Still, on …</text>
     </binding>
