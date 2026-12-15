@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-15T18:01:15.534723+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-15T18:15:43.426110+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
     "People Have Gotten Too Comfortable Canceling on Their Friends",
     "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
     "3 Things Americans Want Fixed in 2027—and What It Will Take to Get There",
-    "NASA Is a Powerful Wealth Generator, According to a New Report",
-    "What Is the 'Mystery Virus' That's Going Around?"
+    "NASA Is a Powerful Wealth Generator, According to a New Report"
   ],
   "articles": [
+    {
+      "title": "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
+      "summary": "Senator Elizabeth Warren of Massachusetts is set to file legislation on Tuesday that would impose a new tax on the electricity consumed by large data centers , seeking to make the AI industry pay for some of the costs of its rapid expansion and redirect hundreds of billions of dollars to American workers and families. The bill, shared with TIME ahead of its release, would levy a tax of 10 cents per kilowatt-hour on data centers with peak electricity demands of at least 20 megawatts, and 20 cents per kilowatt-hour o",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7b9d8d83f1c6d5b5/6b21741f5c5be641f1c99418/GettyImages-2307446050.jpg?branch=production"
+    },
     {
       "title": "People Have Gotten Too Comfortable Canceling on Their Friends",
       "summary": "While on a small book tour this fall, I was struck by the sheer amount of cancellation messages I’ve received minutes before events were scheduled to begin. Moments before events at bookstores in Austin, Cincinnati, Brooklyn and Los Angeles, I received the dreaded, “I won’t be able to come” texts from friends and family. This trend in last-minute cancellations has been on the rise since COVID. A 2022 YouGov poll found that about half of Americans say the pandemic has made it more acceptable to cancel plans at the l",
@@ -29,11 +34,6 @@
       "title": "NASA Is a Powerful Wealth Generator, According to a New Report",
       "summary": "It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market value of Apollo 8’s poetic broadcast from lunar orbit on Christmas Eve, 1968. Do you pay by the word for Neil Armstrong’s “One small step” announcement? They’re priceless—literally. America’s space program has always been an enterprise that pays spiritual dividends first, financial ones second. Still, on Dec. 9, NASA tried to put the focus on the dollars-",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt61d28f829d4be70b/6b20341074f72bb897ce93f6/GettyImages-458097145.jpg?branch=production"
-    },
-    {
-      "title": "What Is the 'Mystery Virus' That's Going Around?",
-      "summary": "During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and sometimes nausea. Some start feeling better for a few days and then decline again into the same swirl of misery. With self-testing more available this season than ever before, they're often seeing negative tests for the most common causes of illness this season—flu, COVID, and RSV. So what’s going around now? Is it a new virus? Or a combination of bugs that",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt89b211875368db62/6b1c0b8ecaa844b752a7efaa/GettyImages-1353829090.jpg?branch=production"
     }
   ]
 }
