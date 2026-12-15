@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@987504fc767d6115b9cc711fe324e50e20dd875b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@704a078f96c326c8495224d1faccea0b78e4ee91/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How AI Is Changing Holiday Shopping—and What to Know</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@987504fc767d6115b9cc711fe324e50e20dd875b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A strong earthquake struck northwestern China early on Monday, killing dozens of people, injuring more than 100 others, and causing widespread damage to homes and i…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@704a078f96c326c8495224d1faccea0b78e4ee91/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How AI Is Changing Holiday Shopping—and What to Know</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">This holiday season, more people are turning to AI to help them with shopping than ever before. Shoppers want assistance finding the perfect gift for their father-i…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@987504fc767d6115b9cc711fe324e50e20dd875b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A strong earthquake struck northwestern China early on Monday, killing dozens of people, injuring more than 100 others, and causing widespread damage to homes and infrastructure. Recovery efforts were carried out in snowy, below-freezing conditions into Monday evening, with more likely to continue in the coming days and weeks. Chinese President Xi Jinping said that the quake “caused heavy casualties and property losses” and ordered an “all-out rescue,” saying that …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@704a078f96c326c8495224d1faccea0b78e4ee91/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How AI Is Changing Holiday Shopping—and What to Know</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">This holiday season, more people are turning to AI to help them with shopping than ever before. Shoppers want assistance finding the perfect gift for their father-in-law, or the best running shoe for their price point. AI-driven traffic to American retail sites increased 393 percent in 2026, according to a report from Adobe, and Shopify said in early December that orders involving AI were up 560 percent from a year ago. This new dynamic raises important questions f…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What to Know About the …</text>
+      <text hint-style="caption">How AI Is Changing Holi…</text>
     </binding>
   </visual>
 </tile>
