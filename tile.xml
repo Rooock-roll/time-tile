@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cc0a7634c5129cd833a2fe71f93d127507ff6b2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c715ca28a0ee14b3676edabd2d07d7fc24287b12/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cc0a7634c5129cd833a2fe71f93d127507ff6b2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c715ca28a0ee14b3676edabd2d07d7fc24287b12/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. and Vietnam signed a trade deal on Monday, days after Vietnamese authorities approved plans for a $919 million Trump Tower in Hanoi. U.S. President Donald …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cc0a7634c5129cd833a2fe71f93d127507ff6b2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c715ca28a0ee14b3676edabd2d07d7fc24287b12/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. and Vietnam signed a trade deal on Monday, days after Vietnamese authorities approved plans for a $919 million Trump Tower in Hanoi. U.S. President Donald Trump and Vietnamese President To Lam shook hands on a deal that involves Vietnam removing tariffs on nearly all American goods and buying “record numbers” of U.S. defense equipment and more than $2.6 billion of U.S. agricultural products. Vietnamese airline Sun PhuQuoc Airways will also buy more than 20…</text>
     </binding>
