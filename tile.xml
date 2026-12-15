@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a7676a19666e122f691c140e447ddd8f63a690a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2765a8ecfbfc2e6ff25dc1b1ca9eaa8d0a8b0b46/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">3 Things Americans Want Fixed in 2027—and What It Will Take to Get There</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a7676a19666e122f691c140e447ddd8f63a690a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2765a8ecfbfc2e6ff25dc1b1ca9eaa8d0a8b0b46/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">3 Things Americans Want Fixed in 2027—and What It Will Take to Get There</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Americans want the federal government to prioritize lowering the cost of living in 2027, according to a new poll —but they have little confidence in Washington's ab…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a7676a19666e122f691c140e447ddd8f63a690a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2765a8ecfbfc2e6ff25dc1b1ca9eaa8d0a8b0b46/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">3 Things Americans Want Fixed in 2027—and What It Will Take to Get There</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Americans want the federal government to prioritize lowering the cost of living in 2027, according to a new poll —but they have little confidence in Washington's ability to make progress on the issues that matter most to them, it found. An Associated Press-NORC Center for Public Affairs Research poll, published Monday, asked 1,106 U.S. adults to name up to five priorities for the year ahead. Cost-related issues were mentioned most frequently, while respondents also…</text>
     </binding>
