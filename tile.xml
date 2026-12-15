@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1170a80f5c50ec2581f9e04f55d427850c03187d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50a18ca9d977bef3a6dc28111e38f80591b95b09/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1170a80f5c50ec2581f9e04f55d427850c03187d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">David “Dawud” Alston was 21 years old. Friday was his first day volunteering as a security guard at the Milwaukee mosque where he grew up. It was also the last day …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50a18ca9d977bef3a6dc28111e38f80591b95b09/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A strong earthquake struck northwestern China early on Monday, killing dozens of people, injuring more than 100 others, and causing widespread damage to homes and i…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1170a80f5c50ec2581f9e04f55d427850c03187d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">David “Dawud” Alston was 21 years old. Friday was his first day volunteering as a security guard at the Milwaukee mosque where he grew up. It was also the last day of his life. While fellow worshippers bowed their heads in prayer inside the Islamic Da’wah Center, Alston stood outside protecting their right to do so. A 19-year-old, armed with multiple weapons and wearing ballistic armor with a swastika, shot him . There is something profoundly heartbreaking about a …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@50a18ca9d977bef3a6dc28111e38f80591b95b09/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Deadly Earthquake in China</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A strong earthquake struck northwestern China early on Monday, killing dozens of people, injuring more than 100 others, and causing widespread damage to homes and infrastructure. Recovery efforts were carried out in snowy, below-freezing conditions into Monday evening, with more likely to continue in the coming days and weeks. Chinese President Xi Jinping said that the quake “caused heavy casualties and property losses” and ordered an “all-out rescue,” saying that …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">America Must Reckon Wit…</text>
+      <text hint-style="caption">What to Know About the …</text>
     </binding>
   </visual>
 </tile>
