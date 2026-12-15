@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f795b2aebed9a08f3b941b7c21199d06d327307c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@13ebf8c37511d47dbb8f7d4a50ae3838f647acf9/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">People Have Gotten Too Comfortable Canceling on Their Friends</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f795b2aebed9a08f3b941b7c21199d06d327307c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@13ebf8c37511d47dbb8f7d4a50ae3838f647acf9/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">People Have Gotten Too Comfortable Canceling on Their Friends</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">While on a small book tour this fall, I was struck by the sheer amount of cancellation messages I’ve received minutes before events were scheduled to begin. Moments…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f795b2aebed9a08f3b941b7c21199d06d327307c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@13ebf8c37511d47dbb8f7d4a50ae3838f647acf9/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">People Have Gotten Too Comfortable Canceling on Their Friends</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">While on a small book tour this fall, I was struck by the sheer amount of cancellation messages I’ve received minutes before events were scheduled to begin. Moments before events at bookstores in Austin, Cincinnati, Brooklyn and Los Angeles, I received the dreaded, “I won’t be able to come” texts from friends and family. This trend in last-minute cancellations has been on the rise since COVID. A 2022 YouGov poll found that about half of Americans say the pandemic h…</text>
     </binding>
