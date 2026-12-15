@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4ca088ace2c757632affb0aed49b169bb236ca97/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ca004e6261ebbeaed082212300516a9c91a9ddf4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4ca088ace2c757632affb0aed49b169bb236ca97/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market v…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ca004e6261ebbeaed082212300516a9c91a9ddf4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and som…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4ca088ace2c757632affb0aed49b169bb236ca97/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">NASA Is a Powerful Wealth Generator, According to a New Report</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market value of Apollo 8’s poetic broadcast from lunar orbit on Christmas Eve, 1968. Do you pay by the word for Neil Armstrong’s “One small step” announcement? They’re priceless—literally. America’s space program has always been an enterprise that pays spiritual dividends first, financial ones second. Still, on …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ca004e6261ebbeaed082212300516a9c91a9ddf4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Is the 'Mystery Virus' That's Going Around?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and sometimes nausea. Some start feeling better for a few days and then decline again into the same swirl of misery. With self-testing more available this season than ever before, they're often seeing negative tests for the most common causes of illness this season—flu, COVID, and RSV. So what’s going around no…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">NASA Is a Powerful Weal…</text>
+      <text hint-style="caption">What Is the 'Mystery Vi…</text>
     </binding>
   </visual>
 </tile>
