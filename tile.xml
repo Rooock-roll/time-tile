@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3683bb35fdcec60adf5040747a94ebbb4135532b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0bd16986d815641354c59875c8f9ba7b02f8dd2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Exclusive: Warren to File Bill to Tax Data Centers For Energy Use</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3683bb35fdcec60adf5040747a94ebbb4135532b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0bd16986d815641354c59875c8f9ba7b02f8dd2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Exclusive: Warren to File Bill to Tax Data Centers For Energy Use</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Senator Elizabeth Warren of Massachusetts is set to file legislation on Tuesday that would impose a new tax on the electricity consumed by large data centers , seek…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3683bb35fdcec60adf5040747a94ebbb4135532b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0bd16986d815641354c59875c8f9ba7b02f8dd2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Exclusive: Warren to File Bill to Tax Data Centers For Energy Use</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Senator Elizabeth Warren of Massachusetts is set to file legislation on Tuesday that would impose a new tax on the electricity consumed by large data centers , seeking to make the AI industry pay for some of the costs of its rapid expansion and redirect hundreds of billions of dollars to American workers and families. The bill, shared with TIME ahead of its release, would levy a tax of 10 cents per kilowatt-hour on data centers with peak electricity demands of at l…</text>
     </binding>
