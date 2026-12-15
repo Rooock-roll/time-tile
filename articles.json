@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-15T12:15:53.520268+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-15T12:30:59.840769+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "People Have Gotten Too Comfortable Canceling on Their Friends",
+    "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
     "3 Things Americans Want Fixed in 2027—and What It Will Take to Get There",
     "NASA Is a Powerful Wealth Generator, According to a New Report",
-    "What Is the 'Mystery Virus' That's Going Around?",
-    "America Must Reckon With Its Islamophobia",
-    "What to Know About the Deadly Earthquake in China"
+    "What Is the 'Mystery Virus' That's Going Around?"
   ],
   "articles": [
+    {
+      "title": "People Have Gotten Too Comfortable Canceling on Their Friends",
+      "summary": "While on a small book tour this fall, I was struck by the sheer amount of cancellation messages I’ve received minutes before events were scheduled to begin. Moments before events at bookstores in Austin, Cincinnati, Brooklyn and Los Angeles, I received the dreaded, “I won’t be able to come” texts from friends and family. This trend in last-minute cancellations has been on the rise since COVID. A 2022 YouGov poll found that about half of Americans say the pandemic has made it more acceptable to cancel plans at the l",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt327a92ce254c5224/6b2080b47b5a730e6d41da71/cancelled-plans.jpg?branch=production"
+    },
+    {
+      "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
+      "summary": "The U.S. and Vietnam signed a trade deal on Monday, days after Vietnamese authorities approved plans for a $919 million Trump Tower in Hanoi. U.S. President Donald Trump and Vietnamese President To Lam shook hands on a deal that involves Vietnam removing tariffs on nearly all American goods and buying “record numbers” of U.S. defense equipment and more than $2.6 billion of U.S. agricultural products. Vietnamese airline Sun PhuQuoc Airways will also buy more than 20 Boeing 777 planes for $13.2 billion, the White Hou",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltce8c23f496ebaf61/6b211585460cca6734581c3b/Donald_Trump_To_Lam.jpg?branch=production"
+    },
     {
       "title": "3 Things Americans Want Fixed in 2027—and What It Will Take to Get There",
       "summary": "Americans want the federal government to prioritize lowering the cost of living in 2027, according to a new poll —but they have little confidence in Washington's ability to make progress on the issues that matter most to them, it found. An Associated Press-NORC Center for Public Affairs Research poll, published Monday, asked 1,106 U.S. adults to name up to five priorities for the year ahead. Cost-related issues were mentioned most frequently, while respondents also named concerns related to foreign policy, healthca",
@@ -24,16 +34,6 @@
       "title": "What Is the 'Mystery Virus' That's Going Around?",
       "summary": "During this year's respiratory virus season, people have been reporting common but vague symptoms: a deep and lingering cough, fever, body aches, headaches, and sometimes nausea. Some start feeling better for a few days and then decline again into the same swirl of misery. With self-testing more available this season than ever before, they're often seeing negative tests for the most common causes of illness this season—flu, COVID, and RSV. So what’s going around now? Is it a new virus? Or a combination of bugs that",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt89b211875368db62/6b1c0b8ecaa844b752a7efaa/GettyImages-1353829090.jpg?branch=production"
-    },
-    {
-      "title": "America Must Reckon With Its Islamophobia",
-      "summary": "David “Dawud” Alston was 21 years old. Friday was his first day volunteering as a security guard at the Milwaukee mosque where he grew up. It was also the last day of his life. While fellow worshippers bowed their heads in prayer inside the Islamic Da’wah Center, Alston stood outside protecting their right to do so. A 19-year-old, armed with multiple weapons and wearing ballistic armor with a swastika, shot him . There is something profoundly heartbreaking about a country in which a young Muslim American must sacri",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt96e5d5b259b35e2a/6b202c157c70fe530a1f9c37/Islamic-Dawah-Center.jpg?branch=production"
-    },
-    {
-      "title": "What to Know About the Deadly Earthquake in China",
-      "summary": "A strong earthquake struck northwestern China early on Monday, killing dozens of people, injuring more than 100 others, and causing widespread damage to homes and infrastructure. Recovery efforts were carried out in snowy, below-freezing conditions into Monday evening, with more likely to continue in the coming days and weeks. Chinese President Xi Jinping said that the quake “caused heavy casualties and property losses” and ordered an “all-out rescue,” saying that those impacted should be “kept warm in the cold wea",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt663e08d30d7f27ea/6b2029f9aa4696d665a18285/GettyImages-2309834338.jpg?branch=production"
     }
   ]
 }
