@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b7fdc238c2c1d95373043dfa4faef0c3515ef0f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67d8cc66183038c3009602ff9acffe8c0c565a25/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b7fdc238c2c1d95373043dfa4faef0c3515ef0f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67d8cc66183038c3009602ff9acffe8c0c565a25/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">David “Dawud” Alston was 21 years old. Friday was his first day volunteering as a security guard at the Milwaukee mosque where he grew up. It was also the last day …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b7fdc238c2c1d95373043dfa4faef0c3515ef0f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67d8cc66183038c3009602ff9acffe8c0c565a25/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">America Must Reckon With Its Islamophobia</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">David “Dawud” Alston was 21 years old. Friday was his first day volunteering as a security guard at the Milwaukee mosque where he grew up. It was also the last day of his life. While fellow worshippers bowed their heads in prayer inside the Islamic Da’wah Center, Alston stood outside protecting their right to do so. A 19-year-old, armed with multiple weapons and wearing ballistic armor with a swastika, shot him . There is something profoundly heartbreaking about a …</text>
     </binding>
