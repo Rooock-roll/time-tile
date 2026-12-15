@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-15T20:15:55.062425+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-15T20:31:13.355705+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Why You Might Need More Sleep in Winter",
+    "Why the Entire Police Force of a Rural Oklahoma Town Has Resigned",
+    "You Need to Start a Tiny Tradition. Here’s How to Make It Stick",
     "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
-    "People Have Gotten Too Comfortable Canceling on Their Friends",
-    "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
-    "3 Things Americans Want Fixed in 2027—and What It Will Take to Get There",
-    "NASA Is a Powerful Wealth Generator, According to a New Report"
+    "People Have Gotten Too Comfortable Canceling on Their Friends"
   ],
   "articles": [
+    {
+      "title": "Why You Might Need More Sleep in Winter",
+      "summary": "Bears aren’t the only animals that hibernate in winter. As the days grow shorter and colder this time of year, many creatures—both warm-blooded and cold-blooded— spend more of their time asleep or at rest . It was once assumed that people were different, and that our sleep needs and habits remain relatively constant throughout the year. But research has begun to challenge this view. Using data collected throughout the year from patients at a sleep clinic, a team of Berlin-based researchers found that total sleep ti",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaa7f8c04fdd1fae1/6b1ac45f85093620b98d6e17/GettyImages-1204288514.jpg?branch=production"
+    },
+    {
+      "title": "Why the Entire Police Force of a Rural Oklahoma Town Has Resigned",
+      "summary": "The police force of a rural Oklahoma town resigned last week amid public outrage over a traffic stop during which an officer used pepper spray and a Taser on a 70-year-old woman. The bodycam footage of the Dec. 6 incident in Howe, a town of under 800 people , went viral, sparking backlash across social media, and by Friday, the chief of police and all three reserve officers had resigned. “ The officer involved was placed on administrative leave and then he chose to resign. He is no longer employed by the town of Ho",
+      "image": "https://cdn.jwplayer.com/manifests/BjJ6krwG.m3u8"
+    },
+    {
+      "title": "You Need to Start a Tiny Tradition. Here’s How to Make It Stick",
+      "summary": "Every Halloween, Bonnie King eats manicotti. It has no obvious connection to the holiday, which her husband likes to point out. He makes it for her anyway. The tradition started when King, a licensed professional counselor in Frisco, Texas, was single and had no Halloween plans: She made a recipe her mom had given her, watched scary movies, and had such a good time that she decided she’d like to do that again. “I was just like, this has to happen every year,” she says. Halloween manicotti might not be what comes to",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0912d7a258bc5b01/6b21839cb3584da8b69db0d8/OSC-Tiny-Traditions.jpg?branch=production"
+    },
     {
       "title": "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
       "summary": "Senator Elizabeth Warren of Massachusetts is set to file legislation on Tuesday that would impose a new tax on the electricity consumed by large data centers , seeking to make the AI industry pay for some of the costs of its rapid expansion and redirect hundreds of billions of dollars to American workers and families. The bill, shared with TIME ahead of its release, would levy a tax of 10 cents per kilowatt-hour on data centers with peak electricity demands of at least 20 megawatts, and 20 cents per kilowatt-hour o",
@@ -19,21 +34,6 @@
       "title": "People Have Gotten Too Comfortable Canceling on Their Friends",
       "summary": "While on a small book tour this fall, I was struck by the sheer amount of cancellation messages I’ve received minutes before events were scheduled to begin. Moments before events at bookstores in Austin, Cincinnati, Brooklyn and Los Angeles, I received the dreaded, “I won’t be able to come” texts from friends and family. This trend in last-minute cancellations has been on the rise since COVID. A 2022 YouGov poll found that about half of Americans say the pandemic has made it more acceptable to cancel plans at the l",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt327a92ce254c5224/6b2080b47b5a730e6d41da71/cancelled-plans.jpg?branch=production"
-    },
-    {
-      "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
-      "summary": "The U.S. and Vietnam signed a trade deal on Monday, days after Vietnamese authorities approved plans for a $919 million Trump Tower in Hanoi. U.S. President Donald Trump and Vietnamese President To Lam shook hands on a deal that involves Vietnam removing tariffs on nearly all American goods and buying “record numbers” of U.S. defense equipment and more than $2.6 billion of U.S. agricultural products. Vietnamese airline Sun PhuQuoc Airways will also buy more than 20 Boeing 777 planes for $13.2 billion, the White Hou",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltce8c23f496ebaf61/6b211585460cca6734581c3b/Donald_Trump_To_Lam.jpg?branch=production"
-    },
-    {
-      "title": "3 Things Americans Want Fixed in 2027—and What It Will Take to Get There",
-      "summary": "Americans want the federal government to prioritize lowering the cost of living in 2027, according to a new poll —but they have little confidence in Washington's ability to make progress on the issues that matter most to them, it found. An Associated Press-NORC Center for Public Affairs Research poll, published Monday, asked 1,106 U.S. adults to name up to five priorities for the year ahead. Cost-related issues were mentioned most frequently, while respondents also named concerns related to foreign policy, healthca",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt88f0ddb2f478abb0/6b204511aa46960d8aa183c9/GettyImages-563993105.jpg?branch=production"
-    },
-    {
-      "title": "NASA Is a Powerful Wealth Generator, According to a New Report",
-      "summary": "It’s hard to put a dollar figure on NASA’s greatest achievements. What’s the price tag on the Apollo program’s celebrated Earthrise photo ? What’s the fair market value of Apollo 8’s poetic broadcast from lunar orbit on Christmas Eve, 1968. Do you pay by the word for Neil Armstrong’s “One small step” announcement? They’re priceless—literally. America’s space program has always been an enterprise that pays spiritual dividends first, financial ones second. Still, on Dec. 9, NASA tried to put the focus on the dollars-",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt61d28f829d4be70b/6b20341074f72bb897ce93f6/GettyImages-458097145.jpg?branch=production"
     }
   ]
 }
