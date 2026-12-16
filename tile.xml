@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6caefc938b345ab2ec6c67e09ac985103a08a64/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb66122ea8f824055746efee0657ff5a7637cb2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6caefc938b345ab2ec6c67e09ac985103a08a64/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb66122ea8f824055746efee0657ff5a7637cb2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then sh…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f6caefc938b345ab2ec6c67e09ac985103a08a64/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8bb66122ea8f824055746efee0657ff5a7637cb2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then she catches your eye. You don’t need to read lips to know what she’s saying. Getting her out of there, however, requires a little finesse. How do you interrupt without embarrassing the person talking—or accidentally joining a conversation neither of you can escape? A few well-chosen words can help. Here’s …</text>
     </binding>
