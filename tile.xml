@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43f94696d01d9c5743cc71a37cc634fc68f0adb9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59ab05b6af56f895b69e3b53dc3c7143fdc9bdec/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43f94696d01d9c5743cc71a37cc634fc68f0adb9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59ab05b6af56f895b69e3b53dc3c7143fdc9bdec/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The police force of a rural Oklahoma town resigned last week amid public outrage over a traffic stop during which an officer used pepper spray and a Taser on a 70-y…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43f94696d01d9c5743cc71a37cc634fc68f0adb9/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59ab05b6af56f895b69e3b53dc3c7143fdc9bdec/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The police force of a rural Oklahoma town resigned last week amid public outrage over a traffic stop during which an officer used pepper spray and a Taser on a 70-year-old woman. The bodycam footage of the Dec. 6 incident in Howe, a town of under 800 people , went viral, sparking backlash across social media, and by Friday, the chief of police and all three reserve officers had resigned. “ The officer involved was placed on administrative leave and then he chose to…</text>
     </binding>
