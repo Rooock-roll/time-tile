@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-16T19:16:44.570629+00:00",
+  "updated": "2026-12-16T19:32:14.210052+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "The Heartwarming True Story Behind Give Me Some Sugah",
     "The 3,000-Year-Old Law That Could Tame AI",
     "How to Rescue a Friend Who’s Cornered at a Party",
     "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
-    "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
-    "The Year America Turned on Trump—and Upended Both Parties"
+    "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage"
   ],
   "articles": [
+    {
+      "title": "The Heartwarming True Story Behind Give Me Some Sugah",
+      "summary": "When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for roles in Empire and Why Did I Get Married?, makes her feature film directorial debut with Give Me Some Sugah , now on Netflix, starring Taraji P. Henson as Lindsey. The story follows the Chicago bakery owner as she discovers, nearly 15 years after opening her bakery, that the son she gave up for adoption when she was 17 was looking for her. And in a twist of",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2b94c69f2c1cf82/6b229f865c5be6074fc9a625/Give_Me_Some_Sugah_n_01_31_27_03.png?branch=production"
+    },
     {
       "title": "The 3,000-Year-Old Law That Could Tame AI",
       "summary": "Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly behind. In Washington and Brussels, stalled bills and shifting enforcement deadlines are widely seen as proof that modern lawmakers are fundamentally outmatched. As Capitol Hill gears up to debate federal AI oversight, lawmakers have an opportunity to challenge that assumption and learn from the unintended complexities of Europe’s approach. But this conve",
@@ -29,11 +34,6 @@
       "title": "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
       "summary": "With their party just weeks away from taking over both chambers of Congress, Democrats are comparing legislative wishlists. One idea increasingly gaining traction, according to conversations with dozens of Democrats, is raising the federal minimum wage for the first time in nearly two decades. “We will fight to raise the minimum wage for the first time since 2009,” Senator Chuck Schumer , the incoming Majority Leader, said on the Senate floor last week. “Think about that. A kid who started first grade the last time",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a4f0a5679efffd9/6b2186475c5be65415c995e8/GettyImages-2305269678.jpg?branch=production"
-    },
-    {
-      "title": "The Year America Turned on Trump—and Upended Both Parties",
-      "summary": "When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relatively unknown state lawmaker and civil rights lawyer challenging Greg Abbott , the longest--tenured incumbent governor in the nation, who was sitting on a mountain of cash and last won re-election by 11 points. And this was Texas, after all, where Donald Trump had beaten Kamala Harris by 14 points. On Nov. 3, the outcome left members of both parties spee",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8ad123b364277f4d/6b2170d8cae764f01300f645/AP26313768415043.jpg?branch=production"
     }
   ]
 }
