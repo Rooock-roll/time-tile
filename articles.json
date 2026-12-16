@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-16T15:01:30.018615+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-16T15:15:47.341089+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "How to Rescue a Friend Who’s Cornered at a Party",
     "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
     "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
     "The Year America Turned on Trump—and Upended Both Parties",
-    "Avengers: Doomsday Didn't Have to Be This Bad",
-    "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes"
+    "Avengers: Doomsday Didn't Have to Be This Bad"
   ],
   "articles": [
+    {
+      "title": "How to Rescue a Friend Who’s Cornered at a Party",
+      "summary": "Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then she catches your eye. You don’t need to read lips to know what she’s saying. Getting her out of there, however, requires a little finesse. How do you interrupt without embarrassing the person talking—or accidentally joining a conversation neither of you can escape? A few well-chosen words can help. Here’s how to tell when someone needs rescuing, what to sa",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt37fa5f4b88255755/6b21b9e75e5d8e3992c75923/How_to_Rescue_Someone_Who_s_Been_Cornered_at_a_Party.png?branch=production"
+    },
     {
       "title": "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
       "summary": "If you opened an issue of the newspaper The Sun between 1970 and 2015 and turned to page three, you’d find something surprising—at least, before it became a given: the image of a topless woman. The Sun , a tabloid owned by Rupert Murdoch , was no underground paper. In fact, it was the most popular daily newspaper in the UK for decades, thanks in part to the so-called Page 3 girls who helped set the publication apart from competitors. Among the many issues writer James Graham grapples with in Ink , directed by Danny",
@@ -29,11 +34,6 @@
       "title": "Avengers: Doomsday Didn't Have to Be This Bad",
       "summary": "The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance screening of Avengers: Doomsday : “To ensure global audiences can fully enjoy the series and discover surprises organically, we kindly ask that you as press avoid revealing spoilers, cameos, character developments, or detailed story points in your coverage, including on social media.” Their optimism is touching: They’re assuming that even after having see",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt63af9a2bac441af4/6b21cedf470131747fde5a6e/XEC1440_comp_WTA_v0650.1048.jpg?branch=production"
-    },
-    {
-      "title": "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes",
-      "summary": "On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill that is already approved to treat overweight and obesity. It's the second oral GLP-1 approved for diabetes; the first, Ozempic pill (semaglutide), from Novo, was approved earlier in 2026 . The latest approval is based on a series of studies conducted by Lilly that involves more than 6,000 people with Type 2 diabetes. In one study, people who took the hi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte19c6debbe4f74a0/6b202f21fff43568c235210a/GettyImages-2275860755.jpg?branch=production"
     }
   ]
 }
