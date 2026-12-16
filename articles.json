@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-16T16:31:03.211951+00:00",
+  "updated": "2026-12-16T16:45:53.921671+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "The 3,000-Year-Old Law That Could Tame AI",
     "How to Rescue a Friend Who’s Cornered at a Party",
     "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
     "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
-    "The Year America Turned on Trump—and Upended Both Parties",
-    "Avengers: Doomsday Didn't Have to Be This Bad"
+    "The Year America Turned on Trump—and Upended Both Parties"
   ],
   "articles": [
+    {
+      "title": "The 3,000-Year-Old Law That Could Tame AI",
+      "summary": "Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly behind. In Washington and Brussels, stalled bills and shifting enforcement deadlines are widely seen as proof that modern lawmakers are fundamentally outmatched. As Capitol Hill gears up to debate federal AI oversight, lawmakers have an opportunity to challenge that assumption and learn from the unintended complexities of Europe’s approach. But this conve",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf901176cacee7ab3/6b22aa48e3634417c16fc3a0/AI-Bull-Regulation.jpg?branch=production"
+    },
     {
       "title": "How to Rescue a Friend Who’s Cornered at a Party",
       "summary": "Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then she catches your eye. You don’t need to read lips to know what she’s saying. Getting her out of there, however, requires a little finesse. How do you interrupt without embarrassing the person talking—or accidentally joining a conversation neither of you can escape? A few well-chosen words can help. Here’s how to tell when someone needs rescuing, what to sa",
@@ -29,11 +34,6 @@
       "title": "The Year America Turned on Trump—and Upended Both Parties",
       "summary": "When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relatively unknown state lawmaker and civil rights lawyer challenging Greg Abbott , the longest--tenured incumbent governor in the nation, who was sitting on a mountain of cash and last won re-election by 11 points. And this was Texas, after all, where Donald Trump had beaten Kamala Harris by 14 points. On Nov. 3, the outcome left members of both parties spee",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8ad123b364277f4d/6b2170d8cae764f01300f645/AP26313768415043.jpg?branch=production"
-    },
-    {
-      "title": "Avengers: Doomsday Didn't Have to Be This Bad",
-      "summary": "The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance screening of Avengers: Doomsday : “To ensure global audiences can fully enjoy the series and discover surprises organically, we kindly ask that you as press avoid revealing spoilers, cameos, character developments, or detailed story points in your coverage, including on social media.” Their optimism is touching: They’re assuming that even after having see",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt63af9a2bac441af4/6b21cedf470131747fde5a6e/XEC1440_comp_WTA_v0650.1048.jpg?branch=production"
     }
   ]
 }
