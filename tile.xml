@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@172735e2054c5e0c853c2d55e063f7ce153d2dd4/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bb3be5294ae8928b887199ccf3d2d5ebf9f8493e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@172735e2054c5e0c853c2d55e063f7ce153d2dd4/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">With their party just weeks away from taking over both chambers of Congress, Democrats are comparing legislative wishlists. One idea increasingly gaining traction, …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bb3be5294ae8928b887199ccf3d2d5ebf9f8493e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relat…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@172735e2054c5e0c853c2d55e063f7ce153d2dd4/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">With their party just weeks away from taking over both chambers of Congress, Democrats are comparing legislative wishlists. One idea increasingly gaining traction, according to conversations with dozens of Democrats, is raising the federal minimum wage for the first time in nearly two decades. “We will fight to raise the minimum wage for the first time since 2009,” Senator Chuck Schumer , the incoming Majority Leader, said on the Senate floor last week. “Think abou…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bb3be5294ae8928b887199ccf3d2d5ebf9f8493e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relatively unknown state lawmaker and civil rights lawyer challenging Greg Abbott , the longest--tenured incumbent governor in the nation, who was sitting on a mountain of cash and last won re-election by 11 points. And this was Texas, after all, where Donald Trump had beaten Kamala Harris by 14 points. On No…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">From $7.25 to $25? Insi…</text>
+      <text hint-style="caption">The Year America Turned…</text>
     </binding>
   </visual>
 </tile>
