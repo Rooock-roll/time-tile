@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2941a76e455c4d0953b156f52a48b63f133d9b1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caaa3ffdeb52b49e14ec98c028d870c14eaa1dd5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2941a76e455c4d0953b156f52a48b63f133d9b1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relat…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caaa3ffdeb52b49e14ec98c028d870c14eaa1dd5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance s…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2941a76e455c4d0953b156f52a48b63f133d9b1c/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Year America Turned on Trump—and Upended Both Parties</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">When Gina Hinojosa announced her bid for Texas governor in the fall of 2025, the state’s Republicans weren’t exactly quaking in their cowboy boots. Here was a relatively unknown state lawmaker and civil rights lawyer challenging Greg Abbott , the longest--tenured incumbent governor in the nation, who was sitting on a mountain of cash and last won re-election by 11 points. And this was Texas, after all, where Donald Trump had beaten Kamala Harris by 14 points. On No…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caaa3ffdeb52b49e14ec98c028d870c14eaa1dd5/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance screening of Avengers: Doomsday : “To ensure global audiences can fully enjoy the series and discover surprises organically, we kindly ask that you as press avoid revealing spoilers, cameos, character developments, or detailed story points in your coverage, including on social media.” Their optimism is to…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Year America Turned…</text>
+      <text hint-style="caption">Avengers: Doomsday Didn…</text>
     </binding>
   </visual>
 </tile>
