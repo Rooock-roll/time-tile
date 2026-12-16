@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b1f1265517379bfecc15e737d60132d2119d859/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd339d63432e989fe27a6682ee154ca97962bf87/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b1f1265517379bfecc15e737d60132d2119d859/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd339d63432e989fe27a6682ee154ca97962bf87/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b1f1265517379bfecc15e737d60132d2119d859/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd339d63432e989fe27a6682ee154ca97962bf87/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill that is already approved to treat overweight and obesity. It's the second oral GLP-1 approved for diabetes; the first, Ozempic pill (semaglutide), from Novo, was approved earlier in 2026 . The latest approval is based on a series of studies conducted by Lilly that involves more than 6,000 people with Ty…</text>
     </binding>
