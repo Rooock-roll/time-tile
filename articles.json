@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-16T00:01:14.732950+00:00",
+  "updated": "2026-12-16T00:15:39.969437+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Avengers: Doomsday Didn't Have to Be This Bad",
     "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes",
     "Why You Might Need More Sleep in Winter",
     "Why the Entire Police Force of a Rural Oklahoma Town Has Resigned",
-    "You Need to Start a Tiny Tradition. Here’s How to Make It Stick",
-    "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use"
+    "You Need to Start a Tiny Tradition. Here’s How to Make It Stick"
   ],
   "articles": [
+    {
+      "title": "Avengers: Doomsday Didn't Have to Be This Bad",
+      "summary": "The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance screening of Avengers: Doomsday : “To ensure global audiences can fully enjoy the series and discover surprises organically, we kindly ask that you as press avoid revealing spoilers, cameos, character developments, or detailed story points in your coverage, including on social media.” Their optimism is touching: They’re assuming that even after having see",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt63af9a2bac441af4/6b21cedf470131747fde5a6e/XEC1440_comp_WTA_v0650.1048.jpg?branch=production"
+    },
     {
       "title": "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes",
       "summary": "On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill that is already approved to treat overweight and obesity. It's the second oral GLP-1 approved for diabetes; the first, Ozempic pill (semaglutide), from Novo, was approved earlier in 2026 . The latest approval is based on a series of studies conducted by Lilly that involves more than 6,000 people with Type 2 diabetes. In one study, people who took the hi",
@@ -29,11 +34,6 @@
       "title": "You Need to Start a Tiny Tradition. Here’s How to Make It Stick",
       "summary": "Every Halloween, Bonnie King eats manicotti. It has no obvious connection to the holiday, which her husband likes to point out. He makes it for her anyway. The tradition started when King, a licensed professional counselor in Frisco, Texas, was single and had no Halloween plans: She made a recipe her mom had given her, watched scary movies, and had such a good time that she decided she’d like to do that again. “I was just like, this has to happen every year,” she says. Halloween manicotti might not be what comes to",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0912d7a258bc5b01/6b21839cb3584da8b69db0d8/OSC-Tiny-Traditions.jpg?branch=production"
-    },
-    {
-      "title": "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
-      "summary": "Senator Elizabeth Warren of Massachusetts is set to file legislation on Tuesday that would impose a new tax on the electricity consumed by large data centers , seeking to make the AI industry pay for some of the costs of its rapid expansion and redirect hundreds of billions of dollars to American workers and families. The bill, shared with TIME ahead of its release, would levy a tax of 10 cents per kilowatt-hour on data centers with peak electricity demands of at least 20 megawatts, and 20 cents per kilowatt-hour o",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7b9d8d83f1c6d5b5/6b21741f5c5be641f1c99418/GettyImages-2307446050.jpg?branch=production"
     }
   ]
 }
