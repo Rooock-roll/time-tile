@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-16T20:32:37.070977+00:00",
+  "updated": "2026-12-16T20:45:41.878211+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "You Can Now Test Your Blood for Dozens of Cancers",
+    "Jacky Liang and the Value of Life in America",
     "The Heartwarming True Story Behind Give Me Some Sugah",
     "The 3,000-Year-Old Law That Could Tame AI",
-    "How to Rescue a Friend Who’s Cornered at a Party",
-    "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
-    "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage"
+    "How to Rescue a Friend Who’s Cornered at a Party"
   ],
   "articles": [
+    {
+      "title": "You Can Now Test Your Blood for Dozens of Cancers",
+      "summary": "Detecting cancer early is the gold standard for managing the disease. In general, the earlier malignancies are caught, the easier they are to treat—and the more likely people are to avoid serious illness. But the reality is that only a handful of cancers can be screened and picked up before symptoms start; cancers without routine screening tests currently make up 70% of cancer deaths in the U.S. That could be changing, after the U.S. Food and Drug Administration (FDA) approved the first multi-cancer blood test on D",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt27dc28b60d7eee7c/6b22e88a268d417d98e14322/GRAIL-October-2026_MCDT-13-1.jpg?branch=production"
+    },
+    {
+      "title": "Jacky Liang and the Value of Life in America",
+      "summary": "The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated controversy over questions that have long troubled American society around crime and punishment, parenting and accountability, childhood and monstrosity, and race and violence. Underlying all of these is another pair of divisive questions: How do we value life? And what is justice? Liang was an immigrant working as a chef and supporting a family in China, inc",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3059e380313a95c3/6b22e20972b8cddcb21dfd19/Jacky-Liang-memoria.jpg?branch=production"
+    },
     {
       "title": "The Heartwarming True Story Behind Give Me Some Sugah",
       "summary": "When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for roles in Empire and Why Did I Get Married?, makes her feature film directorial debut with Give Me Some Sugah , now on Netflix, starring Taraji P. Henson as Lindsey. The story follows the Chicago bakery owner as she discovers, nearly 15 years after opening her bakery, that the son she gave up for adoption when she was 17 was looking for her. And in a twist of",
@@ -24,16 +34,6 @@
       "title": "How to Rescue a Friend Who’s Cornered at a Party",
       "summary": "Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then she catches your eye. You don’t need to read lips to know what she’s saying. Getting her out of there, however, requires a little finesse. How do you interrupt without embarrassing the person talking—or accidentally joining a conversation neither of you can escape? A few well-chosen words can help. Here’s how to tell when someone needs rescuing, what to sa",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt37fa5f4b88255755/6b21b9e75e5d8e3992c75923/How_to_Rescue_Someone_Who_s_Been_Cornered_at_a_Party.png?branch=production"
-    },
-    {
-      "title": "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
-      "summary": "If you opened an issue of the newspaper The Sun between 1970 and 2015 and turned to page three, you’d find something surprising—at least, before it became a given: the image of a topless woman. The Sun , a tabloid owned by Rupert Murdoch , was no underground paper. In fact, it was the most popular daily newspaper in the UK for decades, thanks in part to the so-called Page 3 girls who helped set the publication apart from competitors. Among the many issues writer James Graham grapples with in Ink , directed by Danny",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt749c964ed7aa70f3/6b220af1f14c3d222233f787/INK_04681_R.jpg?branch=production"
-    },
-    {
-      "title": "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
-      "summary": "With their party just weeks away from taking over both chambers of Congress, Democrats are comparing legislative wishlists. One idea increasingly gaining traction, according to conversations with dozens of Democrats, is raising the federal minimum wage for the first time in nearly two decades. “We will fight to raise the minimum wage for the first time since 2009,” Senator Chuck Schumer , the incoming Majority Leader, said on the Senate floor last week. “Think about that. A kid who started first grade the last time",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a4f0a5679efffd9/6b2186475c5be65415c995e8/GettyImages-2305269678.jpg?branch=production"
     }
   ]
 }
