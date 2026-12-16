@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ee640eaa82b375563de3856d510451b68068efe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6c9e2499efa4445db8b01bfcb8728cf62231f737/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Salacious Tabloid History Behind the Page 3 Girl in Ink</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ee640eaa82b375563de3856d510451b68068efe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6c9e2499efa4445db8b01bfcb8728cf62231f737/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Salacious Tabloid History Behind the Page 3 Girl in Ink</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you opened an issue of the newspaper The Sun between 1970 and 2015 and turned to page three, you’d find something surprising—at least, before it became a given: …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ee640eaa82b375563de3856d510451b68068efe/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6c9e2499efa4445db8b01bfcb8728cf62231f737/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Salacious Tabloid History Behind the Page 3 Girl in Ink</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you opened an issue of the newspaper The Sun between 1970 and 2015 and turned to page three, you’d find something surprising—at least, before it became a given: the image of a topless woman. The Sun , a tabloid owned by Rupert Murdoch , was no underground paper. In fact, it was the most popular daily newspaper in the UK for decades, thanks in part to the so-called Page 3 girls who helped set the publication apart from competitors. Among the many issues writer Ja…</text>
     </binding>
