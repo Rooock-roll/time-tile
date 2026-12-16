@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@224aaa458c096d6e1fb73286c1c14249bd7e972f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a3a9cc39776b9d7e24059b6c51e3f4e2af09004/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@224aaa458c096d6e1fb73286c1c14249bd7e972f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly b…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a3a9cc39776b9d7e24059b6c51e3f4e2af09004/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then sh…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@224aaa458c096d6e1fb73286c1c14249bd7e972f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly behind. In Washington and Brussels, stalled bills and shifting enforcement deadlines are widely seen as proof that modern lawmakers are fundamentally outmatched. As Capitol Hill gears up to debate federal AI oversight, lawmakers have an opportunity to challenge that assumption and learn from the unintende…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a3a9cc39776b9d7e24059b6c51e3f4e2af09004/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Rescue a Friend Who’s Cornered at a Party</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Your friend has been nodding at the same person for 20 minutes. Her drink is empty, her smile is fading, and she keeps glancing over the speaker’s shoulder. Then she catches your eye. You don’t need to read lips to know what she’s saying. Getting her out of there, however, requires a little finesse. How do you interrupt without embarrassing the person talking—or accidentally joining a conversation neither of you can escape? A few well-chosen words can help. Here’s …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 3,000-Year-Old Law …</text>
+      <text hint-style="caption">How to Rescue a Friend …</text>
     </binding>
   </visual>
 </tile>
