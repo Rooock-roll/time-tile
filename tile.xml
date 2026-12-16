@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b061b4db7aa464d71f5d54b42e05a35cb373e66b/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@934e5bcfbaf7f2f085038c0e993faf8690b498d6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b061b4db7aa464d71f5d54b42e05a35cb373e66b/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance s…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@934e5bcfbaf7f2f085038c0e993faf8690b498d6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b061b4db7aa464d71f5d54b42e05a35cb373e66b/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Avengers: Doomsday Didn't Have to Be This Bad</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The people at Disney/Marvel Studios, always eager to preserve the sanctity of the fan experience, included this very polite plea in their invitation to an advance screening of Avengers: Doomsday : “To ensure global audiences can fully enjoy the series and discover surprises organically, we kindly ask that you as press avoid revealing spoilers, cameos, character developments, or detailed story points in your coverage, including on social media.” Their optimism is to…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@934e5bcfbaf7f2f085038c0e993faf8690b498d6/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the Latest GLP-1 Pill for Type 2 Diabetes</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill that is already approved to treat overweight and obesity. It's the second oral GLP-1 approved for diabetes; the first, Ozempic pill (semaglutide), from Novo, was approved earlier in 2026 . The latest approval is based on a series of studies conducted by Lilly that involves more than 6,000 people with Ty…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Avengers: Doomsday Didn…</text>
+      <text hint-style="caption">What to Know About the …</text>
     </binding>
   </visual>
 </tile>
