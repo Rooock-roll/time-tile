@@ -1,17 +1,22 @@
 {
-  "updated": "2026-12-16T14:01:50.428885+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-16T14:16:14.757039+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
-    "Democrats Want to Raise the Minimum Wage—But Differ on How High to Go",
+    "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
+    "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
     "The Year America Turned on Trump—and Upended Both Parties",
     "Avengers: Doomsday Didn't Have to Be This Bad",
-    "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes",
-    "Why You Might Need More Sleep in Winter"
+    "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes"
   ],
   "articles": [
     {
-      "title": "Democrats Want to Raise the Minimum Wage—But Differ on How High to Go",
+      "title": "The Salacious Tabloid History Behind the Page 3 Girl in Ink",
+      "summary": "If you opened an issue of the newspaper The Sun between 1970 and 2015 and turned to page three, you’d find something surprising—at least, before it became a given: the image of a topless woman. The Sun , a tabloid owned by Rupert Murdoch , was no underground paper. In fact, it was the most popular daily newspaper in the UK for decades, thanks in part to the so-called Page 3 girls who helped set the publication apart from competitors. Among the many issues writer James Graham grapples with in Ink , directed by Danny",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt749c964ed7aa70f3/6b220af1f14c3d222233f787/INK_04681_R.jpg?branch=production"
+    },
+    {
+      "title": "From $7.25 to $25? Inside Democrats’ Debate Over How Much to Raise the Minimum Wage",
       "summary": "With their party just weeks away from taking over both chambers of Congress, Democrats are comparing legislative wishlists. One idea increasingly gaining traction, according to conversations with dozens of Democrats, is raising the federal minimum wage for the first time in nearly two decades. “We will fight to raise the minimum wage for the first time since 2009,” Senator Chuck Schumer , the incoming Majority Leader, said on the Senate floor last week. “Think about that. A kid who started first grade the last time",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a4f0a5679efffd9/6b2186475c5be65415c995e8/GettyImages-2305269678.jpg?branch=production"
     },
@@ -29,11 +34,6 @@
       "title": "What to Know About the Latest GLP-1 Pill for Type 2 Diabetes",
       "summary": "On Dec. 11, the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron) to treat Type 2 diabetes. Foundayo, made by Eli Lilly, is a once-a-day pill that is already approved to treat overweight and obesity. It's the second oral GLP-1 approved for diabetes; the first, Ozempic pill (semaglutide), from Novo, was approved earlier in 2026 . The latest approval is based on a series of studies conducted by Lilly that involves more than 6,000 people with Type 2 diabetes. In one study, people who took the hi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte19c6debbe4f74a0/6b202f21fff43568c235210a/GettyImages-2275860755.jpg?branch=production"
-    },
-    {
-      "title": "Why You Might Need More Sleep in Winter",
-      "summary": "Bears aren’t the only animals that hibernate in winter. As the days grow shorter and colder this time of year, many creatures—both warm-blooded and cold-blooded— spend more of their time asleep or at rest . It was once assumed that people were different, and that our sleep needs and habits remain relatively constant throughout the year. But research has begun to challenge this view. Using data collected throughout the year from patients at a sleep clinic, a team of Berlin-based researchers found that total sleep ti",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaa7f8c04fdd1fae1/6b1ac45f85093620b98d6e17/GettyImages-1204288514.jpg?branch=production"
     }
   ]
 }
