@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7a824ec739321bec233620ae90f972a36fc40ffe/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f65e76832c9d46c4df4ab5ddd96e5a48f84691ac/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">You Need to Start a Tiny Tradition. Here’s How to Make It Stick</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7a824ec739321bec233620ae90f972a36fc40ffe/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The police force of a rural Oklahoma town resigned last week amid public outrage over a traffic stop during which an officer used pepper spray and a Taser on a 70-y…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f65e76832c9d46c4df4ab5ddd96e5a48f84691ac/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">You Need to Start a Tiny Tradition. Here’s How to Make It Stick</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Every Halloween, Bonnie King eats manicotti. It has no obvious connection to the holiday, which her husband likes to point out. He makes it for her anyway. The trad…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7a824ec739321bec233620ae90f972a36fc40ffe/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why the Entire Police Force of a Rural Oklahoma Town Has Resigned</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The police force of a rural Oklahoma town resigned last week amid public outrage over a traffic stop during which an officer used pepper spray and a Taser on a 70-year-old woman. The bodycam footage of the Dec. 6 incident in Howe, a town of under 800 people , went viral, sparking backlash across social media, and by Friday, the chief of police and all three reserve officers had resigned. “ The officer involved was placed on administrative leave and then he chose to…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f65e76832c9d46c4df4ab5ddd96e5a48f84691ac/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">You Need to Start a Tiny Tradition. Here’s How to Make It Stick</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Every Halloween, Bonnie King eats manicotti. It has no obvious connection to the holiday, which her husband likes to point out. He makes it for her anyway. The tradition started when King, a licensed professional counselor in Frisco, Texas, was single and had no Halloween plans: She made a recipe her mom had given her, watched scary movies, and had such a good time that she decided she’d like to do that again. “I was just like, this has to happen every year,” she s…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Why the Entire Police F…</text>
+      <text hint-style="caption">You Need to Start a Tin…</text>
     </binding>
   </visual>
 </tile>
