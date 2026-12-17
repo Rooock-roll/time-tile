@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@19d9acc54e799c9a34942dd22ffbb17b0b4bb13b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0f567fe6454d3cecdc6ca4af8ccd4be2c1da22e/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@19d9acc54e799c9a34942dd22ffbb17b0b4bb13b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0f567fe6454d3cecdc6ca4af8ccd4be2c1da22e/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@19d9acc54e799c9a34942dd22ffbb17b0b4bb13b/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0f567fe6454d3cecdc6ca4af8ccd4be2c1da22e/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on others as lawmakers pressed him over the widening Nvidia scandal and the suspected diversion of billions of dollars worth of advanced AI chips to China. “I will not sit quietly while I am called soft on national security,” Lutnick said in his opening statement. “This Administration ⁠inherited a dire situ…</text>
     </binding>
