@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09a0d3aa2ddb09a68ecb6c794be77a88e4d61487/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96c3c93a5618f55f9af6576c247077baf8ee9249/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">U.S. House Votes to Override Trump's Veto of Epstein Files Bill in Public Rebuke</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09a0d3aa2ddb09a68ecb6c794be77a88e4d61487/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96c3c93a5618f55f9af6576c247077baf8ee9249/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">U.S. House Votes to Override Trump's Veto of Epstein Files Bill in Public Rebuke</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. House of Representatives on Thursday voted to override President Donald Trump 's veto on a bill that aimed to force his Administration to release more file…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@09a0d3aa2ddb09a68ecb6c794be77a88e4d61487/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on others as lawmakers pressed him over the widening Nvidia scandal and the suspected diversion of billions of dollars worth of advanced AI chips to China. “I will not sit quietly while I am called soft on national security,” Lutnick said in his opening statement. “This Administration ⁠inherited a dire situ…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96c3c93a5618f55f9af6576c247077baf8ee9249/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">U.S. House Votes to Override Trump's Veto of Epstein Files Bill in Public Rebuke</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. House of Representatives on Thursday voted to override President Donald Trump 's veto on a bill that aimed to force his Administration to release more files related to the late convicted sex offender Jeffrey Epstein. In a resounding public rebuke of the President, the House voted overwhelmingly with a count of 415-5 to block Trump's highly-criticized veto of the Epstein Files Transparency Act II. It now goes to the upper chamber of Congress, where Senate R…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">'You’re Hurting Your Co…</text>
+      <text hint-style="caption">U.S. House Votes to Ove…</text>
     </binding>
   </visual>
 </tile>
