@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-17T10:15:53.785560+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-17T10:31:01.872140+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "‘More Focused on Surviving Than Celebrating’: Across Asia, Holiday Festivities See Cutbacks Amid Rising Prices",
     "Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity",
     "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?",
     "You Can Now Test Your Blood for Dozens of Cancers",
-    "Jacky Liang and the Value of Life in America",
-    "The Heartwarming True Story Behind Give Me Some Sugah"
+    "Jacky Liang and the Value of Life in America"
   ],
   "articles": [
+    {
+      "title": "‘More Focused on Surviving Than Celebrating’: Across Asia, Holiday Festivities See Cutbacks Amid Rising Prices",
+      "summary": "Kentucky Fried Chicken, the fast-food chain that has become a hallmark of Japanese families’ Christmas feasts, put out a sobering holiday message : “We’re skipping Christmas this year.” The slogan, meant to encourage people to celebrate early and avoid the Christmas Day crowd, has been featured on billboards and in train station advertisements in Tokyo, Osaka, and Nagoya since Nov. 30. “It’s OK to celebrate before the 24th, on a weekday, or even alone,” the company said in its campaign. The tagline might seem to la",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e23f900edd4e14c/6b23a9c4268d41611fe14f2a/xmas_poster.jpg?branch=production"
+    },
     {
       "title": "Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity",
       "summary": "Unaccustomed Earth is an unwieldy title for a family drama described in its publicity materials as “ epic, soapy, and culturally rich .” There’s a simple explanation for this mismatch. The eight-episode Netflix series set within the Indian American community of Cambridge, Mass., loosely adapts Jhumpa Lahiri ’s beloved 2008 short-story collection of the same name, which opens with a poetic epigraph from Nathaniel Hawthorne: \"Human nature will not flourish, any more than a potato, if it be planted and replanted, for ",
@@ -29,11 +34,6 @@
       "title": "Jacky Liang and the Value of Life in America",
       "summary": "The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated controversy over questions that have long troubled American society around crime and punishment, parenting and accountability, childhood and monstrosity, and race and violence. Underlying all of these is another pair of divisive questions: How do we value life? And what is justice? Liang was an immigrant working as a chef and supporting a family in China, inc",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3059e380313a95c3/6b22e20972b8cddcb21dfd19/Jacky-Liang-memoria.jpg?branch=production"
-    },
-    {
-      "title": "The Heartwarming True Story Behind Give Me Some Sugah",
-      "summary": "When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for roles in Empire and Why Did I Get Married?, makes her feature film directorial debut with Give Me Some Sugah , now on Netflix, starring Taraji P. Henson as Lindsey. The story follows the Chicago bakery owner as she discovers, nearly 15 years after opening her bakery, that the son she gave up for adoption when she was 17 was looking for her. And in a twist of",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2b94c69f2c1cf82/6b229f865c5be6074fc9a625/Give_Me_Some_Sugah_n_01_31_27_03.png?branch=production"
     }
   ]
 }
