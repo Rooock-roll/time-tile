@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1995ea0087cc7091a03fdcd8b0cfeea46639c2f1/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d92d654cff8974fbb9298d93ca56a1264eec8f29/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1995ea0087cc7091a03fdcd8b0cfeea46639c2f1/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d92d654cff8974fbb9298d93ca56a1264eec8f29/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Unaccustomed Earth is an unwieldy title for a family drama described in its publicity materials as “ epic, soapy, and culturally rich .” There’s a simple explanatio…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1995ea0087cc7091a03fdcd8b0cfeea46639c2f1/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d92d654cff8974fbb9298d93ca56a1264eec8f29/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Unaccustomed Earth is an unwieldy title for a family drama described in its publicity materials as “ epic, soapy, and culturally rich .” There’s a simple explanation for this mismatch. The eight-episode Netflix series set within the Indian American community of Cambridge, Mass., loosely adapts Jhumpa Lahiri ’s beloved 2008 short-story collection of the same name, which opens with a poetic epigraph from Nathaniel Hawthorne: &quot;Human nature will not flourish, any more …</text>
     </binding>
