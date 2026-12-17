@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@855212520198a913c230679fb73cf039edd81027/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f594c59a7d9c655f5a8564aa5835e9c749a5ca31/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@855212520198a913c230679fb73cf039edd81027/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f594c59a7d9c655f5a8564aa5835e9c749a5ca31/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">America is in two AI races. On Nov. 3, voters upended both. The first AI race, the one that gets the most visibility, is the race to build superintelligence. The se…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@855212520198a913c230679fb73cf039edd81027/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f594c59a7d9c655f5a8564aa5835e9c749a5ca31/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">America is in two AI races. On Nov. 3, voters upended both. The first AI race, the one that gets the most visibility, is the race to build superintelligence. The second race, perhaps the more consequential, is to capture the most economic value. In 41 local ballot measures across 10 states, in red towns and blue ones, voters sided against new data centers 40 times . Two days later, on Nov 5., the S&amp;P 500 fell 4.4% , erasing about $2.9 trillion in market value, the …</text>
     </binding>
