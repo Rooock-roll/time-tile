@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-17T08:16:15.272473+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-17T08:31:11.173339+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity",
     "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?",
     "You Can Now Test Your Blood for Dozens of Cancers",
     "Jacky Liang and the Value of Life in America",
-    "The Heartwarming True Story Behind Give Me Some Sugah",
-    "The 3,000-Year-Old Law That Could Tame AI"
+    "The Heartwarming True Story Behind Give Me Some Sugah"
   ],
   "articles": [
+    {
+      "title": "Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity",
+      "summary": "Unaccustomed Earth is an unwieldy title for a family drama described in its publicity materials as “ epic, soapy, and culturally rich .” There’s a simple explanation for this mismatch. The eight-episode Netflix series set within the Indian American community of Cambridge, Mass., loosely adapts Jhumpa Lahiri ’s beloved 2008 short-story collection of the same name, which opens with a poetic epigraph from Nathaniel Hawthorne: \"Human nature will not flourish, any more than a potato, if it be planted and replanted, for ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8f1a4d4d1e056b22/6b216b70e3634418fa6fb08f/Unaccustomed_Earth_n_S1_E4_00_17_20_07r.jpg?branch=production"
+    },
     {
       "title": "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?",
       "summary": "Most U.S. adults believe that America is ready to elect its first woman President, according to a POLITICO poll published Wednesday. The poll, which surveyed over 2,000 adults earlier this month, found that 51% of respondents said the country is ready to elect a woman as president, while 31% said it is not and the remaining 18% were unsure. A majority of respondents (52%) also said they believe the first female President will be a Democrat. But with several prominent Democratic women ruling out a run, it raises the",
@@ -29,11 +34,6 @@
       "title": "The Heartwarming True Story Behind Give Me Some Sugah",
       "summary": "When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for roles in Empire and Why Did I Get Married?, makes her feature film directorial debut with Give Me Some Sugah , now on Netflix, starring Taraji P. Henson as Lindsey. The story follows the Chicago bakery owner as she discovers, nearly 15 years after opening her bakery, that the son she gave up for adoption when she was 17 was looking for her. And in a twist of",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2b94c69f2c1cf82/6b229f865c5be6074fc9a625/Give_Me_Some_Sugah_n_01_31_27_03.png?branch=production"
-    },
-    {
-      "title": "The 3,000-Year-Old Law That Could Tame AI",
-      "summary": "Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly behind. In Washington and Brussels, stalled bills and shifting enforcement deadlines are widely seen as proof that modern lawmakers are fundamentally outmatched. As Capitol Hill gears up to debate federal AI oversight, lawmakers have an opportunity to challenge that assumption and learn from the unintended complexities of Europe’s approach. But this conve",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf901176cacee7ab3/6b22aa48e3634417c16fc3a0/AI-Bull-Regulation.jpg?branch=production"
     }
   ]
 }
