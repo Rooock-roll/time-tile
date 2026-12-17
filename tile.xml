@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9eaa60dd08b172621563efefa842a44dda87c218/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b38e905637c86f85db3b266da23ea849ec9a34f/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Heartwarming True Story Behind Give Me Some Sugah</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9eaa60dd08b172621563efefa842a44dda87c218/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b38e905637c86f85db3b266da23ea849ec9a34f/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Heartwarming True Story Behind Give Me Some Sugah</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for role…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9eaa60dd08b172621563efefa842a44dda87c218/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b38e905637c86f85db3b266da23ea849ec9a34f/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Heartwarming True Story Behind Give Me Some Sugah</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">When Tasha Smith saw Lenore Lindsay’s story on social media, “It literally took my heart and my breath away,” she recalls. The TV director and actor, known for roles in Empire and Why Did I Get Married?, makes her feature film directorial debut with Give Me Some Sugah , now on Netflix, starring Taraji P. Henson as Lindsey. The story follows the Chicago bakery owner as she discovers, nearly 15 years after opening her bakery, that the son she gave up for adoption whe…</text>
     </binding>
