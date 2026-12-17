@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-17T11:45:48.403576+00:00",
+  "updated": "2026-12-17T12:01:23.937138+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Why Families Should Be Invited to Work Holiday Parties",
+    "America Could Win the AI Race and Still Lose the AI Economy",
     "‘More Focused on Surviving Than Celebrating’: Across Asia, Holiday Festivities See Cutbacks Amid Rising Prices",
     "Netflix’s Unaccustomed Earth Is a Frustratingly Flat Missed Opportunity",
-    "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?",
-    "You Can Now Test Your Blood for Dozens of Cancers",
-    "Jacky Liang and the Value of Life in America"
+    "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?"
   ],
   "articles": [
+    {
+      "title": "Why Families Should Be Invited to Work Holiday Parties",
+      "summary": "‘Tis the season for company holiday parties. This year, employers should invite employees’ families to join in on the celebrations. While the habit of giving staffers plus-ones to holiday parties has fallen out of vogue in recent years, doing so can be a savvy business strategy. Many of us already work far more than 40 hours per week. In a 2026 Pew survey , the majority of working parents, 60%, said they don’t get to spend enough time with their kids. Hosting a holiday party during non-work hours asks employees to ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8fc09aac2d66bdf8/6b22f7f4b3584d2cdc9dc6ad/work-office-party-holidays-family.jpg?branch=production"
+    },
+    {
+      "title": "America Could Win the AI Race and Still Lose the AI Economy",
+      "summary": "America is in two AI races. On Nov. 3, voters upended both. The first AI race, the one that gets the most visibility, is the race to build superintelligence. The second race, perhaps the more consequential, is to capture the most economic value. In 41 local ballot measures across 10 states, in red towns and blue ones, voters sided against new data centers 40 times . Two days later, on Nov 5., the S&P 500 fell 4.4% , erasing about $2.9 trillion in market value, the largest one-day dollar loss on record. For more tha",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt76d863d8411817c7/6b2334a9b237a75157254fce/Two-AI-Races.jpg?branch=production"
+    },
     {
       "title": "‘More Focused on Surviving Than Celebrating’: Across Asia, Holiday Festivities See Cutbacks Amid Rising Prices",
       "summary": "Kentucky Fried Chicken, the fast-food chain that has become a hallmark of Japanese families’ Christmas feasts, put out a sobering holiday message : “We’re skipping Christmas this year.” The slogan, meant to encourage people to celebrate early and avoid the Christmas Day crowd, has been featured on billboards and in train station advertisements in Tokyo, Osaka, and Nagoya since Nov. 30. “It’s OK to celebrate before the 24th, on a weekday, or even alone,” the company said in its campaign. The tagline might seem to la",
@@ -24,16 +34,6 @@
       "title": "Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?",
       "summary": "Most U.S. adults believe that America is ready to elect its first woman President, according to a POLITICO poll published Wednesday. The poll, which surveyed over 2,000 adults earlier this month, found that 51% of respondents said the country is ready to elect a woman as president, while 31% said it is not and the remaining 18% were unsure. A majority of respondents (52%) also said they believe the first female President will be a Democrat. But with several prominent Democratic women ruling out a run, it raises the",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt57aa5ff6dcb2de2f/6b22fda4f45c3b731caa8a51/GettyImages-2303137783.jpg?branch=production"
-    },
-    {
-      "title": "You Can Now Test Your Blood for Dozens of Cancers",
-      "summary": "Detecting cancer early is the gold standard for managing the disease. In general, the earlier malignancies are caught, the easier they are to treat—and the more likely people are to avoid serious illness. But the reality is that only a handful of cancers can be screened and picked up before symptoms start; cancers without routine screening tests currently make up 70% of cancer deaths in the U.S. That could be changing, after the U.S. Food and Drug Administration (FDA) approved the first multi-cancer blood test on D",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt27dc28b60d7eee7c/6b22e88a268d417d98e14322/GRAIL-October-2026_MCDT-13-1.jpg?branch=production"
-    },
-    {
-      "title": "Jacky Liang and the Value of Life in America",
-      "summary": "The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated controversy over questions that have long troubled American society around crime and punishment, parenting and accountability, childhood and monstrosity, and race and violence. Underlying all of these is another pair of divisive questions: How do we value life? And what is justice? Liang was an immigrant working as a chef and supporting a family in China, inc",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3059e380313a95c3/6b22e20972b8cddcb21dfd19/Jacky-Liang-memoria.jpg?branch=production"
     }
   ]
 }
