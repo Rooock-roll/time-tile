@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f74afc112d3972da9ce0a7f61825778b9322cb09/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">You Can Now Test Your Blood for Dozens of Cancers</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f74afc112d3972da9ce0a7f61825778b9322cb09/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">You Can Now Test Your Blood for Dozens of Cancers</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Detecting cancer early is the gold standard for managing the disease. In general, the earlier malignancies are caught, the easier they are to treat—and the more lik…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated contr…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f74afc112d3972da9ce0a7f61825778b9322cb09/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">You Can Now Test Your Blood for Dozens of Cancers</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Detecting cancer early is the gold standard for managing the disease. In general, the earlier malignancies are caught, the easier they are to treat—and the more likely people are to avoid serious illness. But the reality is that only a handful of cancers can be screened and picked up before symptoms start; cancers without routine screening tests currently make up 70% of cancer deaths in the U.S. That could be changing, after the U.S. Food and Drug Administration (F…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated controversy over questions that have long troubled American society around crime and punishment, parenting and accountability, childhood and monstrosity, and race and violence. Underlying all of these is another pair of divisive questions: How do we value life? And what is justice? Liang was an immigrant work…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">You Can Now Test Your B…</text>
+      <text hint-style="caption">Jacky Liang and the Val…</text>
     </binding>
   </visual>
 </tile>
