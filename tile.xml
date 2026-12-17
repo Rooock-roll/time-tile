@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2863d49bf6a37f6b2c0309fd8dd357d9dafd71bf/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0600473f5d03a20c6a7ff3cffeb0af541af8ec0d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2863d49bf6a37f6b2c0309fd8dd357d9dafd71bf/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly b…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0600473f5d03a20c6a7ff3cffeb0af541af8ec0d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Most U.S. adults believe that America is ready to elect its first woman President, according to a POLITICO poll published Wednesday. The poll, which surveyed over 2…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2863d49bf6a37f6b2c0309fd8dd357d9dafd71bf/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 3,000-Year-Old Law That Could Tame AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Across the world’s capitals, a familiar anxiety has hardened into conventional wisdom: artificial intelligence is racing ahead, while regulation crawls helplessly behind. In Washington and Brussels, stalled bills and shifting enforcement deadlines are widely seen as proof that modern lawmakers are fundamentally outmatched. As Capitol Hill gears up to debate federal AI oversight, lawmakers have an opportunity to challenge that assumption and learn from the unintende…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0600473f5d03a20c6a7ff3cffeb0af541af8ec0d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Most U.S. adults believe that America is ready to elect its first woman President, according to a POLITICO poll published Wednesday. The poll, which surveyed over 2,000 adults earlier this month, found that 51% of respondents said the country is ready to elect a woman as president, while 31% said it is not and the remaining 18% were unsure. A majority of respondents (52%) also said they believe the first female President will be a Democrat. But with several promine…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 3,000-Year-Old Law …</text>
+      <text hint-style="caption">Most Americans Say the …</text>
     </binding>
   </visual>
 </tile>
