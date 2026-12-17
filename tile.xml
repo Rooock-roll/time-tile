@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c26cc81b7a29565b629871717808d648aa92614/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0cd0884f2c761a95688e47bd9cc1ea5a3877e5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c26cc81b7a29565b629871717808d648aa92614/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0cd0884f2c761a95688e47bd9cc1ea5a3877e5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commerce Secretary Howard Lutnick on Thursday appeared at a hearing before Senators to face a grilling over the widening Nvidia scandal , which has raised questions…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c26cc81b7a29565b629871717808d648aa92614/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0cd0884f2c761a95688e47bd9cc1ea5a3877e5a3/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commerce Secretary Howard Lutnick on Thursday appeared at a hearing before Senators to face a grilling over the widening Nvidia scandal , which has raised questions into how billions of dollars worth of advanced American AI chips were reportedly diverted to China. “I will not sit quietly while I am called soft on national security,” Lutnick said in his opening statement. &quot;This Administration ⁠inherited a dire situation.” In prepared remarks, Lutnick insisted that e…</text>
     </binding>
