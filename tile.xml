@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@da6705668f7d951f422abcee73cbf58a1ab3b8e9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a77e98ec1345343056a95e3fde093e480fd6ba55/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@da6705668f7d951f422abcee73cbf58a1ab3b8e9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a77e98ec1345343056a95e3fde093e480fd6ba55/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. Congress on Thursday voted overwhelmingly to override President Donald Trump’s veto of the Epstein Files Transparency Act II, forcing the measure into law.…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@da6705668f7d951f422abcee73cbf58a1ab3b8e9/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a77e98ec1345343056a95e3fde093e480fd6ba55/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. Congress on Thursday voted overwhelmingly to override President Donald Trump’s veto of the Epstein Files Transparency Act II, forcing the measure into law. The Senate's 98-1 vote soared passed the two-thirds majority threshold needed to override a presidential veto. It came just hours after the House of Representatives' 415-5 vote. In the House, the five Representatives who voted against overriding the presidential veto all belong to the Republican Party. …</text>
     </binding>
