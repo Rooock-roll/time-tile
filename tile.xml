@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ea213df1577fe286499de767537c62a765ef032/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bfb8f3abc39fd4fab10398e5267512a7d2abc261/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Families Should Be Invited to Work Holiday Parties</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ea213df1577fe286499de767537c62a765ef032/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bfb8f3abc39fd4fab10398e5267512a7d2abc261/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Families Should Be Invited to Work Holiday Parties</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">‘Tis the season for company holiday parties. This year, employers should invite employees’ families to join in on the celebrations. While the habit of giving staffe…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ea213df1577fe286499de767537c62a765ef032/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bfb8f3abc39fd4fab10398e5267512a7d2abc261/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Families Should Be Invited to Work Holiday Parties</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">‘Tis the season for company holiday parties. This year, employers should invite employees’ families to join in on the celebrations. While the habit of giving staffers plus-ones to holiday parties has fallen out of vogue in recent years, doing so can be a savvy business strategy. Many of us already work far more than 40 hours per week. In a 2026 Pew survey , the majority of working parents, 60%, said they don’t get to spend enough time with their kids. Hosting a hol…</text>
     </binding>
