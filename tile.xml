@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df9c33248442b434c47a4f1008f4e1dfb97b7737/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f0d276ddcfa64c822cb157000d9b8e76ff781e4/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df9c33248442b434c47a4f1008f4e1dfb97b7737/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">America is in two AI races. On Nov. 3, voters upended both. The first AI race, the one that gets the most visibility, is the race to build superintelligence. The se…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f0d276ddcfa64c822cb157000d9b8e76ff781e4/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commerce Secretary Howard Lutnick on Thursday appeared at a hearing before Senators to face a grilling over the widening Nvidia scandal , which has raised questions…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df9c33248442b434c47a4f1008f4e1dfb97b7737/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">America Could Win the AI Race and Still Lose the AI Economy</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">America is in two AI races. On Nov. 3, voters upended both. The first AI race, the one that gets the most visibility, is the race to build superintelligence. The second race, perhaps the more consequential, is to capture the most economic value. In 41 local ballot measures across 10 states, in red towns and blue ones, voters sided against new data centers 40 times . Two days later, on Nov 5., the S&amp;P 500 fell 4.4% , erasing about $2.9 trillion in market value, the …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f0d276ddcfa64c822cb157000d9b8e76ff781e4/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commerce Secretary Howard Lutnick on Thursday appeared at a hearing before Senators to face a grilling over the widening Nvidia scandal , which has raised questions into how billions of dollars worth of advanced American AI chips were reportedly diverted to China. “I will not sit quietly while I am called soft on national security,” Lutnick said in his opening statement. &quot;This Administration ⁠inherited a dire situation.” In prepared remarks, Lutnick insisted that e…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">America Could Win the A…</text>
+      <text hint-style="caption">Lutnick Defends Record …</text>
     </binding>
   </visual>
 </tile>
