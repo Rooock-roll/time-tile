@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e61a7530c8e64397e3f7af067c0805add24d73f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Pitt Will Put Its Doctors to the Test in Season 3</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e75202c3da7ecc79cd83f41db4da4e68420788b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Breaking Down the Ending of Netflix's Dystopian Japanese Drama Quiztopia</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e61a7530c8e64397e3f7af067c0805add24d73f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Pitt Will Put Its Doctors to the Test in Season 3</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A doctor stalks down the hallway of Pittsburgh Trauma Medical Center, past more than $1 million of medical equipment, all of it functional save the X-ray machine an…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e75202c3da7ecc79cd83f41db4da4e68420788b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Breaking Down the Ending of Netflix's Dystopian Japanese Drama Quiztopia</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Quiztopia , Netflix’s latest foreign-language dystopian drama offering, is what The Hunger Games might have looked like if Suzanne Collins had decided to make Caesa…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7e61a7530c8e64397e3f7af067c0805add24d73f/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Pitt Will Put Its Doctors to the Test in Season 3</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A doctor stalks down the hallway of Pittsburgh Trauma Medical Center, past more than $1 million of medical equipment, all of it functional save the X-ray machine and the defibrillator. His colleague jogs after him by lockers stuffed with winter coats to help conjure a chilly day in Pennsylvania out of a balmy November afternoon on the Burbank, Calif., soundstage where Season 3 of The Pitt is being filmed. Dressed in scrubs in case I stray into a shot, I watch Gerra…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e75202c3da7ecc79cd83f41db4da4e68420788b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Breaking Down the Ending of Netflix's Dystopian Japanese Drama Quiztopia</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Quiztopia , Netflix’s latest foreign-language dystopian drama offering, is what The Hunger Games might have looked like if Suzanne Collins had decided to make Caesar Flickerman a protagonist, though the show’s source material actually predates that franchise . Based on Kokumin Kuizi , a popular manga by Reiichi Sugimoto and Shinkichi Kato originally released in 1993, the Japanese-language series imagines an alternate Japan where a televised quiz show called Quiztop…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Pitt Will Put Its D…</text>
+      <text hint-style="caption">Breaking Down the Endin…</text>
     </binding>
   </visual>
 </tile>
