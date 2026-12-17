@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@37c247d18bdeeabc678bd4f9b030e5317c339582/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@37c247d18bdeeabc678bd4f9b030e5317c339582/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated contr…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@68f421ef66ed8e1702aabf80dd5d2643bf49aa25/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@37c247d18bdeeabc678bd4f9b030e5317c339582/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Jacky Liang and the Value of Life in America</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The deadly beating of Jie Cai “Jacky” Liang , allegedly by three minors in Brooklyn this December, has garnered international attention. It has also generated controversy over questions that have long troubled American society around crime and punishment, parenting and accountability, childhood and monstrosity, and race and violence. Underlying all of these is another pair of divisive questions: How do we value life? And what is justice? Liang was an immigrant work…</text>
     </binding>
