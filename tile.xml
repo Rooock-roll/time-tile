@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@618fde3f28fc3ff5a5609e5cca849f9629d83431/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What 2026 Revealed About the Future of Climate Change</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@32737eca972fe50caffe454ce7b509b21e032512/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@618fde3f28fc3ff5a5609e5cca849f9629d83431/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What 2026 Revealed About the Future of Climate Change</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">I keep thinking back to June, when I was in London for the city’s Climate Action Week . It felt a bit like a chapter from a futuristic science-fiction novel. London…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@32737eca972fe50caffe454ce7b509b21e032512/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@618fde3f28fc3ff5a5609e5cca849f9629d83431/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What 2026 Revealed About the Future of Climate Change</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">I keep thinking back to June, when I was in London for the city’s Climate Action Week . It felt a bit like a chapter from a futuristic science-fiction novel. London Underground subways crawled to a near halt in light of engineers’ concerns that tracks might expand and buckle under stifling temperatures. The city’s ambulance service had its busiest day ever, beating the COVID record, as heat stress exacerbated other health conditions. An event focused on preparing c…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@32737eca972fe50caffe454ce7b509b21e032512/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on other members of President Trump’s cabinet as lawmakers pressed him over the widening Nvidia scandal and the suspected diversion of billions of dollars worth of advanced AI chips to China. “I will not sit quietly while I am called soft on national security,” Lutnick said during his three-hour-long testim…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What 2026 Revealed Abou…</text>
+      <text hint-style="caption">'You’re Hurting Your Co…</text>
     </binding>
   </visual>
 </tile>
