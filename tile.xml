@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ab26a673107db10ad9d0b02d1a891a75f049bb25/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6ab9fe554f640ecd2db1170066e8e228f93c548/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Five Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ab26a673107db10ad9d0b02d1a891a75f049bb25/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6ab9fe554f640ecd2db1170066e8e228f93c548/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Five Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The U.S. House of Representatives voted overwhelmingly on Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II . The 415-5 vo…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ab26a673107db10ad9d0b02d1a891a75f049bb25/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b6ab9fe554f640ecd2db1170066e8e228f93c548/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Five Republicans Who Voted Against Overriding Trump’s Epstein Files Veto</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The U.S. House of Representatives voted overwhelmingly on Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II . The 415-5 vote soared past the two-thirds majority needed to override a presidential veto and the matter is now being voted on in the Senate. No Democratic or Independent Representatives voted against overriding Trump’s veto, while 12 House members did not vote. The five lawmakers who voted against overriding the pr…</text>
     </binding>
