@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@63610be592a6e91c0191f0155d80a39c6de36813/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@709df939711e2b0e7d1f1c8bccc94d285a547a93/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Biggest Space Stories Of The Year—And Some You May Have Missed</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@63610be592a6e91c0191f0155d80a39c6de36813/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@709df939711e2b0e7d1f1c8bccc94d285a547a93/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Biggest Space Stories Of The Year—And Some You May Have Missed</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Space travel has seen some landmark years. There’s 1957, when Sputnik became the first artificial satellite; 1961 when Yuri Gagarin became the first human in space;…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@63610be592a6e91c0191f0155d80a39c6de36813/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@709df939711e2b0e7d1f1c8bccc94d285a547a93/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Biggest Space Stories Of The Year—And Some You May Have Missed</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Space travel has seen some landmark years. There’s 1957, when Sputnik became the first artificial satellite; 1961 when Yuri Gagarin became the first human in space; 1968 when Apollo 8 first reached the moon; 1969, when Apollo 11 landed there. The year just ending hasn’t been quite as history-making, but that doesn’t mean 2026 hasn’t been a momentous stretch all the same. From the Artemis II launch and dazzling milky way images to rocket explosions and exploring Mar…</text>
     </binding>
