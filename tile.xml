@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80783d4fb6ced4743e2e4123c074492939d3a2e2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c9a703ac0e9fa1a890631c10594c3e149222c3b4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80783d4fb6ced4743e2e4123c074492939d3a2e2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c9a703ac0e9fa1a890631c10594c3e149222c3b4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Imran Khan had a dream . The Pakistani sporting icon turned Prime Minister would talk eagerly to his sons, Sulaiman and Kasim, about escaping the political circus f…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@80783d4fb6ced4743e2e4123c074492939d3a2e2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c9a703ac0e9fa1a890631c10594c3e149222c3b4/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Imran Khan had a dream . The Pakistani sporting icon turned Prime Minister would talk eagerly to his sons, Sulaiman and Kasim, about escaping the political circus for a road trip through remote Central Asia, hunting for relics of its glorious past. “He’s a massive history buff,” Kasim tells TIME. “He always had this idea that we would go with a metal detector and find old weapons and things from ancient battles.” That adventure now looks impossibly remote, with Kha…</text>
     </binding>
