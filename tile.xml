@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95af7c439095d79c7beec2ccc5cd4aa5400ed75a/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d4c6e07c9ec43742ec3bd05fa41ae218b6324e58/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump, Xi, and the Limits of Great Power Summits</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95af7c439095d79c7beec2ccc5cd4aa5400ed75a/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d4c6e07c9ec43742ec3bd05fa41ae218b6324e58/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump, Xi, and the Limits of Great Power Summits</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Leaders of great powers should be able to communicate clearly with one another. President Donald Trump and President Xi Jinping of China have had enough opportuniti…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95af7c439095d79c7beec2ccc5cd4aa5400ed75a/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d4c6e07c9ec43742ec3bd05fa41ae218b6324e58/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump, Xi, and the Limits of Great Power Summits</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Leaders of great powers should be able to communicate clearly with one another. President Donald Trump and President Xi Jinping of China have had enough opportunities to do so. This year alone, they have met four times, twice in China and twice in the United States. But the two leaders have remarkably little to show for this flurry of summits. Their encounters have demonstrated, once again, that smiles and handshakes cannot on their own resolve the deep-seated diff…</text>
     </binding>
