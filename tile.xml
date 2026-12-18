@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2328f089dad34680584261701b41c01592f0f768/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How to Grapple With the Coming Sci-Fi Future</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43bd9db8f7af5eb0210f465e53e9c950237e5bc6/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2328f089dad34680584261701b41c01592f0f768/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How to Grapple With the Coming Sci-Fi Future</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but a…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43bd9db8f7af5eb0210f465e53e9c950237e5bc6/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2328f089dad34680584261701b41c01592f0f768/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How to Grapple With the Coming Sci-Fi Future</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction h…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@43bd9db8f7af5eb0210f465e53e9c950237e5bc6/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and consumer data and rankings. This list identifies the most innovative, impactful, and growing companies in EdTech, which have established themselves as leaders in the industry. Companies that focus primarily on developing and providing education technology are encouraged to submit applications as part of …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">How to Grapple With the…</text>
+      <text hint-style="caption">TIME Is Looking For the…</text>
     </binding>
   </visual>
 </tile>
