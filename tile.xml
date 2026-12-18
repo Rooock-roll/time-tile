@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd176f66cd91f6a49bd2a01313ea6f96ac8caf6a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned wi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd176f66cd91f6a49bd2a01313ea6f96ac8caf6a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construct…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd176f66cd91f6a49bd2a01313ea6f96ac8caf6a/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the individuals who rely on them as truth. That’s the delicate tragedy at the heart of La Gradiva, French filmmaker Marine Atlan’s debut fiction feature, a story about teenagers feeling their way along even when circumstances are stacked against them. It’s a gentle but lush film , one you can sink into. The…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Next Congress Must …</text>
+      <text hint-style="caption">In La Gradiva, French T…</text>
     </binding>
   </visual>
 </tile>

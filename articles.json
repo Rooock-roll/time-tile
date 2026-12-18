@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-18T19:01:11.766360+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-18T19:15:49.567271+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew",
     "How to Grapple With the Coming Sci-Fi Future",
     "TIME Is Looking For the World's Top EdTech Companies of 2027",
     "The Next Congress Must Confront AI’s Hidden Health Costs",
-    "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
-    "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive"
+    "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday"
   ],
   "articles": [
+    {
+      "title": "In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew",
+      "summary": "There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the individuals who rely on them as truth. That’s the delicate tragedy at the heart of La Gradiva, French filmmaker Marine Atlan’s debut fiction feature, a story about teenagers feeling their way along even when circumstances are stacked against them. It’s a gentle but lush film , one you can sink into. These kids' anxieties and fears may not be the exact o",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfbe284816344db7/6b254d543bea45af197e1b7c/5_LA_GRADIVA_STILL_TONY-JAMES_(c)_Films_du_poisson_Bibi_Film_TV_Arte_France_Cinema.jpg?branch=production"
+    },
     {
       "title": "How to Grapple With the Coming Sci-Fi Future",
       "summary": "For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction had imagined it would become. Today, however, that r",
@@ -29,11 +34,6 @@
       "title": "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
       "summary": "The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again in the sequel. But Avengers: Doomsday is, as the name suggests, a little different. The 39th movie in the MCU, which also serves as a sequel to several Disney+ TV shows , has dozens of superheroes gathering to stop a multiverse-ending threat. It should not be a surprise that not everybody makes it out of this movie in one piece. Inspired by the 1980s com",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0ae4c2909f67b5a3/6b22c391b237a798be254acc/XFT2760_comp_ILM_v0008.1027.jpg?branch=production"
-    },
-    {
-      "title": "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
-      "summary": "Imran Khan had a dream . The Pakistani sporting icon turned Prime Minister would talk eagerly to his sons, Sulaiman and Kasim, about escaping the political circus for a road trip through remote Central Asia, hunting for relics of its glorious past. “He’s a massive history buff,” Kasim tells TIME. “He always had this idea that we would go with a metal detector and find old weapons and things from ancient battles.” That adventure now looks impossibly remote, with Khan locked in his own battle, seemingly for survival.",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte6ae19b842e3ca12/6b243b5c86f35f08a3c466d5/GettyImages-541264742.jpg?branch=production"
     }
   ]
 }
