@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2dc9ba65041faf2aba847c5da77badaabb9c36f5/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What 2026 Revealed About the Creator Economy</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d64bc09a51804fc153b3a0a348b6c948343a4c5/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2dc9ba65041faf2aba847c5da77badaabb9c36f5/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What 2026 Revealed About the Creator Economy</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Nov. 7, Saturday Night Live recorded its highest viewership for a single episode in two years, with 5.6 million people tuning in. That night, the main draw was n…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d64bc09a51804fc153b3a0a348b6c948343a4c5/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters o…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2dc9ba65041faf2aba847c5da77badaabb9c36f5/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What 2026 Revealed About the Creator Economy</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Nov. 7, Saturday Night Live recorded its highest viewership for a single episode in two years, with 5.6 million people tuning in. That night, the main draw was not a Hollywood A-lister; it was Drew Desbordes, better known as Druski , a comedian and the first digital-native content creator to host the show in its 52 seasons. And he performed alongside a cast increasingly recruited not from sketch institutions but on the basis of their success on social media plat…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d64bc09a51804fc153b3a0a348b6c948343a4c5/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters of the century, Dune: Part Three , the epic conclusion to Denis Villeneuve's cinematic saga, is finally in theaters. Adapted from Frank Herbert's 1969 Dune sequel Dune Messiah —with some significant changes—the third film in the trilogy jumps ahead 19 years to explore how Paul ( Timothée Chalamet ), now p…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What 2026 Revealed Abou…</text>
+      <text hint-style="caption">Breaking Down the Poign…</text>
     </binding>
   </visual>
 </tile>
