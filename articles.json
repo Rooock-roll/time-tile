@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-18T05:31:03.197162+00:00",
+  "updated": "2026-12-18T05:46:03.350052+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
     "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
     "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
     "Trump, Xi, and the Limits of Great Power Summits",
-    "What 2026 Revealed About the Future of Climate Change",
-    "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal"
+    "What 2026 Revealed About the Future of Climate Change"
   ],
   "articles": [
+    {
+      "title": "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
+      "summary": "The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again in the sequel. But Avengers: Doomsday is, as the name suggests, a little different. The 39th movie in the MCU, which also serves as a sequel to several Disney+ TV shows , has dozens of superheroes gathering to stop a multiverse-ending threat. It should not be a surprise that not everybody makes it out of this movie in one piece. Inspired by the 1980s com",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0ae4c2909f67b5a3/6b22c391b237a798be254acc/XFT2760_comp_ILM_v0008.1027.jpg?branch=production"
+    },
     {
       "title": "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
       "summary": "Imran Khan had a dream . The Pakistani sporting icon turned Prime Minister would talk eagerly to his sons, Sulaiman and Kasim, about escaping the political circus for a road trip through remote Central Asia, hunting for relics of its glorious past. “He’s a massive history buff,” Kasim tells TIME. “He always had this idea that we would go with a metal detector and find old weapons and things from ancient battles.” That adventure now looks impossibly remote, with Khan locked in his own battle, seemingly for survival.",
@@ -29,11 +34,6 @@
       "title": "What 2026 Revealed About the Future of Climate Change",
       "summary": "I keep thinking back to June, when I was in London for the city’s Climate Action Week . It felt a bit like a chapter from a futuristic science-fiction novel. London Underground subways crawled to a near halt in light of engineers’ concerns that tracks might expand and buckle under stifling temperatures. The city’s ambulance service had its busiest day ever, beating the COVID record, as heat stress exacerbated other health conditions. An event focused on preparing countries for extreme heat was canceled. The library",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad375285ac9d304/6aa7c22cf09d97266c900514/GettyImages-2293487411.jpg?branch=production"
-    },
-    {
-      "title": "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal",
-      "summary": "Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on other members of President Trump’s cabinet as lawmakers pressed him over the widening Nvidia scandal and the suspected diversion of billions of dollars worth of advanced AI chips to China. “I will not sit quietly while I am called soft on national security,” Lutnick said during his three-hour-long testimony. “This Administration ⁠inherited a dire situati",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcf22fbb57de760d9/6b23f58386f35f36aec4623d/GettyImages-2309642403.jpg?branch=production"
     }
   ]
 }
