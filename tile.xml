@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec6b7d8274d9c2d20e0ae7d9afbc02a5b75496e3/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b854c9049df1426722cb9689acf8a6de383116d1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec6b7d8274d9c2d20e0ae7d9afbc02a5b75496e3/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters o…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b854c9049df1426722cb9689acf8a6de383116d1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ec6b7d8274d9c2d20e0ae7d9afbc02a5b75496e3/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Breaking Down the Poignant Ending of Dune: Part Three</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters of the century, Dune: Part Three , the epic conclusion to Denis Villeneuve's cinematic saga, is finally in theaters. Adapted from Frank Herbert's 1969 Dune sequel Dune Messiah —with some significant changes—the third film in the trilogy jumps ahead 19 years to explore how Paul ( Timothée Chalamet ), now p…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b854c9049df1426722cb9689acf8a6de383116d1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the individuals who rely on them as truth. That’s the delicate tragedy at the heart of La Gradiva, French filmmaker Marine Atlan’s debut fiction feature, a story about teenagers feeling their way along even when circumstances are stacked against them. It’s a gentle but lush film , one you can sink into. The…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Breaking Down the Poign…</text>
+      <text hint-style="caption">In La Gradiva, French T…</text>
     </binding>
   </visual>
 </tile>
