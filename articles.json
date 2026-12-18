@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-18T19:49:37.009985+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-18T20:01:47.840655+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Avengers: Doomsday Totally Wastes Doom",
+    "What 2026 Revealed About the Creator Economy",
+    "Breaking Down the Poignant Ending of Dune: Part Three",
     "In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew",
-    "How to Grapple With the Coming Sci-Fi Future",
-    "TIME Is Looking For the World's Top EdTech Companies of 2027",
-    "The Next Congress Must Confront AI’s Hidden Health Costs",
-    "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday"
+    "How to Grapple With the Coming Sci-Fi Future"
   ],
   "articles": [
+    {
+      "title": "Avengers: Doomsday Totally Wastes Doom",
+      "summary": "Warning: This post contains spoilers for the Secret Wars comic and Avengers: Doomsday Doctor Doom , an iron-masked sorcerer-scientist-despot, is one of the greatest supervillains in comic book history, but you wouldn't know that from watching Avengers: Doomsday . The new movie in the Marvel Cinematic Universe so thoroughly mishandles its titular villain that complaints about the film’s adaptational choices go well beyond geeky criticism about fidelity to the comics. The MCU's take on Doom isn't just a disservice to",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta4473a485cbab5c2/6b258c0af14c3d9e5b342bf2/Avengers_TrailerPull_(1).jpg?branch=production"
+    },
+    {
+      "title": "What 2026 Revealed About the Creator Economy",
+      "summary": "On Nov. 7, Saturday Night Live recorded its highest viewership for a single episode in two years, with 5.6 million people tuning in. That night, the main draw was not a Hollywood A-lister; it was Drew Desbordes, better known as Druski , a comedian and the first digital-native content creator to host the show in its 52 seasons. And he performed alongside a cast increasingly recruited not from sketch institutions but on the basis of their success on social media platforms. Druski’s historic SNL debut—and its resoundi",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt60617e4cfce14e4f/6b25835f74697f44a27208e6/GettyImages-2303726388.jpg?branch=production"
+    },
+    {
+      "title": "Breaking Down the Poignant Ending of Dune: Part Three",
+      "summary": "Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters of the century, Dune: Part Three , the epic conclusion to Denis Villeneuve's cinematic saga, is finally in theaters. Adapted from Frank Herbert's 1969 Dune sequel Dune Messiah —with some significant changes—the third film in the trilogy jumps ahead 19 years to explore how Paul ( Timothée Chalamet ), now predominantly known as Muad'Dib, has transformed fro",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0e294124a92eb544/6b22bd9de3634476d76fc4ad/Dune-Part-Three-Zendaya.jpg?branch=production"
+    },
     {
       "title": "In La Gradiva, French Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew",
       "summary": "There are lies, and then there are personal fictions we invent to help us get through life. Sometimes they overlap, but generally the latter are harmful only to the individuals who rely on them as truth. That’s the delicate tragedy at the heart of La Gradiva, French filmmaker Marine Atlan’s debut fiction feature, a story about teenagers feeling their way along even when circumstances are stacked against them. It’s a gentle but lush film , one you can sink into. These kids' anxieties and fears may not be the exact o",
@@ -19,21 +34,6 @@
       "title": "How to Grapple With the Coming Sci-Fi Future",
       "summary": "For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction had imagined it would become. Today, however, that r",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc60b393345482494/6b24df9572b8cdd8851e1ae9/GettyImages-1742350323.jpg?branch=production"
-    },
-    {
-      "title": "TIME Is Looking For the World's Top EdTech Companies of 2027",
-      "summary": "In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and consumer data and rankings. This list identifies the most innovative, impactful, and growing companies in EdTech, which have established themselves as leaders in the industry. Companies that focus primarily on developing and providing education technology are encouraged to submit applications as part of the research phase. An application guarantees consi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69a59cd302e6ea2a/6998c6057323afd0482bc74a/Top-EdTech-companies-2025.jpg?branch=production"
-    },
-    {
-      "title": "The Next Congress Must Confront AI’s Hidden Health Costs",
-      "summary": "For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construction continues nationwide. The new crop of policymak",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltca62121060961a0f/6b244a0574697fc89f71f7dd/congress-ai-health.jpg?branch=production"
-    },
-    {
-      "title": "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
-      "summary": "The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again in the sequel. But Avengers: Doomsday is, as the name suggests, a little different. The 39th movie in the MCU, which also serves as a sequel to several Disney+ TV shows , has dozens of superheroes gathering to stop a multiverse-ending threat. It should not be a surprise that not everybody makes it out of this movie in one piece. Inspired by the 1980s com",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0ae4c2909f67b5a3/6b22c391b237a798be254acc/XFT2760_comp_ILM_v0008.1027.jpg?branch=production"
     }
   ]
 }
