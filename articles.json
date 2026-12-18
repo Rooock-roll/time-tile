@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-18T04:01:09.538839+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-18T04:16:05.086812+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
     "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
     "Trump, Xi, and the Limits of Great Power Summits",
     "What 2026 Revealed About the Future of Climate Change",
-    "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal",
-    "New Epstein Files Bill Becomes Law After Congress Unites to Override Trump's Veto"
+    "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal"
   ],
   "articles": [
+    {
+      "title": "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
+      "summary": "Imran Khan had a dream . The Pakistani sporting icon turned Prime Minister would talk eagerly to his sons, Sulaiman and Kasim, about escaping the political circus for a road trip through remote Central Asia, hunting for relics of its glorious past. “He’s a massive history buff,” Kasim tells TIME. “He always had this idea that we would go with a metal detector and find old weapons and things from ancient battles.” That adventure now looks impossibly remote, with Khan locked in his own battle, seemingly for survival.",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte6ae19b842e3ca12/6b243b5c86f35f08a3c466d5/GettyImages-541264742.jpg?branch=production"
+    },
     {
       "title": "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
       "summary": "The U.S. Congress on Thursday voted overwhelmingly to override President Donald Trump’s veto of the Epstein Files Transparency Act II, forcing the measure into law. The Senate's 98-1 vote soared past the two-thirds majority threshold needed to override a presidential veto. It came just hours after the House of Representatives' 415-5 vote. In the House, the five Representatives who voted against overriding the presidential veto all belonged to the Republican Party. In the Senate, the sole member who voted against ov",
@@ -29,11 +34,6 @@
       "title": "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal",
       "summary": "Commerce Secretary Howard Lutnick struck a defiant tone at a Senate hearing on Thursday, veering between dismissing allegations as “fake news” and casting blame on other members of President Trump’s cabinet as lawmakers pressed him over the widening Nvidia scandal and the suspected diversion of billions of dollars worth of advanced AI chips to China. “I will not sit quietly while I am called soft on national security,” Lutnick said during his three-hour-long testimony. “This Administration ⁠inherited a dire situati",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcf22fbb57de760d9/6b23f58386f35f36aec4623d/GettyImages-2309642403.jpg?branch=production"
-    },
-    {
-      "title": "New Epstein Files Bill Becomes Law After Congress Unites to Override Trump's Veto",
-      "summary": "The Republican-controlled Congress on Thursday voted to override President Donald Trump's veto on a bill intended to force his Administration to release more files related to the late convicted sex offender Jeffrey Epstein. The Senate's 98-1 vote overwhelmingly passed the two-thirds majority threshold needed to override a presidential veto. It came just hours after the House of Representatives voted 415-5 to block Trump's veto. In accordance with the U.S. Constitution, the legislation automatically becomes law now ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte373a3e51092c1df/6b23e535e36344b4ab6fd727/GettyImages-2309441055.jpg?branch=production"
     }
   ]
 }
