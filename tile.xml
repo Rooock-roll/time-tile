@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c5237274aee73dded8daf04fdbec2f2207f7edd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c8bf9407ccd7b9528fb83ad3b938fb91ac70790/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c5237274aee73dded8daf04fdbec2f2207f7edd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c8bf9407ccd7b9528fb83ad3b938fb91ac70790/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned wi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1c5237274aee73dded8daf04fdbec2f2207f7edd/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c8bf9407ccd7b9528fb83ad3b938fb91ac70790/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construct…</text>
     </binding>
