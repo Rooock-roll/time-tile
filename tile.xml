@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cf6bee19761660eca958e8c39147e9854fb7d62a/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cf6bee19761660eca958e8c39147e9854fb7d62a/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned wi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cf6bee19761660eca958e8c39147e9854fb7d62a/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">TIME Is Looking For the World's Top EdTech Companies of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and consumer data and rankings. This list identifies the most innovative, impactful, and growing companies in EdTech, which have established themselves as leaders in the industry. Companies that focus primarily on developing and providing education technology are encouraged to submit applications as part of …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ce7d495311bf72b1d6ca2bb2a3bcfc6578f763bf/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construct…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">TIME Is Looking For the…</text>
+      <text hint-style="caption">The Next Congress Must …</text>
     </binding>
   </visual>
 </tile>
