@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-18T11:30:55.704650+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-18T11:45:51.935987+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Trouble With Getting the Sci-Fi Future We Wanted",
+    "The Next Congress Must Confront AI’s Hidden Health Costs",
     "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
     "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive",
-    "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
-    "Trump, Xi, and the Limits of Great Power Summits",
-    "What 2026 Revealed About the Future of Climate Change"
+    "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto"
   ],
   "articles": [
+    {
+      "title": "The Trouble With Getting the Sci-Fi Future We Wanted",
+      "summary": "For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction had imagined it would become. Today, however, that r",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc60b393345482494/6b24df9572b8cdd8851e1ae9/GettyImages-1742350323.jpg?branch=production"
+    },
+    {
+      "title": "The Next Congress Must Confront AI’s Hidden Health Costs",
+      "summary": "For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construction continues nationwide. The new crop of policymak",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltca62121060961a0f/6b244a0574697fc89f71f7dd/congress-ai-health.jpg?branch=production"
+    },
     {
       "title": "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
       "summary": "The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again in the sequel. But Avengers: Doomsday is, as the name suggests, a little different. The 39th movie in the MCU, which also serves as a sequel to several Disney+ TV shows , has dozens of superheroes gathering to stop a multiverse-ending threat. It should not be a surprise that not everybody makes it out of this movie in one piece. Inspired by the 1980s com",
@@ -24,16 +34,6 @@
       "title": "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
       "summary": "The U.S. Congress on Thursday voted overwhelmingly to override President Donald Trump’s veto of the Epstein Files Transparency Act II, forcing the measure into law. The Senate's 98-1 vote soared past the two-thirds majority threshold needed to override a presidential veto. It came just hours after the House of Representatives' 415-5 vote. In the House, the five Representatives who voted against overriding the presidential veto all belonged to the Republican Party. In the Senate, the sole member who voted against ov",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltad5aa6d82acd7057/6b242d285c5be67808c9be8a/GettyImages-2292918422.jpg?branch=production"
-    },
-    {
-      "title": "Trump, Xi, and the Limits of Great Power Summits",
-      "summary": "Leaders of great powers should be able to communicate clearly with one another. President Donald Trump and President Xi Jinping of China have had enough opportunities to do so. This year alone, they have met four times, twice in China and twice in the United States. But the two leaders have remarkably little to show for this flurry of summits. Their encounters have demonstrated, once again, that smiles and handshakes cannot on their own resolve the deep-seated differences between Washington and Beijing. It is long ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt52117cf0078cc455/6b23e4a63bea452b847e05c3/GettyImages-2310078643.jpg?branch=production"
-    },
-    {
-      "title": "What 2026 Revealed About the Future of Climate Change",
-      "summary": "I keep thinking back to June, when I was in London for the city’s Climate Action Week . It felt a bit like a chapter from a futuristic science-fiction novel. London Underground subways crawled to a near halt in light of engineers’ concerns that tracks might expand and buckle under stifling temperatures. The city’s ambulance service had its busiest day ever, beating the COVID record, as heat stress exacerbated other health conditions. An event focused on preparing countries for extreme heat was canceled. The library",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad375285ac9d304/6aa7c22cf09d97266c900514/GettyImages-2293487411.jpg?branch=production"
     }
   ]
 }
