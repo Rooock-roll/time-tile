@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ac7df2abb40493a5c2174b652870de2a4b6cd04/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b1ae4fc71c59f2a8951aa1bb870f70737e86c8b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">A Complete Accounting of Everyone Who Dies in Avengers: Doomsday</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ac7df2abb40493a5c2174b652870de2a4b6cd04/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned wi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b1ae4fc71c59f2a8951aa1bb870f70737e86c8b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A Complete Accounting of Everyone Who Dies in Avengers: Doomsday</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ac7df2abb40493a5c2174b652870de2a4b6cd04/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Next Congress Must Confront AI’s Hidden Health Costs</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For the past year, pundits have debated how voters are thinking about the rise of AI and data centers. The midterm results have answered that question. Concerned with the negative impacts of unchecked data center development, voters across the country elected leaders who campaigned against further expansion without stronger protections for their communities. These newly elected leaders will now be expected to deliver on their promises, even as data center construct…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0b1ae4fc71c59f2a8951aa1bb870f70737e86c8b/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A Complete Accounting of Everyone Who Dies in Avengers: Doomsday</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The heroes in the Marvel Cinematic Universe usually save the day by the end of a movie. Most of the time, the good guys all survive so that they can assemble again in the sequel. But Avengers: Doomsday is, as the name suggests, a little different. The 39th movie in the MCU, which also serves as a sequel to several Disney+ TV shows , has dozens of superheroes gathering to stop a multiverse-ending threat. It should not be a surprise that not everybody makes it out of…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Next Congress Must …</text>
+      <text hint-style="caption">A Complete Accounting o…</text>
     </binding>
   </visual>
 </tile>
