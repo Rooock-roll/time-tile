@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-18T15:01:14.733633+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-18T15:14:00.904262+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "How to Grapple With the Coming Sci-Fi Future",
     "TIME Is Looking For the World's Top EdTech Companies of 2027",
-    "The Trouble With Getting the Sci-Fi Future We Wanted",
     "The Next Congress Must Confront AI’s Hidden Health Costs",
     "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
     "Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive"
   ],
   "articles": [
     {
+      "title": "How to Grapple With the Coming Sci-Fi Future",
+      "summary": "For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction had imagined it would become. Today, however, that r",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc60b393345482494/6b24df9572b8cdd8851e1ae9/GettyImages-1742350323.jpg?branch=production"
+    },
+    {
       "title": "TIME Is Looking For the World's Top EdTech Companies of 2027",
       "summary": "In 2027, TIME will once again publish its ranking of the World’s Top EdTech Companies, in partnership with Statista, a leading international provider of market and consumer data and rankings. This list identifies the most innovative, impactful, and growing companies in EdTech, which have established themselves as leaders in the industry. Companies that focus primarily on developing and providing education technology are encouraged to submit applications as part of the research phase. An application guarantees consi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69a59cd302e6ea2a/6998c6057323afd0482bc74a/Top-EdTech-companies-2025.jpg?branch=production"
-    },
-    {
-      "title": "The Trouble With Getting the Sci-Fi Future We Wanted",
-      "summary": "For most of this century, Peter Thiel’s famous gripe about the future—that we wanted flying cars but got Twitter instead—rang true. Technology kept advancing, but all too often the gains felt incremental, like new iPhone features no one needed. The America of 2019—the year in which Ridley Scott’s Blade Runner is set—bore a far closer resemblance to the country it had been in 2009, or even in 1979, than to the radically different one generations of science fiction had imagined it would become. Today, however, that r",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc60b393345482494/6b24df9572b8cdd8851e1ae9/GettyImages-1742350323.jpg?branch=production"
     },
     {
       "title": "The Next Congress Must Confront AI’s Hidden Health Costs",
