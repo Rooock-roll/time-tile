@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8d0665ced55b12da891d2d5aee9701a49127eb82/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@22c5bb7e8872e6202f46252d6c5913be960fd636/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Totally Wastes Doom</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8d0665ced55b12da891d2d5aee9701a49127eb82/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine r…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@22c5bb7e8872e6202f46252d6c5913be960fd636/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Avengers: Doomsday Totally Wastes Doom</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for the Secret Wars comic and Avengers: Doomsday Doctor Doom , an iron-masked sorcerer-scientist-despot, is one of the greatest…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8d0665ced55b12da891d2d5aee9701a49127eb82/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine recap , 2026 offered a bit of a split screen. We experienced devastating climate events while policymakers remained focused elsewhere. Nonetheless, clean technology deployment and innovation continue at a rapid clip—driven in part by energy security and other economic demands. Next year may be just as cra…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@22c5bb7e8872e6202f46252d6c5913be960fd636/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Avengers: Doomsday Totally Wastes Doom</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for the Secret Wars comic and Avengers: Doomsday Doctor Doom , an iron-masked sorcerer-scientist-despot, is one of the greatest supervillains in comic book history, but you wouldn't know that from watching Avengers: Doomsday . The new movie in the Marvel Cinematic Universe so thoroughly mishandles its titular villain that complaints about the film’s adaptational choices go well beyond geeky criticism about fidelity to the comics…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Six Big Climate Questio…</text>
+      <text hint-style="caption">Avengers: Doomsday Tota…</text>
     </binding>
   </visual>
 </tile>
