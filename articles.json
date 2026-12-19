@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-19T17:01:19.937958+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-19T17:15:45.772903+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
     "Defending Europe: NATO, Russia, and the Rise of the Far Right",
     "A New Weight-Loss Drug Targets More Than GLP-1",
     "Six Big Climate Questions To Watch for in 2027",
-    "Avengers: Doomsday Totally Wastes Doom",
-    "What 2026 Revealed About the Creator Economy"
+    "Avengers: Doomsday Totally Wastes Doom"
   ],
   "articles": [
+    {
+      "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
+      "summary": "Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024, was sentenced to more than 35 years in prison on Friday. The 28-year-old faces a separate, second-degree murder charge in New York. U.S. District Judge Margaret Garnett sentenced Mangione to 425 months (35 years and five months), followed by five years of supervised release. In January, Garnett dismissed two federal charges against Mangione, including ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production"
+    },
     {
       "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
       "summary": "February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organization founded to secure its collective safety: NATO. Lord Hastings Lionel Ismay, NATO’s first Secretary General, once said that the purpose of the post-war defense alliance was to keep “the Soviet Union out, the Americans in, and the Germans down.” These days, post-Soviet Russia is knocking on the door, the Americans appear to be headed for the exits, and th",
@@ -29,11 +34,6 @@
       "title": "Avengers: Doomsday Totally Wastes Doom",
       "summary": "Warning: This post contains spoilers for the Secret Wars comic and Avengers: Doomsday Doctor Doom , an iron-masked sorcerer-scientist-despot, is one of the greatest supervillains in comic book history, but you wouldn't know that from watching Avengers: Doomsday . The new movie in the Marvel Cinematic Universe so thoroughly mishandles its titular villain that complaints about the film’s adaptational choices go well beyond geeky criticism about fidelity to the comics. The MCU's take on Doom isn't just a disservice to",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta4473a485cbab5c2/6b258c0af14c3d9e5b342bf2/Avengers_TrailerPull_(1).jpg?branch=production"
-    },
-    {
-      "title": "What 2026 Revealed About the Creator Economy",
-      "summary": "On Nov. 7, Saturday Night Live recorded its highest viewership for a single episode in two years, with 5.6 million people tuning in. That night, the main draw was not a Hollywood A-lister; it was Drew Desbordes, better known as Druski , a comedian and the first digital-native content creator to host the show in its 52 seasons. And he performed alongside a cast increasingly recruited not from sketch institutions but on the basis of their success on social media platforms. Druski’s historic SNL debut—and its resoundi",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt60617e4cfce14e4f/6b25835f74697f44a27208e6/GettyImages-2303726388.jpg?branch=production"
     }
   ]
 }
