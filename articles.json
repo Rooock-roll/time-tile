@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-19T12:45:46.811712+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-19T13:01:29.145188+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Defending Europe: NATO, Russia, and the Rise of the Far Right",
     "A New Weight-Loss Drug Targets More Than GLP-1",
     "Six Big Climate Questions To Watch for in 2027",
     "Avengers: Doomsday Totally Wastes Doom",
-    "What 2026 Revealed About the Creator Economy",
-    "Breaking Down the Poignant Ending of Dune: Part Three"
+    "What 2026 Revealed About the Creator Economy"
   ],
   "articles": [
+    {
+      "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
+      "summary": "February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organization founded to secure its collective safety: NATO. Lord Hastings Lionel Ismay, NATO’s first Secretary General, once said that the purpose of the post-war defense alliance was to keep “the Soviet Union out, the Americans in, and the Germans down.” These days, post-Soviet Russia is knocking on the door, the Americans appear to be headed for the exits, and th",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd91b8a0fb5dcb3/6b25739a5c5be630c5c9d079/weekend-esaay-nato-russia-ukraine.jpg?branch=production"
+    },
     {
       "title": "A New Weight-Loss Drug Targets More Than GLP-1",
       "summary": "On Dec. 17, the U.S. Food and Drug Administration (FDA) approved a new weekly injectable drug called Glemway for weight loss. The drug is the first to target two weight-related hormones: a GLP-1 (semaglutide, in this case) and an amylin. Semaglutide is the main GLP-1 in the diabetes medication Ozempic and the weight-loss drug Wegovy. It works on receptors in the intestines and the brain, sending signals to the brain to decrease appetite. Amylin, like insulin, is produced by the pancreas after meals, and helps the b",
@@ -29,11 +34,6 @@
       "title": "What 2026 Revealed About the Creator Economy",
       "summary": "On Nov. 7, Saturday Night Live recorded its highest viewership for a single episode in two years, with 5.6 million people tuning in. That night, the main draw was not a Hollywood A-lister; it was Drew Desbordes, better known as Druski , a comedian and the first digital-native content creator to host the show in its 52 seasons. And he performed alongside a cast increasingly recruited not from sketch institutions but on the basis of their success on social media platforms. Druski’s historic SNL debut—and its resoundi",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt60617e4cfce14e4f/6b25835f74697f44a27208e6/GettyImages-2303726388.jpg?branch=production"
-    },
-    {
-      "title": "Breaking Down the Poignant Ending of Dune: Part Three",
-      "summary": "Warning: This post contains spoilers for Dune: Part Three . Nearly three years after Dune: Part Two cemented its legacy as one of the defining sci-fi blockbusters of the century, Dune: Part Three , the epic conclusion to Denis Villeneuve's cinematic saga, is finally in theaters. Adapted from Frank Herbert's 1969 Dune sequel Dune Messiah —with some significant changes—the third film in the trilogy jumps ahead 19 years to explore how Paul ( Timothée Chalamet ), now predominantly known as Muad'Dib, has transformed fro",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0e294124a92eb544/6b22bd9de3634476d76fc4ad/Dune-Part-Three-Zendaya.jpg?branch=production"
     }
   ]
 }
