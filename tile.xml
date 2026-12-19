@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e0c62a1cc16ec114b6dab765626ea3c47583d33/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">A New Weight-Loss Drug Targets More Than GLP-1</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b8747fcf7a28817f560362d62ff804f431e4a28/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e0c62a1cc16ec114b6dab765626ea3c47583d33/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A New Weight-Loss Drug Targets More Than GLP-1</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 17, the U.S. Food and Drug Administration (FDA) approved a new weekly injectable drug called Glemway for weight loss. The drug is the first to target two we…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b8747fcf7a28817f560362d62ff804f431e4a28/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine r…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e0c62a1cc16ec114b6dab765626ea3c47583d33/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A New Weight-Loss Drug Targets More Than GLP-1</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 17, the U.S. Food and Drug Administration (FDA) approved a new weekly injectable drug called Glemway for weight loss. The drug is the first to target two weight-related hormones: a GLP-1 (semaglutide, in this case) and an amylin. Semaglutide is the main GLP-1 in the diabetes medication Ozempic and the weight-loss drug Wegovy. It works on receptors in the intestines and the brain, sending signals to the brain to decrease appetite. Amylin, like insulin, is pr…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b8747fcf7a28817f560362d62ff804f431e4a28/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Six Big Climate Questions To Watch for in 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine recap , 2026 offered a bit of a split screen. We experienced devastating climate events while policymakers remained focused elsewhere. Nonetheless, clean technology deployment and innovation continue at a rapid clip—driven in part by energy security and other economic demands. Next year may be just as cra…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">A New Weight-Loss Drug …</text>
+      <text hint-style="caption">Six Big Climate Questio…</text>
     </binding>
   </visual>
 </tile>
