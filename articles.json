@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-19T19:01:13.883411+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-19T19:15:58.090311+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
     "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
     "Defending Europe: NATO, Russia, and the Rise of the Far Right",
     "A New Weight-Loss Drug Targets More Than GLP-1",
-    "Six Big Climate Questions To Watch for in 2027",
-    "Avengers: Doomsday Totally Wastes Doom"
+    "Six Big Climate Questions To Watch for in 2027"
   ],
   "articles": [
+    {
+      "title": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
+      "summary": "Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the gathering of conservative activists, influencers, and political leaders was any mention of the country’s ongoing war with Iran . Instead, Hegseth outlined what he suggested were the founding pillars of defending the American republic. “Let's keep it real simple,” he said. “Four Bs: bibles, babies, borders, and bullets.” Hegseth said that “a lot of these",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte9dfe45f33155cf9/6b26d32bcae76458670136e0/AP26352673089258.jpg?branch=production"
+    },
     {
       "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
       "summary": "Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024, was sentenced to more than 35 years in prison on Friday. The 28-year-old faces a separate, second-degree murder charge in New York. U.S. District Judge Margaret Garnett sentenced Mangione to 425 months (35 years and five months), followed by five years of supervised release. In January, Garnett dismissed two federal charges against Mangione, including ",
@@ -29,11 +34,6 @@
       "title": "Six Big Climate Questions To Watch for in 2027",
       "summary": "Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine recap , 2026 offered a bit of a split screen. We experienced devastating climate events while policymakers remained focused elsewhere. Nonetheless, clean technology deployment and innovation continue at a rapid clip—driven in part by energy security and other economic demands. Next year may be just as crazy. I often use the final work days of the year to ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfc4f6d3a1076d88b/6b258e5ee3634435eb70aa68/North_Carolina_drought_climate_change.jpg?branch=production"
-    },
-    {
-      "title": "Avengers: Doomsday Totally Wastes Doom",
-      "summary": "Warning: This post contains spoilers for the Secret Wars comic and Avengers: Doomsday Doctor Doom , an iron-masked sorcerer-scientist-despot, is one of the greatest supervillains in comic book history, but you wouldn't know that from watching Avengers: Doomsday . The new movie in the Marvel Cinematic Universe so thoroughly mishandles its titular villain that complaints about the film’s adaptational choices go well beyond geeky criticism about fidelity to the comics. The MCU's take on Doom isn't just a disservice to",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta4473a485cbab5c2/6b258c0af14c3d9e5b342bf2/Avengers_TrailerPull_(1).jpg?branch=production"
     }
   ]
 }
