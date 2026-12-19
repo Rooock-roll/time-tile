@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59c74bfb64a9dec96ccc6cdd52f578c8259fcf08/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@378fc8a0b20ab16c08abab9988da9697f9a9c3f8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59c74bfb64a9dec96ccc6cdd52f578c8259fcf08/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@378fc8a0b20ab16c08abab9988da9697f9a9c3f8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organizatio…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59c74bfb64a9dec96ccc6cdd52f578c8259fcf08/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@378fc8a0b20ab16c08abab9988da9697f9a9c3f8/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organization founded to secure its collective safety: NATO. Lord Hastings Lionel Ismay, NATO’s first Secretary General, once said that the purpose of the post-war defense alliance was to keep “the Soviet Union out, the Americans in, and the Germans down.” These days, post-Soviet Russia is knocking on the door, the …</text>
     </binding>
