@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@627ede46fce9228186a1ee86484c125e1d769432/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d77798d951457f02eff7d23d72a3fda0ecff40a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@627ede46fce9228186a1ee86484c125e1d769432/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d77798d951457f02eff7d23d72a3fda0ecff40a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@627ede46fce9228186a1ee86484c125e1d769432/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventing disease but about preventing fires. Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place. Perhaps nowhere are these words more relevant than in health care today for the prevention of cardiovascular dis…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3d77798d951457f02eff7d23d72a3fda0ecff40a/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the gathering of conservative activists, influencers, and political leaders was any mention of the country’s ongoing war with Iran . Instead, Hegseth outlined what he suggested were the founding pillars of defending the American republic. “Let's keep it real simple,” he said. “Four Bs: bibles, babies, borde…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">We’re Starting Heart Di…</text>
+      <text hint-style="caption">‘Bibles, Babies, Border…</text>
     </binding>
   </visual>
 </tile>
