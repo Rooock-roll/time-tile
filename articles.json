@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-20T11:45:46.856316+00:00",
+  "updated": "2026-12-20T12:01:17.139940+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "We’re Starting Heart Disease Prevention Too Late",
     "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
     "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
     "Defending Europe: NATO, Russia, and the Rise of the Far Right",
-    "A New Weight-Loss Drug Targets More Than GLP-1",
-    "Six Big Climate Questions To Watch for in 2027"
+    "A New Weight-Loss Drug Targets More Than GLP-1"
   ],
   "articles": [
+    {
+      "title": "We’re Starting Heart Disease Prevention Too Late",
+      "summary": "Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventing disease but about preventing fires. Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place. Perhaps nowhere are these words more relevant than in health care today for the prevention of cardiovascular disease. In 2024, the U.S. spent more than $5 trillion",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt12aceb4f3ee381fd/6b257e4d5e5d8e8d54c78f12/GettyImages-2233434678.jpg?branch=production"
+    },
     {
       "title": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
       "summary": "Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the gathering of conservative activists, influencers, and political leaders was any mention of the country’s ongoing war with Iran . Instead, Hegseth outlined what he suggested were the founding pillars of defending the American republic. “Let's keep it real simple,” he said. “Four Bs: bibles, babies, borders, and bullets.” Hegseth said that “a lot of these",
@@ -29,11 +34,6 @@
       "title": "A New Weight-Loss Drug Targets More Than GLP-1",
       "summary": "On Dec. 17, the U.S. Food and Drug Administration (FDA) approved a new weekly injectable drug called Glemway for weight loss. The drug is the first to target two weight-related hormones: a GLP-1 (semaglutide, in this case) and an amylin. Semaglutide is the main GLP-1 in the diabetes medication Ozempic and the weight-loss drug Wegovy. It works on receptors in the intestines and the brain, sending signals to the brain to decrease appetite. Amylin, like insulin, is produced by the pancreas after meals, and helps the b",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8584a816cdd1e717/6b25719be36344b71970aa11/CS_pen-stills_Front-with-cap_2.4mg_PRB02.png?branch=production"
-    },
-    {
-      "title": "Six Big Climate Questions To Watch for in 2027",
-      "summary": "Even as climate has faded from the front page, this has been a wild year to follow the growing climate and energy ecosystem. As I wrote in an end-of-year magazine recap , 2026 offered a bit of a split screen. We experienced devastating climate events while policymakers remained focused elsewhere. Nonetheless, clean technology deployment and innovation continue at a rapid clip—driven in part by energy security and other economic demands. Next year may be just as crazy. I often use the final work days of the year to ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfc4f6d3a1076d88b/6b258e5ee3634435eb70aa68/North_Carolina_drought_climate_change.jpg?branch=production"
     }
   ]
 }
