@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c1a4f2d3f50f3d1b08e57f6305604002809f8af/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c107f7136708b8e4d59c95a45e61db55ade263d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c1a4f2d3f50f3d1b08e57f6305604002809f8af/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c107f7136708b8e4d59c95a45e61db55ade263d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7c1a4f2d3f50f3d1b08e57f6305604002809f8af/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4c107f7136708b8e4d59c95a45e61db55ade263d/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024, was sentenced to more than 35 years in prison on Friday. The 28-year-old faces a separate, second-degree murder charge in New York. U.S. District Judge Margaret Garnett sentenced Mangione to 425 months (35 years and five months), followed by five years of supervised release. In January, Garnett dismiss…</text>
     </binding>
