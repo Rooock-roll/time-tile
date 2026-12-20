@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-20T22:01:28.554379+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-20T22:15:43.484817+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?",
     "We’re Starting Heart Disease Prevention Too Late",
     "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
     "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
-    "Defending Europe: NATO, Russia, and the Rise of the Far Right",
-    "A New Weight-Loss Drug Targets More Than GLP-1"
+    "Defending Europe: NATO, Russia, and the Rise of the Far Right"
   ],
   "articles": [
+    {
+      "title": "Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?",
+      "summary": "The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : a sticker asking recipients to urge City Council members to vote against the pending Delivery Protection Act . Amazon, the world’s largest online marketplace by value of goods sold, warned customers that the bill could add up to $5 per order—a message that also appeared on its website and app. The Council voted 41–8 to pass the bill on Dec. 17. As of Sun",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd6f898264257bb3c/6b284a6974697f2dea721097/GettyImages-1064450080.jpg?branch=production"
+    },
     {
       "title": "We’re Starting Heart Disease Prevention Too Late",
       "summary": "Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventing disease but about preventing fires. Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place. Perhaps nowhere are these words more relevant than in health care today for the prevention of cardiovascular disease. In 2024, the U.S. spent more than $5 trillion",
@@ -29,11 +34,6 @@
       "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
       "summary": "February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organization founded to secure its collective safety: NATO. Lord Hastings Lionel Ismay, NATO’s first Secretary General, once said that the purpose of the post-war defense alliance was to keep “the Soviet Union out, the Americans in, and the Germans down.” These days, post-Soviet Russia is knocking on the door, the Americans appear to be headed for the exits, and th",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd91b8a0fb5dcb3/6b25739a5c5be630c5c9d079/weekend-esaay-nato-russia-ukraine.jpg?branch=production"
-    },
-    {
-      "title": "A New Weight-Loss Drug Targets More Than GLP-1",
-      "summary": "On Dec. 17, the U.S. Food and Drug Administration (FDA) approved a new weekly injectable drug called Glemway for weight loss. The drug is the first to target two weight-related hormones: a GLP-1 (semaglutide, in this case) and an amylin. Semaglutide is the main GLP-1 in the diabetes medication Ozempic and the weight-loss drug Wegovy. It works on receptors in the intestines and the brain, sending signals to the brain to decrease appetite. Amylin, like insulin, is produced by the pancreas after meals, and helps the b",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8584a816cdd1e717/6b25719be36344b71970aa11/CS_pen-stills_Front-with-cap_2.4mg_PRB02.png?branch=production"
     }
   ]
 }
