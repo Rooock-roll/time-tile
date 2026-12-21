@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04897913ae7a3f6d009d27ae7bdadd76a4353932/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4d1b84de93b503ed8980b2bb1f1964c71cca03/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Are Americans Looking for in Their Next President? Here’s What Polls Say</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04897913ae7a3f6d009d27ae7bdadd76a4353932/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4d1b84de93b503ed8980b2bb1f1964c71cca03/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Are Americans Looking for in Their Next President? Here’s What Polls Say</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">With the midterms now in the rearview mirror, American voters—and pollsters—are beginning to turn their attention toward the 2028 presidential election and the pote…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@04897913ae7a3f6d009d27ae7bdadd76a4353932/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4d1b84de93b503ed8980b2bb1f1964c71cca03/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Are Americans Looking for in Their Next President? Here’s What Polls Say</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">With the midterms now in the rearview mirror, American voters—and pollsters—are beginning to turn their attention toward the 2028 presidential election and the potential candidates to succeed President Donald Trump in the Oval Office. More consistent top contenders have so far emerged in the Republican field, with Secretary of State Marco Rubio and Vice President JD Vance appearing as the possible candidates most favored by Republican-registered voters in most rece…</text>
     </binding>
