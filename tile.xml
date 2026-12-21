@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ce6fde2f7597fa696772319c0fe76ba680a3e69/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@519784d8e416a3f834713b801506978297360d10/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Abiy Ahmed’s Dangerous Gamble in Ethiopia</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ce6fde2f7597fa696772319c0fe76ba680a3e69/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@519784d8e416a3f834713b801506978297360d10/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Abiy Ahmed’s Dangerous Gamble in Ethiopia</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 3, a joint session of Ethiopia’s parliament approved amendments to the country’s 1995 constitution . The measures would shift power from the states to the f…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ce6fde2f7597fa696772319c0fe76ba680a3e69/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@519784d8e416a3f834713b801506978297360d10/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Abiy Ahmed’s Dangerous Gamble in Ethiopia</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 3, a joint session of Ethiopia’s parliament approved amendments to the country’s 1995 constitution . The measures would shift power from the states to the federal government and establish an executive presidency. At the center of these changes is Prime Minister Abiy Ahmed, a remarkable and increasingly controversial leader, whose drive to unify Ethiopia risks tearing it apart. When Ahmed took office in 2018, he was 42, the youngest leader of an African nati…</text>
     </binding>
