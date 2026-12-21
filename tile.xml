@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3588c6d20537515f3d06c4bb33eb541ac946aa7a/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">A Milestone Year for Cancer and More</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96287362da284986f9a9e86097415a5075a596a2/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">There Will Be a Rare Christmas Eve Supermoon. Here's What to Know</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3588c6d20537515f3d06c4bb33eb541ac946aa7a/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A Milestone Year for Cancer and More</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Every year sees a number of breakthrough treatments, but 2026 stands out for the breadth of areas where science is finally yielding types never seen before in medic…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96287362da284986f9a9e86097415a5075a596a2/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">There Will Be a Rare Christmas Eve Supermoon. Here's What to Know</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Humans won’t be the only ones giving presents this Christmas week; the skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap i…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3588c6d20537515f3d06c4bb33eb541ac946aa7a/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A Milestone Year for Cancer and More</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Every year sees a number of breakthrough treatments, but 2026 stands out for the breadth of areas where science is finally yielding types never seen before in medicine—providing new hope for hard-to-treat cancers, infectious diseases, and even conditions related to aging. They are the result of decades of investments in new technology platforms with direct application to medicine. But even as these innovations are starting to change health outcomes in cancer and ot…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96287362da284986f9a9e86097415a5075a596a2/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">There Will Be a Rare Christmas Eve Supermoon. Here's What to Know</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Humans won’t be the only ones giving presents this Christmas week; the skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap it on Dec. 23, at 8:28 p.m. ET , when the full moon reaches peak illumination—continuing on Christmas Eve as a nearly-full moon. It will be the third and last supermoon of 2026, and the first full moon on or about Christmas Eve since 1996 , making the year just ending an especially lovely one for skywatch…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">A Milestone Year for Ca…</text>
+      <text hint-style="caption">There Will Be a Rare Ch…</text>
     </binding>
   </visual>
 </tile>
