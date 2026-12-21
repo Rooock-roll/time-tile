@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-21T21:45:56.376968+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-21T22:01:11.396925+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Protect College Sports Act Created an Unnecessary Mess",
     "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
     "The Myth of the AI Miracle",
     "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
-    "The Paradox at the Heart of AI’s Future",
-    "Abiy Ahmed’s Dangerous Gamble in Ethiopia"
+    "The Paradox at the Heart of AI’s Future"
   ],
   "articles": [
+    {
+      "title": "The Protect College Sports Act Created an Unnecessary Mess",
+      "summary": "Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility window for college athletes, and increasing the am",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfc99b564d6189fcc/6b297ef1a1cb0650280dc3c6/protect-college-sports-01.jpg?branch=production"
+    },
     {
       "title": "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
       "summary": "Incoming Minnesota Gov. Amy Klobuchar announced on Monday that she is tapping Democratic Representative Kelly Morrison to fill her seat in the Senate . “I’ve loved being your Senator; it’s been an incredible honor. And I think I’ve gained a good sense of what it takes to be an effective Senator,” Klobuchar said in a video shared on social media. “For me, results are what matter. So my top consideration is choosing someone who knows how to get things done and who loves our state as much as I do.” “Today, I’m naming ",
@@ -29,11 +34,6 @@
       "title": "The Paradox at the Heart of AI’s Future",
       "summary": "It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predecessors, made fewer dumb mistakes, and cracked some of the world’s hardest math problems. Adoption, revenue, and stock prices soared, while doomers’ worst-case fears about mass job displacement, misinformation campaigns, or total loss of control largely failed to materialize. AI leaders have been pursuing breakthroughs like these for a decade, believing t",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd75bd06ec815d8/6b1c4dc79ae74960c880dea9/GettyImages-2307444562.jpg?branch=production"
-    },
-    {
-      "title": "Abiy Ahmed’s Dangerous Gamble in Ethiopia",
-      "summary": "On Dec. 3, a joint session of Ethiopia’s parliament approved amendments to the country’s 1995 constitution . The measures would shift power from the states to the federal government and establish an executive presidency. At the center of these changes is Prime Minister Abiy Ahmed, a remarkable and increasingly controversial leader, whose drive to unify Ethiopia risks tearing it apart. When Ahmed took office in 2018, he was 42, the youngest leader of an African nation. He promised sweeping change and brought about a",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta4bb2a6b0341f9c1/6b291c7486f35f3ea0c483ef/GettyImages-2278013189.jpg?branch=production"
     }
   ]
 }
