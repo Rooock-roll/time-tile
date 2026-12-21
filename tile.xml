@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7eb562ba5273573be85af4162df9e010a511c38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@136508acb7b4ea75e709bcd1e056eacdc3712553/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7eb562ba5273573be85af4162df9e010a511c38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@136508acb7b4ea75e709bcd1e056eacdc3712553/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d7eb562ba5273573be85af4162df9e010a511c38/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@136508acb7b4ea75e709bcd1e056eacdc3712553/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : a sticker asking recipients to urge City Council members to vote against the pending Delivery Protection Act . Amazon, the world’s largest online marketplace by value of goods sold, warned customers that the bill could add up to $5 per order—a message that also appeared on its website and app. The Counci…</text>
     </binding>
