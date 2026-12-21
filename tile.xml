@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478f37213d7312b061f0fa9cdbbddf0def4520a2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@188087e9f72c8978d543e6a0dcd0aa2ae426a48b/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478f37213d7312b061f0fa9cdbbddf0def4520a2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@188087e9f72c8978d543e6a0dcd0aa2ae426a48b/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@478f37213d7312b061f0fa9cdbbddf0def4520a2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : a sticker asking recipients to urge City Council members to vote against the pending Delivery Protection Act . Amazon, the world’s largest online marketplace by value of goods sold, warned customers that the bill could add up to $5 per order—a message that also appeared on its website and app. The Counci…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@188087e9f72c8978d543e6a0dcd0aa2ae426a48b/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We’re Starting Heart Disease Prevention Too Late</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventing disease but about preventing fires. Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place. Perhaps nowhere are these words more relevant than in health care today for the prevention of cardiovascular dis…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Amazon Stuck Political …</text>
+      <text hint-style="caption">We’re Starting Heart Di…</text>
     </binding>
   </visual>
 </tile>
