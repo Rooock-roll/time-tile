@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Early on, my wife and I made the decision to not buy our daughter a phone of any sort—and definitely not a smartphone—until she was older. We had not yet defined wh…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Thomas Kairys didn’t know that his employer was closely tracking the health care costs of the employees of the trucking company where he worked. That is, until he c…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Early on, my wife and I made the decision to not buy our daughter a phone of any sort—and definitely not a smartphone—until she was older. We had not yet defined what “older” was, but in our minds, it was far into the future. Then came middle school. At age 10, she started to travel to school on her own, so we broke down and opted to buy her a flip phone so she could call us when she was leaving school, or we could reach her after school if needed. It felt like a h…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Thomas Kairys didn’t know that his employer was closely tracking the health care costs of the employees of the trucking company where he worked. That is, until he came back to work after having hip surgery and an executive told him to “lay low,” because the company’s CEO was upset about the costs of the surgery. The trucking company that employed Kairys, Southern Pines Trucking, was self-insured—meaning that they, not an insurance company, ultimately footed the bil…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">I Teach Middle School. …</text>
+      <text hint-style="caption">Your Employer May Know …</text>
     </binding>
   </visual>
 </tile>
