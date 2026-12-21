@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8a983a995741f59c0e046ee442824b989dbfd515/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caf602d280c0c02fb0312cc11eac4374f6ac3776/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8a983a995741f59c0e046ee442824b989dbfd515/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caf602d280c0c02fb0312cc11eac4374f6ac3776/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A former personal aide to President Trump was the breakout star of Turning Point’s annual conference for a speech in which he sharply criticized Trump’s decision to…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8a983a995741f59c0e046ee442824b989dbfd515/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@caf602d280c0c02fb0312cc11eac4374f6ac3776/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A former personal aide to President Trump was the breakout star of Turning Point’s annual conference for a speech in which he sharply criticized Trump’s decision to enter a war with Iran. John McEntee drew cheers and calls for him to run for President in 2028 after his remarks at AmericaFest went viral. “If Republicans want to win again, we have to be willing to tell the truth,” McEntee, a former director of the White House Presidential Personnel Office, said on Fr…</text>
     </binding>
