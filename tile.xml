@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e9d5fa472674bb4a1fb996b3c4e505a0ef57b3ee/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e9d5fa472674bb4a1fb996b3c4e505a0ef57b3ee/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Early on, my wife and I made the decision to not buy our daughter a phone of any sort—and definitely not a smartphone—until she was older. We had not yet defined wh…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e9d5fa472674bb4a1fb996b3c4e505a0ef57b3ee/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@320d371b7e670218ab0a5ea9102624f52e112502/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">I Teach Middle School. Here’s Why My Daughter Has a Flip Phone</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Early on, my wife and I made the decision to not buy our daughter a phone of any sort—and definitely not a smartphone—until she was older. We had not yet defined what “older” was, but in our minds, it was far into the future. Then came middle school. At age 10, she started to travel to school on her own, so we broke down and opted to buy her a flip phone so she could call us when she was leaving school, or we could reach her after school if needed. It felt like a h…</text>
     </binding>
