@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-21T22:45:42.527252+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-21T23:01:18.687124+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
     "The Protect College Sports Act Created an Unnecessary Mess",
     "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
     "The Myth of the AI Miracle",
-    "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
-    "The Paradox at the Heart of AI’s Future"
+    "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'"
   ],
   "articles": [
+    {
+      "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
+      "summary": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10. Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return in the coming weeks. Tuesday’s meeting could, howe",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc4e25028887916ca/6b29a1ea4701314becdea11a/GettyImages-2310091505.jpg?branch=production"
+    },
     {
       "title": "The Protect College Sports Act Created an Unnecessary Mess",
       "summary": "Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility window for college athletes, and increasing the am",
@@ -29,11 +34,6 @@
       "title": "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
       "summary": "A former personal aide to President Trump was the breakout star of Turning Point’s annual conference for a speech in which he sharply criticized Trump’s decision to enter a war with Iran. John McEntee drew cheers and calls for him to run for President in 2028 after his remarks at AmericaFest went viral. “If Republicans want to win again, we have to be willing to tell the truth,” McEntee, a former director of the White House Presidential Personnel Office, said on Friday. “The truth is the Iran war was a big, fat mis",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3fea74fd67fa1594/6b295c8b74697f30427216c5/GettyImages-1230086687.jpg?branch=production"
-    },
-    {
-      "title": "The Paradox at the Heart of AI’s Future",
-      "summary": "It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predecessors, made fewer dumb mistakes, and cracked some of the world’s hardest math problems. Adoption, revenue, and stock prices soared, while doomers’ worst-case fears about mass job displacement, misinformation campaigns, or total loss of control largely failed to materialize. AI leaders have been pursuing breakthroughs like these for a decade, believing t",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd75bd06ec815d8/6b1c4dc79ae74960c880dea9/GettyImages-2307444562.jpg?branch=production"
     }
   ]
 }
