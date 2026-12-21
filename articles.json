@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-21T18:31:07.079990+00:00",
+  "updated": "2026-12-21T18:45:45.999767+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "The Myth of the AI Miracle",
+    "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
     "The Paradox at the Heart of AI’s Future",
     "Abiy Ahmed’s Dangerous Gamble in Ethiopia",
-    "What Are Americans Looking for in Their Next President? Here’s What Polls Say",
-    "A Milestone Year for Cancer and More",
-    "There Will Be a Rare Christmas Eve Supermoon. Here's What to Know"
+    "What Are Americans Looking for in Their Next President? Here’s What Polls Say"
   ],
   "articles": [
+    {
+      "title": "The Myth of the AI Miracle",
+      "summary": "Before Anthropic’s record-breaking initial public offering last month , the company issued a weighty declaration : “Our aim is to help humankind chart a safe course through this technological evolution, open new frontiers for discovery, and bring forth an age of miracles.” That is a laudable aspiration, and the industry can already point to extraordinary success in pushing the boundaries of scientific research , pure math , and engineering . But as impressive as these achievements are, they are not proof of AI “mir",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e0b18b89c42b82c/6b2955835c5be63ff5c9dec0/AI-Miracle-Time.jpg?branch=production"
+    },
+    {
+      "title": "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
+      "summary": "A former personal aide to President Trump was the breakout star of Turning Point’s annual conference for a speech in which he sharply criticized Trump’s decision to enter a war with Iran. John McEntee drew cheers and calls for him to run for President in 2028 after his remarks at AmericaFest went viral. “If Republicans want to win again, we have to be willing to tell the truth,” McEntee, a former director of the White House Presidential Personnel Office, said on Friday. “The truth is the Iran war was a big, fat mis",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3fea74fd67fa1594/6b295c8b74697f30427216c5/GettyImages-1230086687.jpg?branch=production"
+    },
     {
       "title": "The Paradox at the Heart of AI’s Future",
       "summary": "It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predecessors, made fewer dumb mistakes, and cracked some of the world’s hardest math problems. Adoption, revenue, and stock prices soared, while doomers’ worst-case fears about mass job displacement, misinformation campaigns, or total loss of control largely failed to materialize. AI leaders have been pursuing breakthroughs like these for a decade, believing t",
@@ -24,16 +34,6 @@
       "title": "What Are Americans Looking for in Their Next President? Here’s What Polls Say",
       "summary": "With the midterms now in the rearview mirror, American voters—and pollsters—are beginning to turn their attention toward the 2028 presidential election and the potential candidates to succeed President Donald Trump in the Oval Office. More consistent top contenders have so far emerged in the Republican field, with Secretary of State Marco Rubio and Vice President JD Vance appearing as the possible candidates most favored by Republican-registered voters in most recent polls . Others, such as the President’s son, Don",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt596917bf385efafa/6b2579a53bea4530177e1d05/GettyImages-2170584903.jpg?branch=production"
-    },
-    {
-      "title": "A Milestone Year for Cancer and More",
-      "summary": "Every year sees a number of breakthrough treatments, but 2026 stands out for the breadth of areas where science is finally yielding types never seen before in medicine—providing new hope for hard-to-treat cancers, infectious diseases, and even conditions related to aging. They are the result of decades of investments in new technology platforms with direct application to medicine. But even as these innovations are starting to change health outcomes in cancer and other diseases, failures to implement long-standing t",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt814b9dc525fe0bdd/6b22b5bcb3584dcea49dc3aa/GettyImages-2295934462.jpg?branch=production"
-    },
-    {
-      "title": "There Will Be a Rare Christmas Eve Supermoon. Here's What to Know",
-      "summary": "Humans won’t be the only ones giving presents this Christmas week; the skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap it on Dec. 23, at 8:28 p.m. ET , when the full moon reaches peak illumination—continuing on Christmas Eve as a nearly-full moon. It will be the third and last supermoon of 2026, and the first full moon on or about Christmas Eve since 1996 , making the year just ending an especially lovely one for skywatchers . A supermoon, in which a full moon looks 14% b",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb7733aca1d8c17c4/6b2408fb268d419e55e155d4/christmas-supermoon-2026.jpg?branch=production"
     }
   ]
 }
