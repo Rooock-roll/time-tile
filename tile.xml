@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d82a87a7906e23b7738e100577663162be7861ac/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bc901208d40fe08c9f7bcc1f065b4e75b33b85d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d82a87a7906e23b7738e100577663162be7861ac/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bc901208d40fe08c9f7bcc1f065b4e75b33b85d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d82a87a7906e23b7738e100577663162be7861ac/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Defense Secretary Pete Hegseth laid out his vision for the future of America on Friday at Turning Point USA’s AmericaFest in Phoenix. Absent from his remarks to the gathering of conservative activists, influencers, and political leaders was any mention of the country’s ongoing war with Iran . Instead, Hegseth outlined what he suggested were the founding pillars of defending the American republic. “Let's keep it real simple,” he said. “Four Bs: bibles, babies, borde…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bc901208d40fe08c9f7bcc1f065b4e75b33b85d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Luigi Mangione , who in August pleaded guilty to two federal counts of stalking resulting in death and admitted shooting UnitedHealthcare CEO Brian Thompson in 2024, was sentenced to more than 35 years in prison on Friday. The 28-year-old faces a separate, second-degree murder charge in New York. U.S. District Judge Margaret Garnett sentenced Mangione to 425 months (35 years and five months), followed by five years of supervised release. In January, Garnett dismiss…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">‘Bibles, Babies, Border…</text>
+      <text hint-style="caption">Luigi Mangione Sentence…</text>
     </binding>
   </visual>
 </tile>
