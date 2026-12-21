@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@81fddb7ba6d6848a3e5c6f6e785bb33aaa17fd3c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Paradox at the Heart of AI’s Future</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Thomas Kairys didn’t know that his employer was closely tracking the health care costs of the employees of the trucking company where he worked. That is, until he c…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@81fddb7ba6d6848a3e5c6f6e785bb33aaa17fd3c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Paradox at the Heart of AI’s Future</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predec…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f0c919c067edd3997c454a3e4d97d75d82861287/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Your Employer May Know About Your Expensive Health Problems</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Thomas Kairys didn’t know that his employer was closely tracking the health care costs of the employees of the trucking company where he worked. That is, until he came back to work after having hip surgery and an executive told him to “lay low,” because the company’s CEO was upset about the costs of the surgery. The trucking company that employed Kairys, Southern Pines Trucking, was self-insured—meaning that they, not an insurance company, ultimately footed the bil…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@81fddb7ba6d6848a3e5c6f6e785bb33aaa17fd3c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Paradox at the Heart of AI’s Future</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predecessors, made fewer dumb mistakes, and cracked some of the world’s hardest math problems. Adoption, revenue, and stock prices soared, while doomers’ worst-case fears about mass job displacement, misinformation campaigns, or total loss of control largely failed to materialize. AI leaders have been pursuing…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Your Employer May Know …</text>
+      <text hint-style="caption">The Paradox at the Hear…</text>
     </binding>
   </visual>
 </tile>

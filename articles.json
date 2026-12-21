@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-21T13:15:43.981522+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-21T13:31:02.779329+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Paradox at the Heart of AI’s Future",
+    "Abiy Ahmed’s Dangerous Gamble in Ethiopia",
     "What Are Americans Looking for in Their Next President? Here’s What Polls Say",
     "A Milestone Year for Cancer and More",
-    "There Will Be a Rare Christmas Eve Supermoon. Here's What to Know",
-    "I Teach Middle School. Here’s Why My Daughter Has a Flip Phone",
-    "Your Employer May Know About Your Expensive Health Problems"
+    "There Will Be a Rare Christmas Eve Supermoon. Here's What to Know"
   ],
   "articles": [
+    {
+      "title": "The Paradox at the Heart of AI’s Future",
+      "summary": "It’s easy to look at certain aspects of the technology industry in 2026 and see win after win for artificial intelligence. AI models vastly improved on their predecessors, made fewer dumb mistakes, and cracked some of the world’s hardest math problems. Adoption, revenue, and stock prices soared, while doomers’ worst-case fears about mass job displacement, misinformation campaigns, or total loss of control largely failed to materialize. AI leaders have been pursuing breakthroughs like these for a decade, believing t",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd75bd06ec815d8/6b1c4dc79ae74960c880dea9/GettyImages-2307444562.jpg?branch=production"
+    },
+    {
+      "title": "Abiy Ahmed’s Dangerous Gamble in Ethiopia",
+      "summary": "On Dec. 3, a joint session of Ethiopia’s parliament approved amendments to the country’s 1995 constitution . The measures would shift power from the states to the federal government and establish an executive presidency. At the center of these changes is Prime Minister Abiy Ahmed, a remarkable and increasingly controversial leader, whose drive to unify Ethiopia risks tearing it apart. When Ahmed took office in 2018, he was 42, the youngest leader of an African nation. He promised sweeping change and brought about a",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta4bb2a6b0341f9c1/6b291c7486f35f3ea0c483ef/GettyImages-2278013189.jpg?branch=production"
+    },
     {
       "title": "What Are Americans Looking for in Their Next President? Here’s What Polls Say",
       "summary": "With the midterms now in the rearview mirror, American voters—and pollsters—are beginning to turn their attention toward the 2028 presidential election and the potential candidates to succeed President Donald Trump in the Oval Office. More consistent top contenders have so far emerged in the Republican field, with Secretary of State Marco Rubio and Vice President JD Vance appearing as the possible candidates most favored by Republican-registered voters in most recent polls . Others, such as the President’s son, Don",
@@ -24,16 +34,6 @@
       "title": "There Will Be a Rare Christmas Eve Supermoon. Here's What to Know",
       "summary": "Humans won’t be the only ones giving presents this Christmas week; the skies will be too. The cosmic gift will come in the form of a supermoon, and you can unwrap it on Dec. 23, at 8:28 p.m. ET , when the full moon reaches peak illumination—continuing on Christmas Eve as a nearly-full moon. It will be the third and last supermoon of 2026, and the first full moon on or about Christmas Eve since 1996 , making the year just ending an especially lovely one for skywatchers . A supermoon, in which a full moon looks 14% b",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb7733aca1d8c17c4/6b2408fb268d419e55e155d4/christmas-supermoon-2026.jpg?branch=production"
-    },
-    {
-      "title": "I Teach Middle School. Here’s Why My Daughter Has a Flip Phone",
-      "summary": "Early on, my wife and I made the decision to not buy our daughter a phone of any sort—and definitely not a smartphone—until she was older. We had not yet defined what “older” was, but in our minds, it was far into the future. Then came middle school. At age 10, she started to travel to school on her own, so we broke down and opted to buy her a flip phone so she could call us when she was leaving school, or we could reach her after school if needed. It felt like a happy medium, and I hoped it would relieve at least ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt277bd1d96dfb683f/6b28070fb378c93928f113be/flip-phone.jpg?branch=production"
-    },
-    {
-      "title": "Your Employer May Know About Your Expensive Health Problems",
-      "summary": "Thomas Kairys didn’t know that his employer was closely tracking the health care costs of the employees of the trucking company where he worked. That is, until he came back to work after having hip surgery and an executive told him to “lay low,” because the company’s CEO was upset about the costs of the surgery. The trucking company that employed Kairys, Southern Pines Trucking, was self-insured—meaning that they, not an insurance company, ultimately footed the bill for covered care, whether that’s a hospital stay ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb7950f5880259a87/6b255d1ee3634455eb70a9b6/What_Your_Employer_Knows_About_Your_Health_(1).png?branch=production"
     }
   ]
 }
