@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@946da1a4cfa5244f7063bf7e4f2e5ed8425caf06/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1d68f3612e525475d03d1cd670aa29c74e0c0757/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">A Milestone Year for Cancer and More</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@946da1a4cfa5244f7063bf7e4f2e5ed8425caf06/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1d68f3612e525475d03d1cd670aa29c74e0c0757/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">A Milestone Year for Cancer and More</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Every year sees a number of breakthrough treatments, but 2026 stands out for the breadth of areas where science is finally yielding types never seen before in medic…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@946da1a4cfa5244f7063bf7e4f2e5ed8425caf06/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1d68f3612e525475d03d1cd670aa29c74e0c0757/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">A Milestone Year for Cancer and More</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Every year sees a number of breakthrough treatments, but 2026 stands out for the breadth of areas where science is finally yielding types never seen before in medicine—providing new hope for hard-to-treat cancers, infectious diseases, and even conditions related to aging. They are the result of decades of investments in new technology platforms with direct application to medicine. But even as these innovations are starting to change health outcomes in cancer and ot…</text>
     </binding>
