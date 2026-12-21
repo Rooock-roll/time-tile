@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c52d0d2daea5025b5bafafd9516e052ece2340b/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b7eb44908a80f838773914ef7f0633ff5e0dc44/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c52d0d2daea5025b5bafafd9516e052ece2340b/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organizatio…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b7eb44908a80f838773914ef7f0633ff5e0dc44/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c52d0d2daea5025b5bafafd9516e052ece2340b/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Defending Europe: NATO, Russia, and the Rise of the Far Right</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">February will mark the fifth anniversary of Russia’s war on Ukraine, which has not only taken hundreds of thousands of lives but reshaped Europe and the organization founded to secure its collective safety: NATO. Lord Hastings Lionel Ismay, NATO’s first Secretary General, once said that the purpose of the post-war defense alliance was to keep “the Soviet Union out, the Americans in, and the Germans down.” These days, post-Soviet Russia is knocking on the door, the …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b7eb44908a80f838773914ef7f0633ff5e0dc44/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The holiday season is one of the biggest shopping periods of the year, and this year some Amazon packages shipped to New Yorkers came with an unexpected addition : a sticker asking recipients to urge City Council members to vote against the pending Delivery Protection Act . Amazon, the world’s largest online marketplace by value of goods sold, warned customers that the bill could add up to $5 per order—a message that also appeared on its website and app. The Counci…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Defending Europe: NATO,…</text>
+      <text hint-style="caption">Amazon Stuck Political …</text>
     </binding>
   </visual>
 </tile>
