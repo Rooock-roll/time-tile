@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-22T12:15:45.897376+00:00",
+  "updated": "2026-12-22T12:31:05.911389+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "The Return of Measles Is Changing What It Means to Be a Parent in America",
+    "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
     "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
     "The Protect College Sports Act Created an Unnecessary Mess",
-    "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
-    "The Myth of the AI Miracle",
-    "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'"
+    "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator"
   ],
   "articles": [
+    {
+      "title": "The Return of Measles Is Changing What It Means to Be a Parent in America",
+      "summary": "A baby boarding a quick flight to visit their grandparents in another U.S. city should not require the kind of infectious disease risk assessment we have traditionally associated with international travel. Yet that is increasingly the reality of raising an infant in America. On Dec. 9, the American Academy of Pediatrics expanded its guidance on early measles, mumps, and rubella (MMR) vaccination, advising that an additional dose may be appropriate for infants ages 6 to 11 months traveling long distances within the ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt328086e5f88a027e/6b29b45974697f75e17217ed/measles-fact-sheet.jpg?branch=production"
+    },
+    {
+      "title": "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
+      "summary": "On an April 1962 evening, President John F. Kennedy and Jackie Kennedy hosted Shah Mohammed Reza Pahlavi of Iran and his wife, Empress Farah Diba, at the White House. The Cold War was hot. President Kennedy was working to cement his relationship with the Shah and offering strategic and economic backing for Iran to stay on the American side in the great contest against the Soviet Union. The First Lady was at work as well. Kennedy was a great Cold War messaging asset for America, as James Bond was to Britain. Her she",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ef3c41a07a36901/6b2977fc268d41bd5ce17773/GettyImages-817518.jpg?branch=production"
+    },
     {
       "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
       "summary": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10. Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return in the coming weeks. Tuesday’s meeting could, howe",
@@ -24,16 +34,6 @@
       "title": "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
       "summary": "Incoming Minnesota Gov. Amy Klobuchar announced on Monday that she is tapping Democratic Representative Kelly Morrison to fill her seat in the Senate . “I’ve loved being your Senator; it’s been an incredible honor. And I think I’ve gained a good sense of what it takes to be an effective Senator,” Klobuchar said in a video shared on social media. “For me, results are what matter. So my top consideration is choosing someone who knows how to get things done and who loves our state as much as I do.” “Today, I’m naming ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7c0f9b80dda7f9ab/6b2977adb3584d469b9dfc4f/MN-Morrison.jpg?branch=production"
-    },
-    {
-      "title": "The Myth of the AI Miracle",
-      "summary": "Before Anthropic’s record-breaking initial public offering last month , the company issued a weighty declaration : “Our aim is to help humankind chart a safe course through this technological evolution, open new frontiers for discovery, and bring forth an age of miracles.” That is a laudable aspiration, and the industry can already point to extraordinary success in pushing the boundaries of scientific research , pure math , and engineering . But as impressive as these achievements are, they are not proof of AI “mir",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e0b18b89c42b82c/6b2955835c5be63ff5c9dec0/AI-Miracle-Time.jpg?branch=production"
-    },
-    {
-      "title": "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
-      "summary": "A former personal aide to President Trump was the breakout star of Turning Point’s annual conference for a speech in which he sharply criticized Trump’s decision to enter a war with Iran. John McEntee drew cheers and calls for him to run for President in 2028 after his remarks at AmericaFest went viral. “If Republicans want to win again, we have to be willing to tell the truth,” McEntee, a former director of the White House Presidential Personnel Office, said on Friday. “The truth is the Iran war was a big, fat mis",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3fea74fd67fa1594/6b295c8b74697f30427216c5/GettyImages-1230086687.jpg?branch=production"
     }
   ]
 }
