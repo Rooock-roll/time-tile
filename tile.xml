@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd7df0efc2a2ec2a7f7ecf7e53fad5179fe0e7fd/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b06983837cbf03492ae980ae08180f52361a9306/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About Kelly Morrison, Minnesota’s New Incoming Senator</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd7df0efc2a2ec2a7f7ecf7e53fad5179fe0e7fd/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passa…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b06983837cbf03492ae980ae08180f52361a9306/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About Kelly Morrison, Minnesota’s New Incoming Senator</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Incoming Minnesota Gov. Amy Klobuchar announced on Monday that she is tapping Democratic Representative Kelly Morrison to fill her seat in the Senate . “I’ve loved …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd7df0efc2a2ec2a7f7ecf7e53fad5179fe0e7fd/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b06983837cbf03492ae980ae08180f52361a9306/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About Kelly Morrison, Minnesota’s New Incoming Senator</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Incoming Minnesota Gov. Amy Klobuchar announced on Monday that she is tapping Democratic Representative Kelly Morrison to fill her seat in the Senate . “I’ve loved being your Senator; it’s been an incredible honor. And I think I’ve gained a good sense of what it takes to be an effective Senator,” Klobuchar said in a video shared on social media. “For me, results are what matter. So my top consideration is choosing someone who knows how to get things done and who lo…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The Protect College Spo…</text>
+      <text hint-style="caption">What to Know About Kell…</text>
     </binding>
   </visual>
 </tile>
