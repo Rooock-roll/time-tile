@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@05a40e185351e4df999fb1a22ce5992e1aed9c6c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Expect From Trump’s First Meeting With Israel’s New Prime Minister</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@17818ac32731ba24ef92ee4d218111719cf95f32/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@05a40e185351e4df999fb1a22ce5992e1aed9c6c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Expect From Trump’s First Meeting With Israel’s New Prime Minister</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@17818ac32731ba24ef92ee4d218111719cf95f32/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passa…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@05a40e185351e4df999fb1a22ce5992e1aed9c6c/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Expect From Trump’s First Meeting With Israel’s New Prime Minister</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10. Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@17818ac32731ba24ef92ee4d218111719cf95f32/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What to Expect From Tru…</text>
+      <text hint-style="caption">The Protect College Spo…</text>
     </binding>
   </visual>
 </tile>
