@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@429991dc7fbb84c06c456a030b91c64fd7fdaec3/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b69df1d9f24c9007e5ed422029a14e07661b1a0/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@429991dc7fbb84c06c456a030b91c64fd7fdaec3/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b69df1d9f24c9007e5ed422029a14e07661b1a0/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passa…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@429991dc7fbb84c06c456a030b91c64fd7fdaec3/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7b69df1d9f24c9007e5ed422029a14e07661b1a0/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Protect College Sports Act Created an Unnecessary Mess</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility…</text>
     </binding>
