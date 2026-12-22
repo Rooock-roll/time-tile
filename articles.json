@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-22T13:31:01.895482+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-22T13:45:46.844986+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The 10 Best K-Dramas of 2026",
     "The Return of Measles Is Changing What It Means to Be a Parent in America",
     "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
     "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
-    "The Protect College Sports Act Created an Unnecessary Mess",
-    "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator"
+    "The Protect College Sports Act Created an Unnecessary Mess"
   ],
   "articles": [
+    {
+      "title": "The 10 Best K-Dramas of 2026",
+      "summary": "In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant global pop-culture landscape. As with previous years ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt52b0f360b1a4fae2/6b2517e1b3584d359f9dea68/Most_Anticipated_K-Dramas_Featured_Image.png?branch=production"
+    },
     {
       "title": "The Return of Measles Is Changing What It Means to Be a Parent in America",
       "summary": "A baby boarding a quick flight to visit their grandparents in another U.S. city should not require the kind of infectious disease risk assessment we have traditionally associated with international travel. Yet that is increasingly the reality of raising an infant in America. On Dec. 9, the American Academy of Pediatrics expanded its guidance on early measles, mumps, and rubella (MMR) vaccination, advising that an additional dose may be appropriate for infants ages 6 to 11 months traveling long distances within the ",
@@ -29,11 +34,6 @@
       "title": "The Protect College Sports Act Created an Unnecessary Mess",
       "summary": "Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility window for college athletes, and increasing the am",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfc99b564d6189fcc/6b297ef1a1cb0650280dc3c6/protect-college-sports-01.jpg?branch=production"
-    },
-    {
-      "title": "What to Know About Kelly Morrison, Minnesota’s New Incoming Senator",
-      "summary": "Incoming Minnesota Gov. Amy Klobuchar announced on Monday that she is tapping Democratic Representative Kelly Morrison to fill her seat in the Senate . “I’ve loved being your Senator; it’s been an incredible honor. And I think I’ve gained a good sense of what it takes to be an effective Senator,” Klobuchar said in a video shared on social media. “For me, results are what matter. So my top consideration is choosing someone who knows how to get things done and who loves our state as much as I do.” “Today, I’m naming ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7c0f9b80dda7f9ab/6b2977adb3584d469b9dfc4f/MN-Morrison.jpg?branch=production"
     }
   ]
 }
