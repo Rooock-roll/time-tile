@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75577489b17e0b1dd1fce28ef06082afea2d2550/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@def20234518373bdd2d36cfad67df2015b0450c4/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Return of Measles Is Changing What It Means to Be a Parent in America</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75577489b17e0b1dd1fce28ef06082afea2d2550/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic productio…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@def20234518373bdd2d36cfad67df2015b0450c4/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Return of Measles Is Changing What It Means to Be a Parent in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">A baby boarding a quick flight to visit their grandparents in another U.S. city should not require the kind of infectious disease risk assessment we have traditiona…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75577489b17e0b1dd1fce28ef06082afea2d2550/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant gl…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@def20234518373bdd2d36cfad67df2015b0450c4/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Return of Measles Is Changing What It Means to Be a Parent in America</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">A baby boarding a quick flight to visit their grandparents in another U.S. city should not require the kind of infectious disease risk assessment we have traditionally associated with international travel. Yet that is increasingly the reality of raising an infant in America. On Dec. 9, the American Academy of Pediatrics expanded its guidance on early measles, mumps, and rubella (MMR) vaccination, advising that an additional dose may be appropriate for infants ages …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 10 Best K-Dramas of…</text>
+      <text hint-style="caption">The Return of Measles I…</text>
     </binding>
   </visual>
 </tile>
