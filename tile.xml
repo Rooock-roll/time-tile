@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@26a05c09c541f86fccd5079e3f5de3824c5061be/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b30eb6b4e37347a97d54e454d25b179f826108d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Myth of the AI Miracle</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@26a05c09c541f86fccd5079e3f5de3824c5061be/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b30eb6b4e37347a97d54e454d25b179f826108d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Myth of the AI Miracle</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Before Anthropic’s record-breaking initial public offering last month , the company issued a weighty declaration : “Our aim is to help humankind chart a safe course…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@26a05c09c541f86fccd5079e3f5de3824c5061be/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6b30eb6b4e37347a97d54e454d25b179f826108d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Myth of the AI Miracle</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Before Anthropic’s record-breaking initial public offering last month , the company issued a weighty declaration : “Our aim is to help humankind chart a safe course through this technological evolution, open new frontiers for discovery, and bring forth an age of miracles.” That is a laudable aspiration, and the industry can already point to extraordinary success in pushing the boundaries of scientific research , pure math , and engineering . But as impressive as th…</text>
     </binding>
