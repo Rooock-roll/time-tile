@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-22T18:15:48.110581+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-22T18:31:25.712075+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "You Might Be Iron Deficient and Not Know It",
     "The 10 Best K-Dramas of 2026",
     "The Return of Measles Is Changing What It Means to Be a Parent in America",
     "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
-    "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
-    "The Protect College Sports Act Created an Unnecessary Mess"
+    "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister"
   ],
   "articles": [
+    {
+      "title": "You Might Be Iron Deficient and Not Know It",
+      "summary": "An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to the rest of the body. Iron is also crucial for healthy brain and muscle function, as well as skin, hair, nails, and the immune system. But many people don’t even realize they’re suffering from iron deficiency, which can include symptoms like tiredness, brain fog, headaches, hair loss, and changes in mood. “They’ll have these nonspecific symptoms, and they’",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta53da8ce0540b1c3/6b257c5ab378c9b4ccf10c7e/Iron_Deficiency.png?branch=production"
+    },
     {
       "title": "The 10 Best K-Dramas of 2026",
       "summary": "In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant global pop-culture landscape. As with previous years ",
@@ -29,11 +34,6 @@
       "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
       "summary": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10. Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return in the coming weeks. Tuesday’s meeting could, howe",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc4e25028887916ca/6b29a1ea4701314becdea11a/GettyImages-2310091505.jpg?branch=production"
-    },
-    {
-      "title": "The Protect College Sports Act Created an Unnecessary Mess",
-      "summary": "Leave it to the American federal government to attack a legit sports problem—and needlessly create another headache. That’s exactly what has happened with the passage of the Protect College Sports Act of 2026 (PCSA), in the halls of the Senate in the wee hours of Sunday morning. The Senate approved an amended House version of the bill, which in addition to limiting how often athletes can transfer between schools without penalty, establishing a five-year eligibility window for college athletes, and increasing the am",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfc99b564d6189fcc/6b297ef1a1cb0650280dc3c6/protect-college-sports-01.jpg?branch=production"
     }
   ]
 }
