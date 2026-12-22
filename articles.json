@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-22T19:15:48.864317+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-22T19:31:09.110425+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "What to Know About the MERS Cases Reported in China",
     "You Might Be Iron Deficient and Not Know It",
     "The 10 Best K-Dramas of 2026",
     "The Return of Measles Is Changing What It Means to Be a Parent in America",
-    "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
-    "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister"
+    "Jackie Kennedy, the CIA, and the Geopolitics of Fashion"
   ],
   "articles": [
+    {
+      "title": "What to Know About the MERS Cases Reported in China",
+      "summary": "On Dec. 18, health officials in China reported three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) to the World Health Organization (WHO). MERS was confirmed by health labs in all three cases, and one of the infected patients has died. MERS is caused by a coronavirus: the same group of viruses from which SARS-CoV-2, which causes COVID, originates. But it's not new. MERS was first identified in Saudi Arabia and Jordan in 2012. It is most often transmitted to people from contact with infected camel",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3273130f89f779e3/6b2a98c1f45c3b14b7aac298/GettyImages-489723939.jpg?branch=production"
+    },
     {
       "title": "You Might Be Iron Deficient and Not Know It",
       "summary": "An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to the rest of the body. Iron is also crucial for healthy brain and muscle function, as well as skin, hair, nails, and the immune system. But many people don’t even realize they’re suffering from iron deficiency, which can include symptoms like tiredness, brain fog, headaches, hair loss, and changes in mood. “They’ll have these nonspecific symptoms, and they’",
@@ -29,11 +34,6 @@
       "title": "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
       "summary": "On an April 1962 evening, President John F. Kennedy and Jackie Kennedy hosted Shah Mohammed Reza Pahlavi of Iran and his wife, Empress Farah Diba, at the White House. The Cold War was hot. President Kennedy was working to cement his relationship with the Shah and offering strategic and economic backing for Iran to stay on the American side in the great contest against the Soviet Union. The First Lady was at work as well. Kennedy was a great Cold War messaging asset for America, as James Bond was to Britain. Her she",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ef3c41a07a36901/6b2977fc268d41bd5ce17773/GettyImages-817518.jpg?branch=production"
-    },
-    {
-      "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
-      "summary": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10. Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return in the coming weeks. Tuesday’s meeting could, howe",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc4e25028887916ca/6b29a1ea4701314becdea11a/GettyImages-2310091505.jpg?branch=production"
     }
   ]
 }
