@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bd0650e0bc50659bf29ce4214be0f062ea08437/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@878ee62f0ddd68570406852feec8cc78334e2b2c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bd0650e0bc50659bf29ce4214be0f062ea08437/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@878ee62f0ddd68570406852feec8cc78334e2b2c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9bd0650e0bc50659bf29ce4214be0f062ea08437/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@878ee62f0ddd68570406852feec8cc78334e2b2c/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 or 2024 should be the same person he was in 1970, and Clint Eastwood, who died on Dec. 22 at age 96, recognized that without even trying. Eastwood is revered for roles like the rule-breaking cop in Dirty Harry and its sequels: he’s often considered a man’s man, a representative of strong, silent types wh…</text>
     </binding>
