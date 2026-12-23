@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b59c607d35d31bf4d6d1d0fbf7f58ac470f76d82/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75c0c96bb8d71a33a18cf9ac9e6a5bdd5395115e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the MERS Cases Reported in China</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b59c607d35d31bf4d6d1d0fbf7f58ac470f76d82/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75c0c96bb8d71a33a18cf9ac9e6a5bdd5395115e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the MERS Cases Reported in China</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 18, health officials in China reported three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) to the World Health Organization (WHO). MERS w…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b59c607d35d31bf4d6d1d0fbf7f58ac470f76d82/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@75c0c96bb8d71a33a18cf9ac9e6a5bdd5395115e/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the MERS Cases Reported in China</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 18, health officials in China reported three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) to the World Health Organization (WHO). MERS was confirmed by health labs in all three cases, and one of the infected patients has died. MERS is caused by a coronavirus: the same group of viruses from which SARS-CoV-2, which causes COVID, originates. But it's not new. MERS was first identified in Saudi Arabia and Jordan in 2012. It is most often tra…</text>
     </binding>
