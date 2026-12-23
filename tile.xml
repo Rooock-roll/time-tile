@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3130ca8cec19e3d93f87fa69063121eb8a5e69c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f794d249be4e35860dddfbe907a0f2ff21369920/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3130ca8cec19e3d93f87fa69063121eb8a5e69c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f794d249be4e35860dddfbe907a0f2ff21369920/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles o…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@b3130ca8cec19e3d93f87fa69063121eb8a5e69c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f794d249be4e35860dddfbe907a0f2ff21369920/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles of Central America to the rubble of Beirut and the eerie offices of the Kremlin. Whether grilling political figures such as Mikhail Gorbachev— for the Soviet leader's first interview with an American outlet —or nurturing the next generation of news correspondents, Dick never wavered in his distaste for hy…</text>
     </binding>
