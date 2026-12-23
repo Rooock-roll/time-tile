@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@304d8e9cb010f3c600efb26d7a565e3d86996ff2/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">You Might Be Iron Deficient and Not Know It</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f362a7c86e62f47a0a5539d524debcbeb2a015d4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@304d8e9cb010f3c600efb26d7a565e3d86996ff2/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">You Might Be Iron Deficient and Not Know It</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to th…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f362a7c86e62f47a0a5539d524debcbeb2a015d4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic productio…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@304d8e9cb010f3c600efb26d7a565e3d86996ff2/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">You Might Be Iron Deficient and Not Know It</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to the rest of the body. Iron is also crucial for healthy brain and muscle function, as well as skin, hair, nails, and the immune system. But many people don’t even realize they’re suffering from iron deficiency, which can include symptoms like tiredness, brain fog, headaches, hair loss, and changes in mood. …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f362a7c86e62f47a0a5539d524debcbeb2a015d4/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 10 Best K-Dramas of 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant gl…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">You Might Be Iron Defic…</text>
+      <text hint-style="caption">The 10 Best K-Dramas of…</text>
     </binding>
   </visual>
 </tile>
