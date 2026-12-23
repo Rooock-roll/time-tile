@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78d61ec75d9aead50c9e838a5e69502841220e23/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0382bd3a064db61f0c1fb09795b50935e61f69a1/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78d61ec75d9aead50c9e838a5e69502841220e23/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0382bd3a064db61f0c1fb09795b50935e61f69a1/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernes…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78d61ec75d9aead50c9e838a5e69502841220e23/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0382bd3a064db61f0c1fb09795b50935e61f69a1/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public o…</text>
     </binding>
