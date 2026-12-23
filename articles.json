@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-23T18:01:17.713348+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-23T18:15:45.544031+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Great Contradiction of American Pronatalism",
+    "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
     "Robert Eggers' Werwulf Is a Dreary Medieval Slog",
     "The Unexpected Main Characters of AI in 2026",
-    "10 Questions to Ask Your Siblings Now That You’re Adults",
-    "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
-    "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood"
+    "10 Questions to Ask Your Siblings Now That You’re Adults"
   ],
   "articles": [
+    {
+      "title": "The Great Contradiction of American Pronatalism",
+      "summary": "“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this year for 29-year-olds in France. Although the wording was later softened before the letter was sent, the apparent goal of the initiative was unchanged: to raise awareness about the country’s dwindling fertility rate, which hit a record low in 2025. That year, more deaths than births were recorded in France, something that hadn’t happened since the end o",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e4517671f781d59/6b2c067ecae7640acb014ca3/JD-Vance-Pronatalism.jpg?branch=production"
+    },
+    {
+      "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+      "summary": "At least 14 people have been killed in “evil” Russian strikes across Ukraine as Vladimir Putin ramped up attacks ahead of the first of three Christmas period cease-fires set to be observed by Kyiv and Moscow. Russia struck at cities across Ukraine in an overnight barrage. In the capital Kyiv , at least six people were killed and a further 14 injured after attacks targeted residential areas. In Zaporizhzhia , another seven people died, including a mother and two children, when an apartment building was hit. Ukrainia",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfb0214df428d94df/6b2be0fe72b8cd03541e3c87/zelensky-ceasefire-dec23.jpg?branch=production"
+    },
     {
       "title": "Robert Eggers' Werwulf Is a Dreary Medieval Slog",
       "summary": "Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: after one of the man’s full-moon jaunts, once he has ",
@@ -24,16 +34,6 @@
       "title": "10 Questions to Ask Your Siblings Now That You’re Adults",
       "summary": "You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especially if your conversations tend to revolve around fami",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcffb63d60d9fa440/6b25770af14c3d7b09342baa/10_Questions_to_Ask_Your_Siblings_Now_That_You%E2%80%99re_Adults.png?branch=production"
-    },
-    {
-      "title": "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
-      "summary": "The blue wave that swept Democrats into control of Congress will create an unexpected opportunity for our oceans, and lawmakers just gave the incoming majority a head start. Earlier this month, President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law. The bill is not perfect; both tribal governments and environmental groups have raised concerns. But tucked inside is a major breakthrough for clean power: a provision that streamlines federal licensing for small marine energy projects.",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4917a4fbf0c70879/6b2ae4edb3584d26a79e02a9/wave-energy.jpg?branch=production"
-    },
-    {
-      "title": "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
-      "summary": "In the hours after Clint Eastwood’s death was announced, tributes have poured in from Hollywood and beyond for the veteran actor, director, and producer. A family spokesperson confirmed to the New York Times that Eastwood “passed away peacefully” at his ranch in Carmel, Calif., on Tuesday. He was 96 years old. Eastwood’s storied seven-decade career took him from the mercenary gunslinger of Sergio Leone’s spaghetti western “The Man With No Name” Trilogy to the titular maverick cop in the Dirty Harry films. Eastwood ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blted22794c3cff1bf5/6b2b8c4586f35f6f1bc48f34/clint-eastwood-remembrance-041.JPG?branch=production"
     }
   ]
 }

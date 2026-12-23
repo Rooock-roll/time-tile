@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2327a96f3c94fe4a6bcdc78a742d2efe143bc1e8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a2979a8c1adcdf892c36c8a3bdcefa8db4635fa/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2327a96f3c94fe4a6bcdc78a742d2efe143bc1e8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a2979a8c1adcdf892c36c8a3bdcefa8db4635fa/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2327a96f3c94fe4a6bcdc78a742d2efe143bc1e8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: af…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4a2979a8c1adcdf892c36c8a3bdcefa8db4635fa/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this year for 29-year-olds in France. Although the wording was later softened before the letter was sent, the apparent goal of the initiative was unchanged: to raise awareness about the country’s dwindling fertility rate, which hit a record low in 2025. That year, more deaths than births were recorded in Fra…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Robert Eggers' Werwulf …</text>
+      <text hint-style="caption">The Great Contradiction…</text>
     </binding>
   </visual>
 </tile>
