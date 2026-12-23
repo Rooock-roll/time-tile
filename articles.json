@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-23T11:45:45.562436+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-23T12:01:15.584343+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
     "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
     "Clint Eastwood Refused to Fade Away",
     "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
-    "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
-    "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way"
+    "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare"
   ],
   "articles": [
+    {
+      "title": "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
+      "summary": "The blue wave that swept Democrats into control of Congress will create an unexpected opportunity for our oceans, and lawmakers just gave the incoming majority a head start. Earlier this month, President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law. The bill is not perfect; both tribal governments and environmental groups have raised concerns. But tucked inside is a major breakthrough for clean power: a provision that streamlines federal licensing for small marine energy projects.",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4917a4fbf0c70879/6b2ae4edb3584d26a79e02a9/wave-energy.jpg?branch=production"
+    },
     {
       "title": "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
       "summary": "In the hours after Clint Eastwood’s death was announced, tributes have poured in from Hollywood and beyond for the veteran actor, director, and producer. A family spokesperson confirmed to the New York Times that Eastwood “passed away peacefully” at his ranch in Carmel, Calif., on Tuesday. He was 96 years old. Eastwood’s storied seven-decade career took him from the mercenary gunslinger of Sergio Leone’s spaghetti western “The Man With No Name” Trilogy to the titular maverick cop in the Dirty Harry films. Eastwood ",
@@ -29,11 +34,6 @@
       "title": "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
       "summary": "If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviation Administration said that it expects this year to",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta9017fe67e9f1868/6b2ae2ebb3584df62e9e02a1/Holiday-Travel.jpg?branch=production"
-    },
-    {
-      "title": "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
-      "summary": "President Donald Trump said Tuesday that the federal government has signed a contract to sell the three-building complex that serves as the headquarters of the American Red Cross to his presidential library foundation for $25 million—a move that blindsided Red Cross leadership and drew immediate blowback from Democrats on Capitol Hill. Senator Maggie Hassan of New Hampshire, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, has already launched an investigation into the deal, re",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6c582c306a54775a/6b2ae1aee363440adf70be55/GettyImages-2310516321.jpg?branch=production"
     }
   ]
 }
