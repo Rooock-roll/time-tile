@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-23T05:30:59.309713+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-23T05:45:42.717970+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
     "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
     "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
     "What to Know About the MERS Cases Reported in China",
-    "You Might Be Iron Deficient and Not Know It",
-    "The 10 Best K-Dramas of 2026"
+    "You Might Be Iron Deficient and Not Know It"
   ],
   "articles": [
+    {
+      "title": "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
+      "summary": "Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public office for life, after the Southeast Asian nation’s ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt833a6751e7336006/6b2b57dd86f35f4358c48e1f/V-1.jpeg?branch=production"
+    },
     {
       "title": "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
       "summary": "If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviation Administration said that it expects this year to",
@@ -29,11 +34,6 @@
       "title": "You Might Be Iron Deficient and Not Know It",
       "summary": "An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to the rest of the body. Iron is also crucial for healthy brain and muscle function, as well as skin, hair, nails, and the immune system. But many people don’t even realize they’re suffering from iron deficiency, which can include symptoms like tiredness, brain fog, headaches, hair loss, and changes in mood. “They’ll have these nonspecific symptoms, and they’",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta53da8ce0540b1c3/6b257c5ab378c9b4ccf10c7e/Iron_Deficiency.png?branch=production"
-    },
-    {
-      "title": "The 10 Best K-Dramas of 2026",
-      "summary": "In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant global pop-culture landscape. As with previous years ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt52b0f360b1a4fae2/6b2517e1b3584d359f9dea68/Most_Anticipated_K-Dramas_Featured_Image.png?branch=production"
     }
   ]
 }
