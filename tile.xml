@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@531af1984cf073e6142b83ffdedcc80d1ddf7db7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d20ac1888f2b1712d8f53792cd04c0adf420828a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@531af1984cf073e6142b83ffdedcc80d1ddf7db7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d20ac1888f2b1712d8f53792cd04c0adf420828a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernes…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@531af1984cf073e6142b83ffdedcc80d1ddf7db7/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 or 2024 should be the same person he was in 1970, and Clint Eastwood, who died on Dec. 22 at age 96, recognized that without even trying. Eastwood is revered for roles like the rule-breaking cop in Dirty Harry and its sequels: he’s often considered a man’s man, a representative of strong, silent types wh…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d20ac1888f2b1712d8f53792cd04c0adf420828a/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public o…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Clint Eastwood Refused …</text>
+      <text hint-style="caption">What Sara Duterte’s Imp…</text>
     </binding>
   </visual>
 </tile>
