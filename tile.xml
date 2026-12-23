@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8ead7c736fafdcd80c93d9b5b4a9d98f3a49a892/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49bb921117c7aec1460856c46b91cc51c5140ea3/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8ead7c736fafdcd80c93d9b5b4a9d98f3a49a892/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49bb921117c7aec1460856c46b91cc51c5140ea3/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to trav…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8ead7c736fafdcd80c93d9b5b4a9d98f3a49a892/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@49bb921117c7aec1460856c46b91cc51c5140ea3/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviati…</text>
     </binding>
