@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-23T12:45:46.264200+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-23T13:01:29.182534+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "10 Questions to Ask Your Siblings Now That You’re Adults",
     "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
     "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
     "Clint Eastwood Refused to Fade Away",
-    "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
-    "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare"
+    "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics"
   ],
   "articles": [
+    {
+      "title": "10 Questions to Ask Your Siblings Now That You’re Adults",
+      "summary": "You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especially if your conversations tend to revolve around fami",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcffb63d60d9fa440/6b25770af14c3d7b09342baa/10_Questions_to_Ask_Your_Siblings_Now_That_You%E2%80%99re_Adults.png?branch=production"
+    },
     {
       "title": "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
       "summary": "The blue wave that swept Democrats into control of Congress will create an unexpected opportunity for our oceans, and lawmakers just gave the incoming majority a head start. Earlier this month, President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law. The bill is not perfect; both tribal governments and environmental groups have raised concerns. But tucked inside is a major breakthrough for clean power: a provision that streamlines federal licensing for small marine energy projects.",
@@ -29,11 +34,6 @@
       "title": "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
       "summary": "Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public office for life, after the Southeast Asian nation’s ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt833a6751e7336006/6b2b57dd86f35f4358c48e1f/V-1.jpeg?branch=production"
-    },
-    {
-      "title": "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
-      "summary": "If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviation Administration said that it expects this year to",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta9017fe67e9f1868/6b2ae2ebb3584df62e9e02a1/Holiday-Travel.jpg?branch=production"
     }
   ]
 }

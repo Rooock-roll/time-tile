@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fdab44a9c7ac929ed7ccd3f3a26836fb041b633/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2056fe2b0d273b2766518c6c83343c7b9d3d21a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fdab44a9c7ac929ed7ccd3f3a26836fb041b633/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to trav…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2056fe2b0d273b2766518c6c83343c7b9d3d21a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lu…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4fdab44a9c7ac929ed7ccd3f3a26836fb041b633/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviati…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2056fe2b0d273b2766518c6c83343c7b9d3d21a5/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especiall…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Holiday Crowds and a Wi…</text>
+      <text hint-style="caption">10 Questions to Ask You…</text>
     </binding>
   </visual>
 </tile>
