@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96a4f5cc0e325fb6e6bd194f09a5e4ea2cf88ab0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67f73f48ce08231f4231f09273a95df94ff36d64/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">To Meet Surging Energy Demand, America Needs to Look to the Ocean</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96a4f5cc0e325fb6e6bd194f09a5e4ea2cf88ab0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lu…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67f73f48ce08231f4231f09273a95df94ff36d64/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">To Meet Surging Energy Demand, America Needs to Look to the Ocean</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The blue wave that swept Democrats into control of Congress will create an unexpected opportunity for our oceans, and lawmakers just gave the incoming majority a he…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@96a4f5cc0e325fb6e6bd194f09a5e4ea2cf88ab0/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">10 Questions to Ask Your Siblings Now That You’re Adults</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especiall…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@67f73f48ce08231f4231f09273a95df94ff36d64/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">To Meet Surging Energy Demand, America Needs to Look to the Ocean</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The blue wave that swept Democrats into control of Congress will create an unexpected opportunity for our oceans, and lawmakers just gave the incoming majority a head start. Earlier this month, President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law. The bill is not perfect; both tribal governments and environmental groups have raised concerns. But tucked inside is a major breakthrough for clean power: a provision that streamlines …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">10 Questions to Ask You…</text>
+      <text hint-style="caption">To Meet Surging Energy …</text>
     </binding>
   </visual>
 </tile>
