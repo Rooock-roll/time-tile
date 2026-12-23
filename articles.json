@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-23T07:15:49.228327+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-23T07:31:02.586891+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Clint Eastwood Refused to Fade Away",
     "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
     "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
     "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
-    "What to Know About the MERS Cases Reported in China",
-    "You Might Be Iron Deficient and Not Know It"
+    "What to Know About the MERS Cases Reported in China"
   ],
   "articles": [
+    {
+      "title": "Clint Eastwood Refused to Fade Away",
+      "summary": "The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 or 2024 should be the same person he was in 1970, and Clint Eastwood, who died on Dec. 22 at age 96, recognized that without even trying. Eastwood is revered for roles like the rule-breaking cop in Dirty Harry and its sequels: he’s often considered a man’s man, a representative of strong, silent types who live by a sinewy code of honor. And he was partly",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb20c2da25fa3ede2/6b2b6e9e3bea45494f7e33e0/clint-eastwood-remembrance-043.JPG?branch=production"
+    },
     {
       "title": "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
       "summary": "Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public office for life, after the Southeast Asian nation’s ",
@@ -29,11 +34,6 @@
       "title": "What to Know About the MERS Cases Reported in China",
       "summary": "On Dec. 18, health officials in China reported three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) to the World Health Organization (WHO). MERS was confirmed by health labs in all three cases, and one of the infected patients has died. MERS is caused by a coronavirus: the same group of viruses from which SARS-CoV-2, which causes COVID, originates. But it's not new. MERS was first identified in Saudi Arabia and Jordan in 2012. It is most often transmitted to people from contact with infected camel",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3273130f89f779e3/6b2a98c1f45c3b14b7aac298/GettyImages-489723939.jpg?branch=production"
-    },
-    {
-      "title": "You Might Be Iron Deficient and Not Know It",
-      "summary": "An estimated one in three people in the U.S. is deficient in iron, an essential mineral responsible for making hemoglobin, which carries oxygen from the lungs to the rest of the body. Iron is also crucial for healthy brain and muscle function, as well as skin, hair, nails, and the immune system. But many people don’t even realize they’re suffering from iron deficiency, which can include symptoms like tiredness, brain fog, headaches, hair loss, and changes in mood. “They’ll have these nonspecific symptoms, and they’",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta53da8ce0540b1c3/6b257c5ab378c9b4ccf10c7e/Iron_Deficiency.png?branch=production"
     }
   ]
 }

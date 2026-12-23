@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f003437bcd995735ced95b2f293995040e32920d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@db36a8ae91a1e0d0960a9d066fd1a20357d92ae0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f003437bcd995735ced95b2f293995040e32920d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump said Tuesday that the federal government has signed a contract to sell the three-building complex that serves as the headquarters of the Amer…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@db36a8ae91a1e0d0960a9d066fd1a20357d92ae0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f003437bcd995735ced95b2f293995040e32920d/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump said Tuesday that the federal government has signed a contract to sell the three-building complex that serves as the headquarters of the American Red Cross to his presidential library foundation for $25 million—a move that blindsided Red Cross leadership and drew immediate blowback from Democrats on Capitol Hill. Senator Maggie Hassan of New Hampshire, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, has …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@db36a8ae91a1e0d0960a9d066fd1a20357d92ae0/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Clint Eastwood Refused to Fade Away</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 or 2024 should be the same person he was in 1970, and Clint Eastwood, who died on Dec. 22 at age 96, recognized that without even trying. Eastwood is revered for roles like the rule-breaking cop in Dirty Harry and its sequels: he’s often considered a man’s man, a representative of strong, silent types wh…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Why Trump Wants to Acqu…</text>
+      <text hint-style="caption">Clint Eastwood Refused …</text>
     </binding>
   </visual>
 </tile>
