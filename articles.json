@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-23T15:45:47.668437+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-23T15:57:06.335651+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Robert Eggers' Werwulf Is a Dreary Medieval Slog",
+    "The Unexpected Main Characters of AI in 2026",
     "10 Questions to Ask Your Siblings Now That You’re Adults",
     "To Meet Surging Energy Demand, America Needs to Look to the Ocean",
-    "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
-    "Clint Eastwood Refused to Fade Away",
-    "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics"
+    "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood"
   ],
   "articles": [
+    {
+      "title": "Robert Eggers' Werwulf Is a Dreary Medieval Slog",
+      "summary": "Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: after one of the man’s full-moon jaunts, once he has ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt084142860cfccb6c/6b2b1fc23bea4514ab7e3315/4251_D050_01567_R.jpg?branch=production"
+    },
+    {
+      "title": "The Unexpected Main Characters of AI in 2026",
+      "summary": "One year ago, TIME put eight titans of AI on the cover of our Person of the Year issue, highlighting how much power and influence had become concentrated at the top of the industry. While those leaders are still massively influential , this year saw the rise and fall of many unexpected heroes and villains. They took actions related to AI that sparked fierce debates, exemplified larger trends, or changed the course of a volatile, impressionable industry. A famous tweet cautions against ever becoming the “main charac",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7c3a257ab85dd67a/6b2bdf9386f35f1e65c4913b/GettyImages-2275637176.jpg?branch=production"
+    },
     {
       "title": "10 Questions to Ask Your Siblings Now That You’re Adults",
       "summary": "You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especially if your conversations tend to revolve around fami",
@@ -24,16 +34,6 @@
       "title": "‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood",
       "summary": "In the hours after Clint Eastwood’s death was announced, tributes have poured in from Hollywood and beyond for the veteran actor, director, and producer. A family spokesperson confirmed to the New York Times that Eastwood “passed away peacefully” at his ranch in Carmel, Calif., on Tuesday. He was 96 years old. Eastwood’s storied seven-decade career took him from the mercenary gunslinger of Sergio Leone’s spaghetti western “The Man With No Name” Trilogy to the titular maverick cop in the Dirty Harry films. Eastwood ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blted22794c3cff1bf5/6b2b8c4586f35f6f1bc48f34/clint-eastwood-remembrance-041.JPG?branch=production"
-    },
-    {
-      "title": "Clint Eastwood Refused to Fade Away",
-      "summary": "The best measure of a man at the end of his life isn’t how adamantly he stuck to his guns; it’s how willing he was to change with the times. No one in 1988 or 2008 or 2024 should be the same person he was in 1970, and Clint Eastwood, who died on Dec. 22 at age 96, recognized that without even trying. Eastwood is revered for roles like the rule-breaking cop in Dirty Harry and its sequels: he’s often considered a man’s man, a representative of strong, silent types who live by a sinewy code of honor. And he was partly",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb20c2da25fa3ede2/6b2b6e9e3bea45494f7e33e0/clint-eastwood-remembrance-043.JPG?branch=production"
-    },
-    {
-      "title": "What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics",
-      "summary": "Sara Duterte, the daughter of former strongman Philippine President Rodrigo Duterte and a frontrunner in the 2028 presidential elections , echoed poet William Ernest Henley at the start of impeachment proceedings against her in July. “In this bloodbath and bludgeoning,” the then-Vice President said , “I will be bloodied but unbowed.” Less than six months later, the 48-year-old Duterte was not only removed from the vice presidency but also disqualified from public office for life, after the Southeast Asian nation’s ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt833a6751e7336006/6b2b57dd86f35f4358c48e1f/V-1.jpeg?branch=production"
     }
   ]
 }

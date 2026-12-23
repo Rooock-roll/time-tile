@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0592b051baf74c00b53f234d5f88110b9c403758/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@34aadc29abc9ad3cdf71afb13358059534d95684/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0592b051baf74c00b53f234d5f88110b9c403758/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In the hours after Clint Eastwood’s death was announced, tributes have poured in from Hollywood and beyond for the veteran actor, director, and producer. A family s…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@34aadc29abc9ad3cdf71afb13358059534d95684/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0592b051baf74c00b53f234d5f88110b9c403758/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In the hours after Clint Eastwood’s death was announced, tributes have poured in from Hollywood and beyond for the veteran actor, director, and producer. A family spokesperson confirmed to the New York Times that Eastwood “passed away peacefully” at his ranch in Carmel, Calif., on Tuesday. He was 96 years old. Eastwood’s storied seven-decade career took him from the mercenary gunslinger of Sergio Leone’s spaghetti western “The Man With No Name” Trilogy to the titul…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@34aadc29abc9ad3cdf71afb13358059534d95684/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: af…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">‘It’s Tough Losing Your…</text>
+      <text hint-style="caption">Robert Eggers' Werwulf …</text>
     </binding>
   </visual>
 </tile>
