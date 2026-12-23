@@ -1,22 +1,27 @@
 {
-  "updated": "2026-12-23T19:01:19.747546+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-23T19:15:49.839627+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Remembering Richard Duncan, a 'Wise Friend' to TIME",
     "The Great Contradiction of American Pronatalism",
-    "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+    "Deadly Strikes Continue Ahead of First Russia-Ukraine Ceasefire. What Will the Pause in Fighting Look Like?",
     "Robert Eggers' Werwulf Is a Dreary Medieval Slog",
-    "The Unexpected Main Characters of AI in 2026",
-    "10 Questions to Ask Your Siblings Now That You’re Adults"
+    "The Unexpected Main Characters of AI in 2026"
   ],
   "articles": [
+    {
+      "title": "Remembering Richard Duncan, a 'Wise Friend' to TIME",
+      "summary": "Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles of Central America to the rubble of Beirut and the eerie offices of the Kremlin. Whether grilling political figures such as Mikhail Gorbachev— for the Soviet leader's first interview with an American outlet —or nurturing the next generation of news correspondents, Dick never wavered in his distaste for hype and his belief that integrity was not negotiable",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt02e68a1269abf343/6b2bf68974697f525e7222e6/Nicaragua_1983-2.jpeg?branch=production"
+    },
     {
       "title": "The Great Contradiction of American Pronatalism",
       "summary": "“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this year for 29-year-olds in France. Although the wording was later softened before the letter was sent, the apparent goal of the initiative was unchanged: to raise awareness about the country’s dwindling fertility rate, which hit a record low in 2025. That year, more deaths than births were recorded in France, something that hadn’t happened since the end o",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e4517671f781d59/6b2c067ecae7640acb014ca3/JD-Vance-Pronatalism.jpg?branch=production"
     },
     {
-      "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+      "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Ceasefire. What Will the Pause in Fighting Look Like?",
       "summary": "At least 14 people have been killed in “evil” Russian strikes across Ukraine as Vladimir Putin ramped up attacks ahead of the first of three Christmas period cease-fires set to be observed by Kyiv and Moscow. Russia struck at cities across Ukraine in an overnight barrage. In the capital Kyiv , at least six people were killed and a further 14 injured after attacks targeted residential areas. In Zaporizhzhia , another seven people died, including a mother and two children, when an apartment building was hit. Ukrainia",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfb0214df428d94df/6b2be0fe72b8cd03541e3c87/zelensky-ceasefire-dec23.jpg?branch=production"
     },
@@ -29,11 +34,6 @@
       "title": "The Unexpected Main Characters of AI in 2026",
       "summary": "One year ago, TIME put eight titans of AI on the cover of our Person of the Year issue, highlighting how much power and influence had become concentrated at the top of the industry. While those leaders are still massively influential , this year saw the rise and fall of many unexpected heroes and villains. They took actions related to AI that sparked fierce debates, exemplified larger trends, or changed the course of a volatile, impressionable industry. A famous tweet cautions against ever becoming the “main charac",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7c3a257ab85dd67a/6b2bdf9386f35f1e65c4913b/GettyImages-2275637176.jpg?branch=production"
-    },
-    {
-      "title": "10 Questions to Ask Your Siblings Now That You’re Adults",
-      "summary": "You can still tell the story of your sister’s disastrous fifth-grade haircut in more detail than she can. Yet you might not have any idea where she likes to grab lunch, what she’s watching after work, or what she’s looking forward to this weekend. “We know our siblings extremely well,” says Naama Gershy Tsahor, a professor of psychology at Adelphi University in Garden City, N.Y. “Yet we often don’t know their present selves very well.” Where do you start, especially if your conversations tend to revolve around fami",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcffb63d60d9fa440/6b25770af14c3d7b09342baa/10_Questions_to_Ask_Your_Siblings_Now_That_You%E2%80%99re_Adults.png?branch=production"
     }
   ]
 }
