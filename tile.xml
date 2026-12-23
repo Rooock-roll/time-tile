@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6abf196a90b295c41a61438f3696ecd80bc5720b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cdf864572492d20729e9f5e566cf2dfc1c419b6/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6abf196a90b295c41a61438f3696ecd80bc5720b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cdf864572492d20729e9f5e566cf2dfc1c419b6/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6abf196a90b295c41a61438f3696ecd80bc5720b/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1cdf864572492d20729e9f5e566cf2dfc1c419b6/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: af…</text>
     </binding>
