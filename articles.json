@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-23T00:45:49.953182+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-23T01:01:17.031522+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
+    "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
     "What to Know About the MERS Cases Reported in China",
     "You Might Be Iron Deficient and Not Know It",
-    "The 10 Best K-Dramas of 2026",
-    "The Return of Measles Is Changing What It Means to Be a Parent in America",
-    "Jackie Kennedy, the CIA, and the Geopolitics of Fashion"
+    "The 10 Best K-Dramas of 2026"
   ],
   "articles": [
+    {
+      "title": "Holiday Crowds and a Winter Storm Could Complicate Your Travel Plans. Here’s What to Expect and How to Prepare",
+      "summary": "If you’re planning to travel for the holidays this week, you may be in for some disruptions . The winter holiday season tends to be one of the busiest times to travel, and this year is no exception: AAA is predicting that more than 121 million people will be traveling within the U.S. over the coming days. And the already hectic travel period could be further complicated by inclement weather that is forecasted to hit part of the country this week. The Federal Aviation Administration said that it expects this year to",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta9017fe67e9f1868/6b2ae2ebb3584df62e9e02a1/Holiday-Travel.jpg?branch=production"
+    },
+    {
+      "title": "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
+      "summary": "President Donald Trump said Tuesday that the federal government has signed a contract to sell the three-building complex that serves as the headquarters of the American Red Cross to his presidential library foundation for $25 million—a move that blindsided Red Cross leadership and drew immediate blowback from Democrats on Capitol Hill. Senator Maggie Hassan of New Hampshire, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, has already launched an investigation into the deal, re",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6c582c306a54775a/6b2ae1aee363440adf70be55/GettyImages-2310516321.jpg?branch=production"
+    },
     {
       "title": "What to Know About the MERS Cases Reported in China",
       "summary": "On Dec. 18, health officials in China reported three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) to the World Health Organization (WHO). MERS was confirmed by health labs in all three cases, and one of the infected patients has died. MERS is caused by a coronavirus: the same group of viruses from which SARS-CoV-2, which causes COVID, originates. But it's not new. MERS was first identified in Saudi Arabia and Jordan in 2012. It is most often transmitted to people from contact with infected camel",
@@ -24,16 +34,6 @@
       "title": "The 10 Best K-Dramas of 2026",
       "summary": "In a year when the Korean television industry continued to struggle with the disruptions global streaming giants have introduced to the country’s domestic production and distribution systems, the best dramas of 2026 were not necessarily the most expensive ones. Regardless of budget or distribution platform, they were the series that never forgot story in the pursuit of spectacle, and offered us something refreshing in what can feel like an increasingly redundant global pop-culture landscape. As with previous years ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt52b0f360b1a4fae2/6b2517e1b3584d359f9dea68/Most_Anticipated_K-Dramas_Featured_Image.png?branch=production"
-    },
-    {
-      "title": "The Return of Measles Is Changing What It Means to Be a Parent in America",
-      "summary": "A baby boarding a quick flight to visit their grandparents in another U.S. city should not require the kind of infectious disease risk assessment we have traditionally associated with international travel. Yet that is increasingly the reality of raising an infant in America. On Dec. 9, the American Academy of Pediatrics expanded its guidance on early measles, mumps, and rubella (MMR) vaccination, advising that an additional dose may be appropriate for infants ages 6 to 11 months traveling long distances within the ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt328086e5f88a027e/6b29b45974697f75e17217ed/measles-fact-sheet.jpg?branch=production"
-    },
-    {
-      "title": "Jackie Kennedy, the CIA, and the Geopolitics of Fashion",
-      "summary": "On an April 1962 evening, President John F. Kennedy and Jackie Kennedy hosted Shah Mohammed Reza Pahlavi of Iran and his wife, Empress Farah Diba, at the White House. The Cold War was hot. President Kennedy was working to cement his relationship with the Shah and offering strategic and economic backing for Iran to stay on the American side in the great contest against the Soviet Union. The First Lady was at work as well. Kennedy was a great Cold War messaging asset for America, as James Bond was to Britain. Her she",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ef3c41a07a36901/6b2977fc268d41bd5ce17773/GettyImages-817518.jpg?branch=production"
     }
   ]
 }
