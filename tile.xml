@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69fb2203ad757d6c58ad141acf8ea154b2b1fc88/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@616d22b1a9256bd2c81eb69b70a0318f156d9696/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Your Gifts Say About You</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69fb2203ad757d6c58ad141acf8ea154b2b1fc88/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N.,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@616d22b1a9256bd2c81eb69b70a0318f156d9696/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Your Gifts Say About You</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The most useful holiday gift I ever received was a bottle of CARICARE hair-darkening shampoo from my father-in-law. Not because I used it. Because it told me I was …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@69fb2203ad757d6c58ad141acf8ea154b2b1fc88/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@616d22b1a9256bd2c81eb69b70a0318f156d9696/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Your Gifts Say About You</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The most useful holiday gift I ever received was a bottle of CARICARE hair-darkening shampoo from my father-in-law. Not because I used it. Because it told me I was about to get divorced. We all act as if holiday gifts are about the receiver, what they want, need, or will use. They are. Our gifts are also about how we see the receiver, who we think they are or should be. Our possessions tell stories about ourselves. Consider the clothes in your closet, the art on yo…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">‘We Have Made History’:…</text>
+      <text hint-style="caption">What Your Gifts Say Abo…</text>
     </binding>
   </visual>
 </tile>
