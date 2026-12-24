@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cca7f4fcba1dda80b916dc4ded7b1c3e371a3185/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Deadly Strikes Continue Ahead of First Russia-Ukraine Ceasefire. What Will the Pause in Fighting Look Like?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e7f18f7d4f889e0bb7a7abeaff8e967144fe6dd1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cca7f4fcba1dda80b916dc4ded7b1c3e371a3185/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Deadly Strikes Continue Ahead of First Russia-Ukraine Ceasefire. What Will the Pause in Fighting Look Like?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">At least 14 people have been killed in “evil” Russian strikes across Ukraine as Vladimir Putin ramped up attacks ahead of the first of three Christmas period cease-…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e7f18f7d4f889e0bb7a7abeaff8e967144fe6dd1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cca7f4fcba1dda80b916dc4ded7b1c3e371a3185/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Deadly Strikes Continue Ahead of First Russia-Ukraine Ceasefire. What Will the Pause in Fighting Look Like?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">At least 14 people have been killed in “evil” Russian strikes across Ukraine as Vladimir Putin ramped up attacks ahead of the first of three Christmas period cease-fires set to be observed by Kyiv and Moscow. Russia struck at cities across Ukraine in an overnight barrage. In the capital Kyiv , at least six people were killed and a further 14 injured after attacks targeted residential areas. In Zaporizhzhia , another seven people died, including a mother and two chi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e7f18f7d4f889e0bb7a7abeaff8e967144fe6dd1/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Robert Eggers' Werwulf Is a Dreary Medieval Slog</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Looking for a classy exercise in drab, monotone horror to brighten your Christmas Day? Robert Eggers ’ Werwulf is the movie for you. Aaron Taylor-Johnson stars as a dirty medieval English villager whose body, each full moon, is twisted and wracked into the form of a ravenous, bloodthirsty wolf. By the next day, he’s back to normal, though still dirty. Even so, he’s always welcomed by his wife, played by Lily-Rose Depp , who knows his secret but loves him anyway: af…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Deadly Strikes Continue…</text>
+      <text hint-style="caption">Robert Eggers' Werwulf …</text>
     </binding>
   </visual>
 </tile>
