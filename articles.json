@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-24T17:46:06.227703+00:00",
+  "updated": "2026-12-24T18:01:16.305220+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "An Admiral and a CEO on What to Do Now About AI Cyber Threats",
     "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
     "What Your Gifts Say About You",
     "Where Everyone Ends Up at the End of Emily in Paris",
-    "Remembering Richard Duncan, a 'Wise Friend' to TIME",
-    "The Great Contradiction of American Pronatalism"
+    "Remembering Richard Duncan, a 'Wise Friend' to TIME"
   ],
   "articles": [
+    {
+      "title": "An Admiral and a CEO on What to Do Now About AI Cyber Threats",
+      "summary": "In the spring of 1942, a small team of Navy cryptanalysts working in a basement at Pearl Harbor cracked enough of Japan’s naval code to give Admiral Chester Nimitz a picture of the coming attack on Midway. Washington doubted the assessment, but Nimitz acted on it, turning a mathematical advantage into a strategic victory that changed the course of World War II. Today, mathematical advantage is once again central to our security. But this time, the codebreakers aren’t working in secret basements. They’re running on ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2dc7e45972ed22c/6b2d4ddd5e5d8eb87fc7b1bc/ai-cyberthreats-admiral-ceo.jpg?branch=production"
+    },
     {
       "title": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
       "summary": "Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U.N. “We have just made history. The General Assembl",
@@ -29,11 +34,6 @@
       "title": "Remembering Richard Duncan, a 'Wise Friend' to TIME",
       "summary": "Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles of Central America to the rubble of Beirut and the eerie offices of the Kremlin. Whether grilling political figures such as Mikhail Gorbachev— for the Soviet leader's first interview with an American outlet —or nurturing the next generation of news correspondents, Dick never wavered in his distaste for hype and his belief that integrity was not negotiable",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt02e68a1269abf343/6b2bf68974697f525e7222e6/Nicaragua_1983-2.jpeg?branch=production"
-    },
-    {
-      "title": "The Great Contradiction of American Pronatalism",
-      "summary": "“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this year for 29-year-olds in France. Although the wording was later softened before the letter was sent, the apparent goal of the initiative was unchanged: to raise awareness about the country’s dwindling fertility rate, which hit a record low in 2025. That year, more deaths than births were recorded in France, something that hadn’t happened since the end o",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8e4517671f781d59/6b2c067ecae7640acb014ca3/JD-Vance-Pronatalism.jpg?branch=production"
     }
   ]
 }
