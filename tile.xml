@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bddead1cb653ad5d8cb20a1060167b5ba64b33c2/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd4b358650a5b4deb868ab715c4dd0b012e5656c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bddead1cb653ad5d8cb20a1060167b5ba64b33c2/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The first of three cease-fires to be observed over the Christmas period between Russia and Ukraine came into effect at midnight Moscow time Thursday (4 p.m. E.T Wed…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd4b358650a5b4deb868ab715c4dd0b012e5656c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N.,…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bddead1cb653ad5d8cb20a1060167b5ba64b33c2/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The first of three cease-fires to be observed over the Christmas period between Russia and Ukraine came into effect at midnight Moscow time Thursday (4 p.m. E.T Wednesday) following a barrage of “evil” Russian strikes across Ukraine in the hours prior to the halt in hostilities. “Today marks an important step forward toward peace, and a wonderful Christmas gift for millions of families in Russia and Ukraine,” said President Donald Trump on Truth Social, confirming …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dd4b358650a5b4deb868ab715c4dd0b012e5656c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">First Russia-Ukraine Ch…</text>
+      <text hint-style="caption">‘We Have Made History’:…</text>
     </binding>
   </visual>
 </tile>
