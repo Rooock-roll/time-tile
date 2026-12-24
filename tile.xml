@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@895fd642f018dcfabc92fbe4db04a7dcaefbf9c9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c68db049647133b1667675d18ee86f4c57a14abd/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@895fd642f018dcfabc92fbe4db04a7dcaefbf9c9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c68db049647133b1667675d18ee86f4c57a14abd/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The first of three cease-fires to be observed over the Christmas period between Russia and Ukraine came into effect at midnight Moscow time Thursday (4 p.m. E.T Wed…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@895fd642f018dcfabc92fbe4db04a7dcaefbf9c9/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c68db049647133b1667675d18ee86f4c57a14abd/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The first of three cease-fires to be observed over the Christmas period between Russia and Ukraine came into effect at midnight Moscow time Thursday (4 p.m. E.T Wednesday) following a barrage of “evil” Russian strikes across Ukraine in the hours prior to the halt in hostilities. “Today marks an important step forward toward peace, and a wonderful Christmas gift for millions of families in Russia and Ukraine,” said President Donald Trump on Truth Social, confirming …</text>
     </binding>
