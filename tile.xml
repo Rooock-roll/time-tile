@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ae0a13126df141a1429ed7e7d79ed0f26c27044/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e23d4438c7142f33636873ea32db6bb07b703120/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ae0a13126df141a1429ed7e7d79ed0f26c27044/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles o…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e23d4438c7142f33636873ea32db6bb07b703120/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1ae0a13126df141a1429ed7e7d79ed0f26c27044/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Remembering Richard Duncan, a 'Wise Friend' to TIME</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Richard Duncan, who died on Dec. 12 at age 91, was a legend at TIME. A passionate news hound, he was hungry to experience world events firsthand, from the jungles of Central America to the rubble of Beirut and the eerie offices of the Kremlin. Whether grilling political figures such as Mikhail Gorbachev— for the Soviet leader's first interview with an American outlet —or nurturing the next generation of news correspondents, Dick never wavered in his distaste for hy…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e23d4438c7142f33636873ea32db6bb07b703120/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Great Contradiction of American Pronatalism</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">“It is time to reflect on whether or not to have a child.” That, reportedly, was the proposed opening line of a letter drafted by the French government earlier this year for 29-year-olds in France. Although the wording was later softened before the letter was sent, the apparent goal of the initiative was unchanged: to raise awareness about the country’s dwindling fertility rate, which hit a record low in 2025. That year, more deaths than births were recorded in Fra…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Remembering Richard Dun…</text>
+      <text hint-style="caption">The Great Contradiction…</text>
     </binding>
   </visual>
 </tile>
