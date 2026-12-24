@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@780a870b502e75cb1c71b272cccab3c8a28227dd/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@12c4b92f642092097d09c90a7cdfc5c268364034/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Unexpected Main Characters of AI in 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@780a870b502e75cb1c71b272cccab3c8a28227dd/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@12c4b92f642092097d09c90a7cdfc5c268364034/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Unexpected Main Characters of AI in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">One year ago, TIME put eight titans of AI on the cover of our Person of the Year issue, highlighting how much power and influence had become concentrated at the top…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@780a870b502e75cb1c71b272cccab3c8a28227dd/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@12c4b92f642092097d09c90a7cdfc5c268364034/img/art-4.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Unexpected Main Characters of AI in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">One year ago, TIME put eight titans of AI on the cover of our Person of the Year issue, highlighting how much power and influence had become concentrated at the top of the industry. While those leaders are still massively influential , this year saw the rise and fall of many unexpected heroes and villains. They took actions related to AI that sparked fierce debates, exemplified larger trends, or changed the course of a volatile, impressionable industry. A famous tw…</text>
     </binding>
