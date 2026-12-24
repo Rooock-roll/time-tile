@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac05275fdcb1e6aa0712a796657d753a362b2061/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9269d157eb91f0bf369c676bb533994b45fed003/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac05275fdcb1e6aa0712a796657d753a362b2061/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9269d157eb91f0bf369c676bb533994b45fed003/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N.,…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ac05275fdcb1e6aa0712a796657d753a362b2061/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9269d157eb91f0bf369c676bb533994b45fed003/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U…</text>
     </binding>
