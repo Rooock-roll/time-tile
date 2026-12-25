@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-25T13:31:04.879866+00:00",
+  "updated": "2026-12-25T13:45:46.819745+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
     "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
     "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’",
     "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape",
-    "Christmas in Kyiv",
-    "In Memoriam: Notable People Who Died in 2026"
+    "Christmas in Kyiv"
   ],
   "articles": [
+    {
+      "title": "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
+      "summary": "It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you’ve met briefly along the way in your travels on this Earth. It’s a film about life events that unfold in whispers, in spontaneous laughter, in moments of fear that a loved one is slipping away from us. Leigh’s movies are largely improvisational: he invites actors to appear in them before anyone—even he himself—really knows what they’re going to be about",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3c6d0d40682943e4/6b299a6e3bea45d31b7e2b91/Still_3_Kate_O_Flynn_in_TENDER_LOVING_CARE_courtesy_Joseph_Lynn_%C2%A9%EF%B8%8F_Thin_Man_Films_Ltd_and_Bleecker_Street.jpg?branch=production"
+    },
     {
       "title": "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
       "summary": "In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dressed as if for church. The coach knew him. Three years earlier, the New York Giants had taken John Tuggle with the 335th and final pick of the NFL draft , a selection the league had long treated as a joke. Parcells had kept him on the team anyway, then watched him win over its locker room. Now Tuggle had been sick for two years. His contract had run out i",
@@ -29,11 +34,6 @@
       "title": "Christmas in Kyiv",
       "summary": "On Tuesday night, I was in my apartment in Kyiv. The sky was overcast, and the temperature was 40°F. Santa Claus wasn’t flying in his sleigh across the pre-Christmas sky over Kyiv. Russian missiles targeting the energy infrastructure in the Ukrainian capital were. The electricity went out first. Then the heating. Like most residents of the city, I received messages on “monitor,” one of the Telegram messaging channels alerting people in real-time to incoming Russian attacks. At 10:56 p.m., a message posted on Telegr",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt62f614e13d3ae357/6b2d0339b378c9387bf12b77/GettyImages-2310605066.jpg?branch=production"
-    },
-    {
-      "title": "In Memoriam: Notable People Who Died in 2026",
-      "summary": "From Hollywood heavyweights and trailblazing activists to polarizing political leaders and industry-defining business titans, the world has said goodbye to many notable figures in the past 12 months. Here, we take a look back at some of the prominent people who died—and how their passings were marked. Civil rights pioneer Claudette Colvin died on Jan. 13 at age 86. \"She leaves behind a legacy of courage that helped change the course of American history,\" read a statement from the Claudette Colvin Legacy Foundation.",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltffd1aa88cf27f7b5/6b2e069372b8cd8ecc1e4763/in-memoriam-notable-deaths-2026.jpg?branch=production"
     }
   ]
 }
