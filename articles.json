@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T00:31:04.870484+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-25T00:45:46.675809+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
-    "An Admiral and a CEO on What to Do Now About AI Cyber Threats",
+    "We Can't Afford an AI Cybersecurity Crisis. Every Leader Should Take These Five Steps Now",
     "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
     "What Your Gifts Say About You",
     "Where Everyone Ends Up at the End of Emily in Paris",
@@ -11,7 +11,7 @@
   ],
   "articles": [
     {
-      "title": "An Admiral and a CEO on What to Do Now About AI Cyber Threats",
+      "title": "We Can't Afford an AI Cybersecurity Crisis. Every Leader Should Take These Five Steps Now",
       "summary": "In the spring of 1942, a small team of Navy cryptanalysts working in a basement at Pearl Harbor cracked enough of Japan’s naval code to give Admiral Chester Nimitz a picture of the coming attack on Midway. Washington doubted the assessment, but Nimitz acted on it, turning a mathematical advantage into a strategic victory that changed the course of World War II. Today, mathematical advantage is once again central to our security. But this time, the codebreakers aren’t working in secret basements. They’re running on ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2dc7e45972ed22c/6b2d4ddd5e5d8eb87fc7b1bc/ai-cyberthreats-admiral-ceo.jpg?branch=production"
     },
