@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddaad760048343a08964f819a93be6ee69382ee1/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">An Admiral and a CEO on What to Do Now About AI Cyber Threats</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2ef0810a66f11599a3e201387f4b4543f5200cb0/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddaad760048343a08964f819a93be6ee69382ee1/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">An Admiral and a CEO on What to Do Now About AI Cyber Threats</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In the spring of 1942, a small team of Navy cryptanalysts working in a basement at Pearl Harbor cracked enough of Japan’s naval code to give Admiral Chester Nimitz …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2ef0810a66f11599a3e201387f4b4543f5200cb0/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N.,…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ddaad760048343a08964f819a93be6ee69382ee1/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">An Admiral and a CEO on What to Do Now About AI Cyber Threats</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In the spring of 1942, a small team of Navy cryptanalysts working in a basement at Pearl Harbor cracked enough of Japan’s naval code to give Admiral Chester Nimitz a picture of the coming attack on Midway. Washington doubted the assessment, but Nimitz acted on it, turning a mathematical advantage into a strategic victory that changed the course of World War II. Today, mathematical advantage is once again central to our security. But this time, the codebreakers aren…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2ef0810a66f11599a3e201387f4b4543f5200cb0/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">An Admiral and a CEO on…</text>
+      <text hint-style="caption">‘We Have Made History’:…</text>
     </binding>
   </visual>
 </tile>
