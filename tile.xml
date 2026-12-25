@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@566e29c60edda842a1d307e6fd93f90bd4a8046f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ecfa20546e3fefaa5ce1f18c4df038652d7b3486/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@566e29c60edda842a1d307e6fd93f90bd4a8046f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ecfa20546e3fefaa5ce1f18c4df038652d7b3486/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dres…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@566e29c60edda842a1d307e6fd93f90bd4a8046f/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ecfa20546e3fefaa5ce1f18c4df038652d7b3486/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dressed as if for church. The coach knew him. Three years earlier, the New York Giants had taken John Tuggle with the 335th and final pick of the NFL draft , a selection the league had long treated as a joke. Parcells had kept him on the team anyway, then watched him win over its locker room. Now Tuggle had …</text>
     </binding>
