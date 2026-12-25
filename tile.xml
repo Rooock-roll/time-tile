@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4abd4861f4455a4b241dda4b371589951513a262/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cff914f377d80cfee7b8f88ea99aa13be5d029dc/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4abd4861f4455a4b241dda4b371589951513a262/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Mark Mylod might not be the first person you’d think of to executive produce and direct much of HBO’s Harry Potter series, which debuted on Christmas. One of the cr…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cff914f377d80cfee7b8f88ea99aa13be5d029dc/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4abd4861f4455a4b241dda4b371589951513a262/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Mark Mylod might not be the first person you’d think of to executive produce and direct much of HBO’s Harry Potter series, which debuted on Christmas. One of the creative forces behind Succession , and a director on Shameless , Game of Thrones , and The Last of Us , the Emmy winner is known for work on adult fare. But Mylod loves unwinding the complexities of a family, and what is a magical boarding school if not one big brood? Mylod spoke with TIME about how Phant…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@cff914f377d80cfee7b8f88ea99aa13be5d029dc/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying explosives. During a news conference on Friday, Stubb said that Finland had “no reason” to believe that Russia was deliberately targeting the Scandinavian country. “Finland is not facing a military threat,” he said. “Nevertheless, the incident was extremely serious and exceptiona…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Harry Potter Director M…</text>
+      <text hint-style="caption">Finnish President Says …</text>
     </binding>
   </visual>
 </tile>
