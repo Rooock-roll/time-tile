@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1401a25ddd9cc0e2d8b16b918f1c969fe5f5a466/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8a99213418bce934a639c503d22f0c57206442b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Your Gifts Say About You</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1401a25ddd9cc0e2d8b16b918f1c969fe5f5a466/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8a99213418bce934a639c503d22f0c57206442b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Your Gifts Say About You</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The most useful holiday gift I ever received was a bottle of CARICARE hair-darkening shampoo from my father-in-law. Not because I used it. Because it told me I was …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1401a25ddd9cc0e2d8b16b918f1c969fe5f5a466/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f8a99213418bce934a639c503d22f0c57206442b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Your Gifts Say About You</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The most useful holiday gift I ever received was a bottle of CARICARE hair-darkening shampoo from my father-in-law. Not because I used it. Because it told me I was about to get divorced. We all act as if holiday gifts are about the receiver, what they want, need, or will use. They are. Our gifts are also about how we see the receiver, who we think they are or should be. Our possessions tell stories about ourselves. Consider the clothes in your closet, the art on yo…</text>
     </binding>
