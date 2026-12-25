@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b3af3bc40255757af3602ad2d428d4f12f28f2c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df507d8886e06a764f3999e1bf71092e2f2b4d40/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">In Memoriam: Notable People Who Died in 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b3af3bc40255757af3602ad2d428d4f12f28f2c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df507d8886e06a764f3999e1bf71092e2f2b4d40/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">In Memoriam: Notable People Who Died in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">From Hollywood heavyweights and trailblazing activists to polarizing political leaders and industry-defining business titans, the world has said goodbye to many not…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9b3af3bc40255757af3602ad2d428d4f12f28f2c/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@df507d8886e06a764f3999e1bf71092e2f2b4d40/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">In Memoriam: Notable People Who Died in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">From Hollywood heavyweights and trailblazing activists to polarizing political leaders and industry-defining business titans, the world has said goodbye to many notable figures in the past 12 months. Here, we take a look back at some of the prominent people who died—and how their passings were marked. Civil rights pioneer Claudette Colvin died on Jan. 13 at age 86. &quot;She leaves behind a legacy of courage that helped change the course of American history,&quot; read a sta…</text>
     </binding>
