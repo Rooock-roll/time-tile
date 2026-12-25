@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e264f16b5f88585f73e7c04ca6d1ff57ce29fc83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3643a01c6902549aad668c7815cb2c2a6cdd6b9d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Where Everyone Ends Up at the End of Emily in Paris</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e264f16b5f88585f73e7c04ca6d1ff57ce29fc83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3643a01c6902549aad668c7815cb2c2a6cdd6b9d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Where Everyone Ends Up at the End of Emily in Paris</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for Emily in Paris Season 6. When Emily Cooper (Lily Collins) first arrived in Paris , she had no idea how much the city would …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@e264f16b5f88585f73e7c04ca6d1ff57ce29fc83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3643a01c6902549aad668c7815cb2c2a6cdd6b9d/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Where Everyone Ends Up at the End of Emily in Paris</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for Emily in Paris Season 6. When Emily Cooper (Lily Collins) first arrived in Paris , she had no idea how much the city would change her life. After joining Agence Grateau, the marketing exec became an essential part of Sylvie Grateau's (Philippine Leroy-Beaulieu) team while navigating a complicated love life, including an on-again, off-again relationship with Gabriel (Lucas Bravo), a chef whom she began falling for when they m…</text>
     </binding>
