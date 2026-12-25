@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-25T12:01:29.414697+00:00",
+  "updated": "2026-12-25T12:15:46.340207+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
-    "In Memoriam: Notable People Who Died in 2026",
-    "We Can't Afford an AI Cybersecurity Crisis. Every Leader Should Take These Five Steps Now",
-    "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
-    "What Your Gifts Say About You",
-    "Where Everyone Ends Up at the End of Emily in Paris"
+    "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
+    "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’",
+    "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape",
+    "Christmas in Kyiv",
+    "In Memoriam: Notable People Who Died in 2026"
   ],
   "articles": [
+    {
+      "title": "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
+      "summary": "In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dressed as if for church. The coach knew him. Three years earlier, the New York Giants had taken John Tuggle with the 335th and final pick of the NFL draft , a selection the league had long treated as a joke. Parcells had kept him on the team anyway, then watched him win over its locker room. Now Tuggle had been sick for two years. His contract had run out i",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69c51b126489924e/6b28497474697faca572108e/MRIR_21081R_1.jpg?branch=production"
+    },
+    {
+      "title": "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’",
+      "summary": "Warning: This post contains spoilers for Werwulf . No horror filmmaker transports audiences back in time quite like Robert Eggers . From 17th century Puritan New England to 19th century Biedermeier Germany, the acclaimed writer-director of The Witch and Nosferatu has a gift for immersing audiences in the rich historical settings that ground his films. He also has a gift for making you feel very grateful you weren't alive during those eras. That sentiment has never felt truer than with his latest feature, Werwulf , ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blted8d1a9d5e93ce5e/6b2af2d45c5be67842c9e582/4251_D045_01304_RC.jpg?branch=production"
+    },
+    {
+      "title": "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape",
+      "summary": "Mark Mylod might not be the first person you’d think of to executive produce and direct much of HBO’s Harry Potter series, which debuted on Christmas. One of the creative forces behind Succession , and a director on Shameless , Game of Thrones , and The Last of Us , the Emmy winner is known for work on adult fare. But Mylod loves unwinding the complexities of a family, and what is a magical boarding school if not one big brood? Mylod spoke with TIME about how Phantom Thread helped inspire the visual palette of the ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt97215abe029de459/6b2963cca1cb0616de0dc33e/mark-mylod-dominic-mclaughlin.jpg?branch=production"
+    },
+    {
+      "title": "Christmas in Kyiv",
+      "summary": "On Tuesday night, I was in my apartment in Kyiv. The sky was overcast, and the temperature was 40°F. Santa Claus wasn’t flying in his sleigh across the pre-Christmas sky over Kyiv. Russian missiles targeting the energy infrastructure in the Ukrainian capital were. The electricity went out first. Then the heating. Like most residents of the city, I received messages on “monitor,” one of the Telegram messaging channels alerting people in real-time to incoming Russian attacks. At 10:56 p.m., a message posted on Telegr",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt62f614e13d3ae357/6b2d0339b378c9387bf12b77/GettyImages-2310605066.jpg?branch=production"
+    },
     {
       "title": "In Memoriam: Notable People Who Died in 2026",
       "summary": "From Hollywood heavyweights and trailblazing activists to polarizing political leaders and industry-defining business titans, the world has said goodbye to many notable figures in the past 12 months. Here, we take a look back at some of the prominent people who died—and how their passings were marked. Civil rights pioneer Claudette Colvin died on Jan. 13 at age 86. \"She leaves behind a legacy of courage that helped change the course of American history,\" read a statement from the Claudette Colvin Legacy Foundation.",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltffd1aa88cf27f7b5/6b2e069372b8cd8ecc1e4763/in-memoriam-notable-deaths-2026.jpg?branch=production"
-    },
-    {
-      "title": "We Can't Afford an AI Cybersecurity Crisis. Every Leader Should Take These Five Steps Now",
-      "summary": "In the spring of 1942, a small team of Navy cryptanalysts working in a basement at Pearl Harbor cracked enough of Japan’s naval code to give Admiral Chester Nimitz a picture of the coming attack on Midway. Washington doubted the assessment, but Nimitz acted on it, turning a mathematical advantage into a strategic victory that changed the course of World War II. Today, mathematical advantage is once again central to our security. But this time, the codebreakers aren’t working in secret basements. They’re running on ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2dc7e45972ed22c/6b2d4ddd5e5d8eb87fc7b1bc/ai-cyberthreats-admiral-ceo.jpg?branch=production"
-    },
-    {
-      "title": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
-      "summary": "Member states of the United Nations approved Wednesday a recommendation to appoint Guyanese diplomat Catherine Pollard as the interim Secretary General of the U.N., making history as she is the first woman to lead the international body. The General Assembly approved the Security Council’s recommendation without objection. Pollard will serve as Secretary General from Jan. 1 until Feb. 28 as both the first woman in the position, and the first interim leader of the U.N. “We have just made history. The General Assembl",
-      "image": "https://cdn.jwplayer.com/manifests/qYZYxwSL.m3u8"
-    },
-    {
-      "title": "What Your Gifts Say About You",
-      "summary": "The most useful holiday gift I ever received was a bottle of CARICARE hair-darkening shampoo from my father-in-law. Not because I used it. Because it told me I was about to get divorced. We all act as if holiday gifts are about the receiver, what they want, need, or will use. They are. Our gifts are also about how we see the receiver, who we think they are or should be. Our possessions tell stories about ourselves. Consider the clothes in your closet, the art on your walls, the books on your shelves, the watch you ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6b39fc03881786bf/6b244e4b5c5be62172c9c029/gifts.jpg?branch=production"
-    },
-    {
-      "title": "Where Everyone Ends Up at the End of Emily in Paris",
-      "summary": "Warning: This post contains spoilers for Emily in Paris Season 6. When Emily Cooper (Lily Collins) first arrived in Paris , she had no idea how much the city would change her life. After joining Agence Grateau, the marketing exec became an essential part of Sylvie Grateau's (Philippine Leroy-Beaulieu) team while navigating a complicated love life, including an on-again, off-again relationship with Gabriel (Lucas Bravo), a chef whom she began falling for when they met as neighbors in Season 1. In the sixth and final",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltde5bb78950cc4312/6b296e185e5d8e1688c79d10/EIP_Unit_03467R.jpg?branch=production"
     }
   ]
 }
