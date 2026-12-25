@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-25T18:15:46.916663+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-25T18:31:04.830597+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
     "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
     "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
     "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’",
-    "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape",
-    "Christmas in Kyiv"
+    "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape"
   ],
   "articles": [
+    {
+      "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
+      "summary": "Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying explosives. During a news conference on Friday, Stubb said that Finland had “no reason” to believe that Russia was deliberately targeting the Scandinavian country. “Finland is not facing a military threat,” he said. “Nevertheless, the incident was extremely serious and exceptional.” He specifically identified the object as likely",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production"
+    },
     {
       "title": "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
       "summary": "It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you’ve met briefly along the way in your travels on this Earth. It’s a film about life events that unfold in whispers, in spontaneous laughter, in moments of fear that a loved one is slipping away from us. Leigh’s movies are largely improvisational: he invites actors to appear in them before anyone—even he himself—really knows what they’re going to be about",
@@ -29,11 +34,6 @@
       "title": "Harry Potter Director Mark Mylod on How the HBO Series Differs From the Movies, J.K. Rowling’s Input, and a New Snape",
       "summary": "Mark Mylod might not be the first person you’d think of to executive produce and direct much of HBO’s Harry Potter series, which debuted on Christmas. One of the creative forces behind Succession , and a director on Shameless , Game of Thrones , and The Last of Us , the Emmy winner is known for work on adult fare. But Mylod loves unwinding the complexities of a family, and what is a magical boarding school if not one big brood? Mylod spoke with TIME about how Phantom Thread helped inspire the visual palette of the ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt97215abe029de459/6b2963cca1cb0616de0dc33e/mark-mylod-dominic-mclaughlin.jpg?branch=production"
-    },
-    {
-      "title": "Christmas in Kyiv",
-      "summary": "On Tuesday night, I was in my apartment in Kyiv. The sky was overcast, and the temperature was 40°F. Santa Claus wasn’t flying in his sleigh across the pre-Christmas sky over Kyiv. Russian missiles targeting the energy infrastructure in the Ukrainian capital were. The electricity went out first. Then the heating. Like most residents of the city, I received messages on “monitor,” one of the Telegram messaging channels alerting people in real-time to incoming Russian attacks. At 10:56 p.m., a message posted on Telegr",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt62f614e13d3ae357/6b2d0339b378c9387bf12b77/GettyImages-2310605066.jpg?branch=production"
     }
   ]
 }
