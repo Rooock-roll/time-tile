@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7f067bfc86e4e56d1ae808e72ceaad1b54e13940/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59f97511aebb44d3c9417c4e4c2642516c2be9d4/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Tender Loving Care Is a Swan Song About Cherishing Everyday Life</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7f067bfc86e4e56d1ae808e72ceaad1b54e13940/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59f97511aebb44d3c9417c4e4c2642516c2be9d4/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Tender Loving Care Is a Swan Song About Cherishing Everyday Life</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7f067bfc86e4e56d1ae808e72ceaad1b54e13940/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@59f97511aebb44d3c9417c4e4c2642516c2be9d4/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Tender Loving Care Is a Swan Song About Cherishing Everyday Life</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you’ve met briefly along the way in your travels on this Earth. It’s a film about life events that unfold in whispers, in spontaneous laughter, in moments of fear that a loved one is slipping away from us. Leigh’s movies are largely improvisational: he invites actors to appear in them before anyone—even he …</text>
     </binding>
