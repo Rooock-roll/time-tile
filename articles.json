@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-26T15:01:16.570309+00:00",
+  "updated": "2026-12-26T15:15:48.137340+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "This New Year, Think a Decade Ahead",
     "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
     "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
     "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
-    "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
-    "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’"
+    "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant"
   ],
   "articles": [
+    {
+      "title": "This New Year, Think a Decade Ahead",
+      "summary": "As 2026 comes to a close, many of us will be thinking about what we want to change in 2027 in the form of New Year’s resolutions. “This year, I’ll drink less.” “This year, I’ll run a half-marathon.” “This year, I’ll get a promotion,” we say, as we fantasize about the new self we could become. But despite how grand or quotidian our goals for the future may be, the second Friday in January has become known as “ Quitter’s Day ,” a nod to how quickly New Year’s resolutions can fall by the wayside. Given the lack of suc",
+      "image": ""
+    },
     {
       "title": "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
       "summary": "Storms hitting both coasts on Christmas have wreaked havoc on holiday travels for thousands of Americans, leading to flight cancellations and delays, flooded roads, and power outages for tens of thousands of people. Just as the West Coast picked up the pieces of back-to-back Pacific storm systems and dangerous King Tides, the cross-country system moved east, disrupting holiday travel plans on Thursday and Friday as it battered the Northeast. According to FlightAware , over 2,000 flights in the U.S. have been delaye",
@@ -29,11 +34,6 @@
       "title": "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
       "summary": "In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dressed as if for church. The coach knew him. Three years earlier, the New York Giants had taken John Tuggle with the 335th and final pick of the NFL draft , a selection the league had long treated as a joke. Parcells had kept him on the team anyway, then watched him win over its locker room. Now Tuggle had been sick for two years. His contract had run out i",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69c51b126489924e/6b28497474697faca572108e/MRIR_21081R_1.jpg?branch=production"
-    },
-    {
-      "title": "Robert Eggers on Werwulf’s Ending, and Why the Film Was Always Going to Be ‘Incredibly Bleak and Merciless’",
-      "summary": "Warning: This post contains spoilers for Werwulf . No horror filmmaker transports audiences back in time quite like Robert Eggers . From 17th century Puritan New England to 19th century Biedermeier Germany, the acclaimed writer-director of The Witch and Nosferatu has a gift for immersing audiences in the rich historical settings that ground his films. He also has a gift for making you feel very grateful you weren't alive during those eras. That sentiment has never felt truer than with his latest feature, Werwulf , ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blted8d1a9d5e93ce5e/6b2af2d45c5be67842c9e582/4251_D045_01304_RC.jpg?branch=production"
     }
   ]
 }
