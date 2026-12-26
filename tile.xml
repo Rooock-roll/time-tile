@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ba4f760f30075e639352978adda532d6a0d70c5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">This New Year, Think a Decade Ahead</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@10578ea9e3d4dd12c461033668da358bd80e20ec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ba4f760f30075e639352978adda532d6a0d70c5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">This New Year, Think a Decade Ahead</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">As 2026 comes to a close, many of us will be thinking about what we want to change in 2027 in the form of New Year’s resolutions. “This year, I’ll drink less.” “Thi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@10578ea9e3d4dd12c461033668da358bd80e20ec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Storms hitting both coasts on Christmas have wreaked havoc on holiday travels for thousands of Americans, leading to flight cancellations and delays, flooded roads,…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ba4f760f30075e639352978adda532d6a0d70c5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">This New Year, Think a Decade Ahead</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">As 2026 comes to a close, many of us will be thinking about what we want to change in 2027 in the form of New Year’s resolutions. “This year, I’ll drink less.” “This year, I’ll run a half-marathon.” “This year, I’ll get a promotion,” we say, as we fantasize about the new self we could become. But despite how grand or quotidian our goals for the future may be, the second Friday in January has become known as “ Quitter’s Day ,” a nod to how quickly New Year’s resolut…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@10578ea9e3d4dd12c461033668da358bd80e20ec/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Storms hitting both coasts on Christmas have wreaked havoc on holiday travels for thousands of Americans, leading to flight cancellations and delays, flooded roads, and power outages for tens of thousands of people. Just as the West Coast picked up the pieces of back-to-back Pacific storm systems and dangerous King Tides, the cross-country system moved east, disrupting holiday travel plans on Thursday and Friday as it battered the Northeast. According to FlightAwar…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">This New Year, Think a …</text>
+      <text hint-style="caption">Cross-Country Storm Dis…</text>
     </binding>
   </visual>
 </tile>
