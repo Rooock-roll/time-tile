@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-26T19:31:02.269480+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-26T19:45:45.265542+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
     "This New Year, Think a Decade Ahead",
     "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
     "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
-    "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
-    "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant"
+    "Tender Loving Care Is a Swan Song About Cherishing Everyday Life"
   ],
   "articles": [
+    {
+      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+      "summary": "Cuba’s Ambassador to the United Nations, Ernesto Soberón Guzmán, warned the United States on Friday against a potential invasion amid a U.S. military buildup around the island. Guzmán said Cuba is “ready to have a dialogue” with the U.S. government during an interview with WABC Radio on Friday. “The question here is: Is the U.S. government interested in having a dialogue with the Cuban government?” he asked. “You know how a military operation starts, but you don’t know how a military operation ends.” U.S. President",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3aec1176b8fd0fd7/6b3006d6268d41f60de194c7/GettyImages-2310490288.jpg?branch=production"
+    },
     {
       "title": "This New Year, Think a Decade Ahead",
       "summary": "As 2026 comes to a close, many of us will be thinking about what we want to change in 2027 in the form of New Year’s resolutions. “This year, I’ll drink less.” “This year, I’ll run a half-marathon.” “This year, I’ll get a promotion,” we say, as we fantasize about the new self we could become. But despite how grand or quotidian our goals for the future may be, the second Friday in January has become known as “ Quitter’s Day ,” a nod to how quickly New Year’s resolutions can fall by the wayside. Given the lack of suc",
@@ -29,11 +34,6 @@
       "title": "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
       "summary": "It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you’ve met briefly along the way in your travels on this Earth. It’s a film about life events that unfold in whispers, in spontaneous laughter, in moments of fear that a loved one is slipping away from us. Leigh’s movies are largely improvisational: he invites actors to appear in them before anyone—even he himself—really knows what they’re going to be about",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3c6d0d40682943e4/6b299a6e3bea45d31b7e2b91/Still_3_Kate_O_Flynn_in_TENDER_LOVING_CARE_courtesy_Joseph_Lynn_%C2%A9%EF%B8%8F_Thin_Man_Films_Ltd_and_Bleecker_Street.jpg?branch=production"
-    },
-    {
-      "title": "The True Story Behind Mr. Irrelevant, and the Last NFL Draft Pick Who Became a Giant",
-      "summary": "In the summer of 1986, a young man carrying a brown paper bag came to Bill Parcells' office at Giants Stadium. He had put on a black suit and shined his shoes, dressed as if for church. The coach knew him. Three years earlier, the New York Giants had taken John Tuggle with the 335th and final pick of the NFL draft , a selection the league had long treated as a joke. Parcells had kept him on the team anyway, then watched him win over its locker room. Now Tuggle had been sick for two years. His contract had run out i",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69c51b126489924e/6b28497474697faca572108e/MRIR_21081R_1.jpg?branch=production"
     }
   ]
 }
