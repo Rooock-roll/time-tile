@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af8b68558cf5d0ebee02028adb7d7fca2ca7a0f8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dc25650f0edd2662490dfc3de875c3cb09747c40/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af8b68558cf5d0ebee02028adb7d7fca2ca7a0f8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Storms hitting both coasts on Christmas have wreaked havoc on holiday travels for thousands of Americans, leading to flight cancellations and delays, flooded roads,…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dc25650f0edd2662490dfc3de875c3cb09747c40/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@af8b68558cf5d0ebee02028adb7d7fca2ca7a0f8/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Storms hitting both coasts on Christmas have wreaked havoc on holiday travels for thousands of Americans, leading to flight cancellations and delays, flooded roads, and power outages for tens of thousands of people. Just as the West Coast picked up the pieces of back-to-back Pacific storm systems and dangerous King Tides, the cross-country system moved east, disrupting holiday travel plans on Thursday and Friday as it battered the Northeast. According to FlightAwar…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@dc25650f0edd2662490dfc3de875c3cb09747c40/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying explosives. During a news conference on Friday, Stubb said that Finland had “no reason” to believe that Russia was deliberately targeting the Scandinavian country. “Finland is not facing a military threat,” he said. “Nevertheless, the incident was extremely serious and exceptiona…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Cross-Country Storm Dis…</text>
+      <text hint-style="caption">Finnish President Says …</text>
     </binding>
   </visual>
 </tile>
