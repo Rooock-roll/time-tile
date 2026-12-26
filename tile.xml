@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7eeb31ef8b9284bb8a4880656fd7d55500bb5909/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6fa105546c9961d9e0e12f8190c7d1fa31de6fcf/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7eeb31ef8b9284bb8a4880656fd7d55500bb5909/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6fa105546c9961d9e0e12f8190c7d1fa31de6fcf/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7eeb31ef8b9284bb8a4880656fd7d55500bb5909/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6fa105546c9961d9e0e12f8190c7d1fa31de6fcf/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying explosives. During a news conference on Friday, Stubb said that Finland had “no reason” to believe that Russia was deliberately targeting the Scandinavian country. “Finland is not facing a military threat,” he said. “Nevertheless, the incident was extremely serious and exceptiona…</text>
     </binding>
