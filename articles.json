@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-27T13:01:11.738947+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-27T13:15:52.168340+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The 45 Most Anticipated TV Shows of 2027",
     "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
     "This New Year, Think a Decade Ahead",
     "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
-    "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
-    "Tender Loving Care Is a Swan Song About Cherishing Everyday Life"
+    "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile"
   ],
   "articles": [
+    {
+      "title": "The 45 Most Anticipated TV Shows of 2027",
+      "summary": "The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glow of the television awaits. There’s plenty to get excited about in 2027. From historical Viking epics to sci-fi based on beloved novels to bold psychological thrillers, there’s something for every type of viewer. On the returning side, Emmy heavy hitters The Studio and The Pitt are back for more. We’ll also be saying goodbye to some major series, as Silo",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbe7037573fe3849a/6b2517e2cae7644090012fdb/Most_Anticipated_TV_Featured_Image.png?branch=production"
+    },
     {
       "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
       "summary": "Cuba’s Ambassador to the United Nations, Ernesto Soberón Guzmán, warned the United States on Friday against a potential invasion amid a U.S. military buildup around the island. Guzmán said Cuba is “ready to have a dialogue” with the U.S. government during an interview with WABC Radio on Friday. “The question here is: Is the U.S. government interested in having a dialogue with the Cuban government?” he asked. “You know how a military operation starts, but you don’t know how a military operation ends.” U.S. President",
@@ -29,11 +34,6 @@
       "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
       "summary": "Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying explosives. During a news conference on Friday, Stubb said that Finland had “no reason” to believe that Russia was deliberately targeting the Scandinavian country. “Finland is not facing a military threat,” he said. “Nevertheless, the incident was extremely serious and exceptional.” He specifically identified the object as likely",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production"
-    },
-    {
-      "title": "Tender Loving Care Is a Swan Song About Cherishing Everyday Life",
-      "summary": "It would be impossible to describe the plot of Mike Leigh’s Tender Loving Care without finding yourself thinking of people you know, or perhaps even just people you’ve met briefly along the way in your travels on this Earth. It’s a film about life events that unfold in whispers, in spontaneous laughter, in moments of fear that a loved one is slipping away from us. Leigh’s movies are largely improvisational: he invites actors to appear in them before anyone—even he himself—really knows what they’re going to be about",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3c6d0d40682943e4/6b299a6e3bea45d31b7e2b91/Still_3_Kate_O_Flynn_in_TENDER_LOVING_CARE_courtesy_Joseph_Lynn_%C2%A9%EF%B8%8F_Thin_Man_Films_Ltd_and_Bleecker_Street.jpg?branch=production"
     }
   ]
 }
