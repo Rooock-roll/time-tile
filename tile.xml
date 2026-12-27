@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cd5adcbf9fb70e1a06f9773e30a6b822e751ba2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1890bd13eb8678f59939ebebd15ff1edecdef36/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Cuba Warns Against U.S. Invasion as Trump Weighs Military Action</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cd5adcbf9fb70e1a06f9773e30a6b822e751ba2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1890bd13eb8678f59939ebebd15ff1edecdef36/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Cuba Warns Against U.S. Invasion as Trump Weighs Military Action</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Cuba’s Ambassador to the United Nations, Ernesto Soberón Guzmán, warned the United States on Friday against a potential invasion amid a U.S. military buildup around…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8cd5adcbf9fb70e1a06f9773e30a6b822e751ba2/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f1890bd13eb8678f59939ebebd15ff1edecdef36/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Cuba Warns Against U.S. Invasion as Trump Weighs Military Action</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Cuba’s Ambassador to the United Nations, Ernesto Soberón Guzmán, warned the United States on Friday against a potential invasion amid a U.S. military buildup around the island. Guzmán said Cuba is “ready to have a dialogue” with the U.S. government during an interview with WABC Radio on Friday. “The question here is: Is the U.S. government interested in having a dialogue with the Cuban government?” he asked. “You know how a military operation starts, but you don’t …</text>
     </binding>
