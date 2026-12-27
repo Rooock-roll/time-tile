@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e3c0d6568ea27f7053474223cfbe11c4df4c607/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c29771fe492e8b6a3df71b5c135c6d3daf075c57/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e3c0d6568ea27f7053474223cfbe11c4df4c607/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c29771fe492e8b6a3df71b5c135c6d3daf075c57/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glo…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1e3c0d6568ea27f7053474223cfbe11c4df4c607/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c29771fe492e8b6a3df71b5c135c6d3daf075c57/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glow of the television awaits. There’s plenty to get excited about in 2027. From historical Viking epics to sci-fi based on beloved novels to bold psychological thrillers, there’s something for every type of viewer. On the returning side, Emmy heavy hitters The Studio and The Pitt are back for more. We’ll a…</text>
     </binding>
