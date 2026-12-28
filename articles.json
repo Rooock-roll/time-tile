@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-28T17:15:47.811734+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-28T17:31:04.943852+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
     "The 40 Most Anticipated Movies of 2027",
     "Leadership in the Intelligent Age is Evolving",
     "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?",
-    "The 45 Most Anticipated TV Shows of 2027",
-    "Trump Announces U.S. Strike on Cuba"
+    "The 45 Most Anticipated TV Shows of 2027"
   ],
   "articles": [
+    {
+      "title": "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
+      "summary": "One of the easiest ways to humiliate oneself on the internet is to predict the future. For some reason, TIME’s technology reporters have decided to do it every year. In January, we laid out five predictions for AI in 2026. Nearly a year later, we’re grading ourselves on those predictions. We predicted that human researchers would use AI to advance science in ways that might have been otherwise impossible or very difficult. This year, the biggest breakthroughs were actually in math, with AI tools helping solve probl",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2e432e819000ccaf/6b2a7e85b378c99f36f11f7a/ai-predictions.webp?branch=production"
+    },
     {
       "title": "The 40 Most Anticipated Movies of 2027",
       "summary": "Even with Avengers: Doomsday on track to do big numbers at the box office over the next few weeks, one gets the sense that Hollywood is slowly moving on from the superhero era —and that’s not even the biggest film news of this year. (That would be Paramount Skydance winning the bidding war for Warner Bros Discovery.) But the domestic box office was in a good spot in 2026, fueled by a few breakout hits from original scripts , especially in the horror genre . Next year is sure to once again be rife with IP, with rebo",
@@ -29,11 +34,6 @@
       "title": "The 45 Most Anticipated TV Shows of 2027",
       "summary": "The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glow of the television awaits. There’s plenty to get excited about in 2027. From historical Viking epics to sci-fi based on beloved novels to bold psychological thrillers, there’s something for every type of viewer. On the returning side, Emmy heavy hitters The Studio and The Pitt are back for more. We’ll also be saying goodbye to some major series, as Silo",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbe7037573fe3849a/6b2517e2cae7644090012fdb/Most_Anticipated_TV_Featured_Image.png?branch=production"
-    },
-    {
-      "title": "Trump Announces U.S. Strike on Cuba",
-      "summary": "President Donald Trump announced early Monday that the U.S. military launched a “precision strike” against Cuba, in an escalation of hostilities on the Caribbean island nation. In a Truth Social post , Trump said he ordered the “completely successful” strike on Cuba “to eliminate its offensive drone and missile program,” adding that “all offensive weapons, of which there were many, have been eliminated and destroyed.” The President said the U.S. struck a military facility and a naval shipyard in the Port of Havana,",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0ce40f4b3524fd5b/6b321abbcae764d0e2016303/cuba-flag.jpg?branch=production"
     }
   ]
 }
