@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-28T19:31:04.646083+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-28T19:45:52.129197+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited",
     "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
     "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
     "The 40 Most Anticipated Movies of 2027",
-    "Leadership in the Intelligent Age is Evolving",
-    "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?"
+    "Leadership in the Intelligent Age is Evolving"
   ],
   "articles": [
+    {
+      "title": "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited",
+      "summary": "Congressional Democrats swiftly condemned President Trump’s decision to launch an overnight military strike in Cuba on Monday morning, setting up a clash over presidential power just days before they are set to take over Congress. The attack, which Trump described as a “precision strike” to eliminate Cuba’s offensive drone and missile program, came days after the Republican-led 119th Congress adjourned. On Sunday, Jan. 3, the 120th Congress will convene with Democrats in control of both chambers. In a statement, in",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0f6388e723a49a70/6b32a0055c5be640c7ca06cb/GettyImages-2311013003.jpg?branch=production"
+    },
     {
       "title": "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
       "summary": "President Donald Trump praised the U.S. military strike against Cuba on Monday, calling it “a complete success in every facet,” as the attack sparked widespread condemnations from world leaders and vows of resistance from Havana. Speaking at a press conference from Mar-a-Lago, the President sought to justify the attack on a military facility and naval shipyard in the Port of Havana that took place early Monday morning, claiming that Cuba has “allowed their territory to be used as a base for espionage and other mena",
@@ -29,11 +34,6 @@
       "title": "Leadership in the Intelligent Age is Evolving",
       "summary": "Across industries, we need a different kind of leadership, one that draws more strongly on the qualities that make us human. As we face accelerating change, increasingly intelligent machines, greater interdependence, and unexpected disruptions, the way we lead needs to evolve . This applies not only to individuals and institutions but also to the global community. Leadership can no longer rely mainly on authority, expertise, or control. It needs to be more human-centered, open to different perspectives, and more ad",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a0bc0812561d71b/6b31a89986f35f2d56c4a651/Leadership-evolving.jpg?branch=production"
-    },
-    {
-      "title": "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?",
-      "summary": "In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as record numbers of immigrants leaving the country or being deported. He further claimed that “Prosperity Numbers are the Highest Ever.” “There are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED!” Trump wrote. Read more: 3 Things Americans Want Fixed in",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2a2f2f0f687f562/6b317061b237a7281125a462/GettyImages-2311042855.jpg?branch=production"
     }
   ]
 }
