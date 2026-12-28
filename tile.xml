@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ff6cdf6b824fb13670355c963928b634eff736e/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e1d5e492615783ff2e750aeaf1455a178610af5/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Announces U.S. Strike on Cuba</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ff6cdf6b824fb13670355c963928b634eff736e/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e1d5e492615783ff2e750aeaf1455a178610af5/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Announces U.S. Strike on Cuba</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump announced early Monday that the U.S. military launched a “precision strike” against Cuba, in an escalation of hostilities on the Caribbean is…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@7ff6cdf6b824fb13670355c963928b634eff736e/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3e1d5e492615783ff2e750aeaf1455a178610af5/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Announces U.S. Strike on Cuba</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump announced early Monday that the U.S. military launched a “precision strike” against Cuba, in an escalation of hostilities on the Caribbean island nation. In a Truth Social post , Trump said he ordered the “completely successful” strike on Cuba “to eliminate its offensive drone and missile program,” adding that “all offensive weapons, of which there were many, have been eliminated and destroyed.” The President said the U.S. struck a military f…</text>
     </binding>
