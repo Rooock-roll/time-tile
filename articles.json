@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-28T18:45:48.596630+00:00",
+  "updated": "2026-12-28T19:01:34.228986+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
     "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
     "The 40 Most Anticipated Movies of 2027",
     "Leadership in the Intelligent Age is Evolving",
-    "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?",
-    "The 45 Most Anticipated TV Shows of 2027"
+    "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?"
   ],
   "articles": [
+    {
+      "title": "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
+      "summary": "President Donald Trump praised the U.S. military strike against Cuba on Monday, calling it “a complete success in every facet,” as the attack sparked widespread condemnations from world leaders and vows of resistance from Havana. Speaking at a press conference from Mar-a-Lago, the President sought to justify the attack on a military facility and naval shipyard in the Port of Havana that took place early Monday morning, claiming that Cuba has “allowed their territory to be used as a base for espionage and other mena",
+      "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
+    },
     {
       "title": "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
       "summary": "One of the easiest ways to humiliate oneself on the internet is to predict the future. For some reason, TIME’s technology reporters have decided to do it every year. In January, we laid out five predictions for AI in 2026. Nearly a year later, we’re grading ourselves on those predictions. We predicted that human researchers would use AI to advance science in ways that might have been otherwise impossible or very difficult. This year, the biggest breakthroughs were actually in math, with AI tools helping solve probl",
@@ -29,11 +34,6 @@
       "title": "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?",
       "summary": "In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as record numbers of immigrants leaving the country or being deported. He further claimed that “Prosperity Numbers are the Highest Ever.” “There are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED!” Trump wrote. Read more: 3 Things Americans Want Fixed in",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta2a2f2f0f687f562/6b317061b237a7281125a462/GettyImages-2311042855.jpg?branch=production"
-    },
-    {
-      "title": "The 45 Most Anticipated TV Shows of 2027",
-      "summary": "The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glow of the television awaits. There’s plenty to get excited about in 2027. From historical Viking epics to sci-fi based on beloved novels to bold psychological thrillers, there’s something for every type of viewer. On the returning side, Emmy heavy hitters The Studio and The Pitt are back for more. We’ll also be saying goodbye to some major series, as Silo",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbe7037573fe3849a/6b2517e2cae7644090012fdb/Most_Anticipated_TV_Featured_Image.png?branch=production"
     }
   ]
 }
