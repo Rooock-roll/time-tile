@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9acd728694f9a9d3d28bb54e607c83dc4935ce1c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0131522a8ca3ace780036615bcdcd2fe7f2398f8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9acd728694f9a9d3d28bb54e607c83dc4935ce1c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0131522a8ca3ace780036615bcdcd2fe7f2398f8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as rec…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9acd728694f9a9d3d28bb54e607c83dc4935ce1c/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0131522a8ca3ace780036615bcdcd2fe7f2398f8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as record numbers of immigrants leaving the country or being deported. He further claimed that “Prosperity Numbers are the Highest Ever.” “There are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED!” Trump…</text>
     </binding>
