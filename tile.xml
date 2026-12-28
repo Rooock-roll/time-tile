@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c1a640f3900a8173d0a8e290a60abcb594d2a674/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@037c862ad280b7959e1e427460b4e1f99b8ed96b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">We Made 5 Predictions About AI in 2026. Here's Our Report Card</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c1a640f3900a8173d0a8e290a60abcb594d2a674/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@037c862ad280b7959e1e427460b4e1f99b8ed96b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">We Made 5 Predictions About AI in 2026. Here's Our Report Card</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">One of the easiest ways to humiliate oneself on the internet is to predict the future. For some reason, TIME’s technology reporters have decided to do it every year…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c1a640f3900a8173d0a8e290a60abcb594d2a674/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@037c862ad280b7959e1e427460b4e1f99b8ed96b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">We Made 5 Predictions About AI in 2026. Here's Our Report Card</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">One of the easiest ways to humiliate oneself on the internet is to predict the future. For some reason, TIME’s technology reporters have decided to do it every year. In January, we laid out five predictions for AI in 2026. Nearly a year later, we’re grading ourselves on those predictions. We predicted that human researchers would use AI to advance science in ways that might have been otherwise impossible or very difficult. This year, the biggest breakthroughs were …</text>
     </binding>
