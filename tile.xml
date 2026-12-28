@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f47346fa1f47cd1e41c08539f090859da1f8ad5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31c6478d94368e310db9632e3ad1bb56a0d6be0d/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f47346fa1f47cd1e41c08539f090859da1f8ad5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as rec…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31c6478d94368e310db9632e3ad1bb56a0d6be0d/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glo…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@1f47346fa1f47cd1e41c08539f090859da1f8ad5/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">In his Christmas Day message on Truth Social, President Donald Trump claimed that America was “great again,” citing reduced crime rates and what he described as record numbers of immigrants leaving the country or being deported. He further claimed that “Prosperity Numbers are the Highest Ever.” “There are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED!” Trump…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@31c6478d94368e310db9632e3ad1bb56a0d6be0d/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 45 Most Anticipated TV Shows of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The year is coming to a close, which means a whole new year of television will soon be upon us. Even as the nights get longer and the days grow colder, the warm glow of the television awaits. There’s plenty to get excited about in 2027. From historical Viking epics to sci-fi based on beloved novels to bold psychological thrillers, there’s something for every type of viewer. On the returning side, Emmy heavy hitters The Studio and The Pitt are back for more. We’ll a…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump Says Americans Ar…</text>
+      <text hint-style="caption">The 45 Most Anticipated…</text>
     </binding>
   </visual>
 </tile>
