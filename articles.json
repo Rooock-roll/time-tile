@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-29T19:01:18.800368+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-29T19:15:50.291177+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "What Universities Must Teach Students in the AI Era",
+    "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
     "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
     "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
-    "Why Is It So Hard for Americans to Take Time Off?",
-    "Why Trump Would Risk a War to Win a News Cycle",
-    "The 36 Most Anticipated Books of 2027"
+    "Why Is It So Hard for Americans to Take Time Off?"
   ],
   "articles": [
+    {
+      "title": "What Universities Must Teach Students in the AI Era",
+      "summary": "The approximately 19 million students currently enrolled in colleges and universities in the U.S. face an anxious future. Will the return on investment justify the cost of their education? Will they find a job in their field of choice? Will they ever achieve the markers of adulthood that are most important to them, whether launching a business, buying a house, or starting a family? And now, adding to this anxiety is the influence of artificial intelligence on their prospects. Economist Erik Brynjolfsson and his tea",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9ec1fa97fcd83b35/6b3400d5cae7647436016e07/MIT-Campus.jpg?branch=production"
+    },
+    {
+      "title": "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
+      "summary": "Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the majority of Americans are against it. About 58% of the more than 1,000 Americans who were polled by the Washington Post via text on Monday said they disapproved of the operation, while only 27% said they supported the military action and 15% said they were unsure how they felt about it. The Post found that Americans’ disapproval of the strike surpasses thei",
+      "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
+    },
     {
       "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
       "summary": "Some of America's closest allies are questioning the legality of President Donald Trump's military strikes on Cuba , as international condemnation of the attacks mounts. “We haven’t seen the evidence that would justify this military action in international law, and that’s why we can’t support it as a government,” British Foreign Secretary Ed Miliband said Tuesday morning in response to the strikes. Miliband said that the United Kingdom supports political and economic reform in Cuba, including “an end to the repress",
@@ -24,16 +34,6 @@
       "title": "Why Is It So Hard for Americans to Take Time Off?",
       "summary": "Winter holidays are a period for both celebration and a much-needed reset at the end of the calendar year—but that may be less true for Americans than it is for workers from comparable developed nations around the globe. The Organization for Economic Cooperation and Development (OECD), founded in 1961, brings together 38 countries to cooperate on economic and social policy. The United States is the only one that does not guarantee workers paid vacation, according to a 2026 report from the Center for Economic and Po",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta5acacc989cfd255/6b219898e36344f24e6fb379/GettyImages-480037280.jpg?branch=production"
-    },
-    {
-      "title": "Why Trump Would Risk a War to Win a News Cycle",
-      "summary": "On Dec. 28, at 2 a.m., President Donald Trump ordered a large-scale attack on a Cuban military facility and a naval shipyard. The sites, he claimed, were being used to build and test drones that could “ directly threaten ” the United States. At a press conference just hours later, Trump admitted that Cuba posed no imminent threat to the U.S. The Cuban regime is odious and repressive. In January, Cuban soldiers died protecting Nicolas Maduro of Venezuela during the U.S. raid in Venezuela . Others have been fighting ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt37843c5d884c4dd8/6b33d25fb3584d124d9e26fa/GettyImages-2312014003.jpg?branch=production"
-    },
-    {
-      "title": "The 36 Most Anticipated Books of 2027",
-      "summary": "These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the purchaser. Come one, come all to a new year bursting at the seams with stellar fiction and nonfiction, a book to satisfy the palate of any reader. Among the upcoming fiction offerings are Kazuo Ishiguro’s homage to Hitchcock; Percival Everett’s Jazz-Age satire; a taut literary thriller by Ottessa Moshfegh; a romantic escape by Emily Henry; Richard Power",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb9bd76e5cab49f05/6b2517e15c5be6881bc9cd5a/Most_Anticipated_Books_Featured_Image.png?branch=production"
     }
   ]
 }
