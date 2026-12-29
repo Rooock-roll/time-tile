@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-29T09:01:09.720324+00:00",
-  "showing": 4,
-  "next": 0,
+  "updated": "2026-12-29T09:15:47.148584+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "The Memes That Shaped Political Movements Across Asia in 2026",
     "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited",
     "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
     "We Made 5 Predictions About AI in 2026. Here's Our Report Card",
-    "The 40 Most Anticipated Movies of 2027",
-    "Leadership in the Intelligent Age is Evolving"
+    "The 40 Most Anticipated Movies of 2027"
   ],
   "articles": [
+    {
+      "title": "The Memes That Shaped Political Movements Across Asia in 2026",
+      "summary": "“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young protesters around the world, particularly in Asia, coalescing their political movements around memes and shared pop culture references. In Asia, youth-led protests over the past two years have shaped elections and forced ministers from office. Nepal elected a new Prime Minister in March after last year’s uprising toppled the government . And in India, weeks o",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt2716b80c2f2f391c/6b336a7bb237a7994925ad15/memes-protests.png?branch=production"
+    },
     {
       "title": "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited",
       "summary": "Congressional Democrats swiftly condemned President Trump’s decision to launch an overnight military strike in Cuba on Monday morning, setting up a clash over presidential power just days before they are set to take over Congress. The attack, which Trump described as a “precision strike” to eliminate Cuba’s offensive drone and missile program, came days after the Republican-led 119th Congress adjourned. On Sunday, Jan. 3, the 120th Congress will convene with Democrats in control of both chambers. In a statement, in",
@@ -29,11 +34,6 @@
       "title": "The 40 Most Anticipated Movies of 2027",
       "summary": "Even with Avengers: Doomsday on track to do big numbers at the box office over the next few weeks, one gets the sense that Hollywood is slowly moving on from the superhero era —and that’s not even the biggest film news of this year. (That would be Paramount Skydance winning the bidding war for Warner Bros Discovery.) But the domestic box office was in a good spot in 2026, fueled by a few breakout hits from original scripts , especially in the horror genre . Next year is sure to once again be rife with IP, with rebo",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt55cde6cae14f5e11/6b2517e2b378c9363cf10985/Most_Anticipated_Movies_Featured_Image.png?branch=production"
-    },
-    {
-      "title": "Leadership in the Intelligent Age is Evolving",
-      "summary": "Across industries, we need a different kind of leadership, one that draws more strongly on the qualities that make us human. As we face accelerating change, increasingly intelligent machines, greater interdependence, and unexpected disruptions, the way we lead needs to evolve . This applies not only to individuals and institutions but also to the global community. Leadership can no longer rely mainly on authority, expertise, or control. It needs to be more human-centered, open to different perspectives, and more ad",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a0bc0812561d71b/6b31a89986f35f2d56c4a651/Leadership-evolving.jpg?branch=production"
     }
   ]
 }

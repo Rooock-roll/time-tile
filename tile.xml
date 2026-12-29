@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5d53c87f6d60c6608705c97c610b2d552de60cfc/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78f017a8b3a1c98be66505b41ba14c8eb870551d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5d53c87f6d60c6608705c97c610b2d552de60cfc/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Congressional Democrats swiftly condemned President Trump’s decision to launch an overnight military strike in Cuba on Monday morning, setting up a clash over presi…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78f017a8b3a1c98be66505b41ba14c8eb870551d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young prote…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5d53c87f6d60c6608705c97c610b2d552de60cfc/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Congressional Democrats swiftly condemned President Trump’s decision to launch an overnight military strike in Cuba on Monday morning, setting up a clash over presidential power just days before they are set to take over Congress. The attack, which Trump described as a “precision strike” to eliminate Cuba’s offensive drone and missile program, came days after the Republican-led 119th Congress adjourned. On Sunday, Jan. 3, the 120th Congress will convene with Democr…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@78f017a8b3a1c98be66505b41ba14c8eb870551d/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young protesters around the world, particularly in Asia, coalescing their political movements around memes and shared pop culture references. In Asia, youth-led protests over the past two years have shaped elections and forced ministers from office. Nepal elected a new Prime Minister in March after last year’s upri…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Democrats Vow to Rein I…</text>
+      <text hint-style="caption">The Memes That Shaped P…</text>
     </binding>
   </visual>
 </tile>
