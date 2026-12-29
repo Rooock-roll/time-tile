@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c4b2959786bfb3757e6baac155b7ec67e0e223f9/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f24fb4115f2511766deac64dbc0ad07f119d05d1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump’s Cuba Strikes Draw Mixed Responses from Republicans</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c4b2959786bfb3757e6baac155b7ec67e0e223f9/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the maj…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f24fb4115f2511766deac64dbc0ad07f119d05d1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump’s Cuba Strikes Draw Mixed Responses from Republicans</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c4b2959786bfb3757e6baac155b7ec67e0e223f9/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the majority of Americans are against it. About 58% of the more than 1,000 Americans who were polled by the Washington Post via text on Monday said they disapproved of the operation, while only 27% said they supported the military action and 15% said they were unsure how they felt about it. The Post found that …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f24fb4115f2511766deac64dbc0ad07f119d05d1/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump’s Cuba Strikes Draw Mixed Responses from Republicans</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed that the strike on a military facility and naval shipyard in the Port of Havana on Monday was carried out because Cuba “has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">How Americans Feel Abou…</text>
+      <text hint-style="caption">Trump’s Cuba Strikes Dr…</text>
     </binding>
   </visual>
 </tile>

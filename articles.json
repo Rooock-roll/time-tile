@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-29T22:45:47.685708+00:00",
+  "updated": "2026-12-29T23:01:25.602320+00:00",
   "showing": 0,
   "next": 1,
   "titles": [
+    "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
     "What Universities Must Teach Students in the AI Era",
     "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
     "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-    "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
-    "Why Is It So Hard for Americans to Take Time Off?"
+    "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying"
   ],
   "articles": [
+    {
+      "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
+      "summary": "While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed that the strike on a military facility and naval shipyard in the Port of Havana on Monday was carried out because Cuba “has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated.” Cuba has denied that ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9af717e57b5cfd55/6b3429733bea4577c97e593b/Republican-Reax-Cuba-Strike.jpg?branch=production"
+    },
     {
       "title": "What Universities Must Teach Students in the AI Era",
       "summary": "The approximately 19 million students currently enrolled in colleges and universities in the U.S. face an anxious future. Will the return on investment justify the cost of their education? Will they find a job in their field of choice? Will they ever achieve the markers of adulthood that are most important to them, whether launching a business, buying a house, or starting a family? And now, adding to this anxiety is the influence of artificial intelligence on their prospects. Economist Erik Brynjolfsson and his tea",
@@ -29,11 +34,6 @@
       "title": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
       "summary": "The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensifying. Elon Musk of SpaceXSI, Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Google, and Mark Zuckerberg of Meta have agreed to testify before the House Energy and Commerce Committee on Feb. 9. All of the men—among the richest in the world—have previously testified before Congress, with some having even testified on AI safety regulations",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa2f054b11e54ce/6b33d4d5e36344484570e350/GettyImages-2296353335.jpg?branch=production"
-    },
-    {
-      "title": "Why Is It So Hard for Americans to Take Time Off?",
-      "summary": "Winter holidays are a period for both celebration and a much-needed reset at the end of the calendar year—but that may be less true for Americans than it is for workers from comparable developed nations around the globe. The Organization for Economic Cooperation and Development (OECD), founded in 1961, brings together 38 countries to cooperate on economic and social policy. The United States is the only one that does not guarantee workers paid vacation, according to a 2026 report from the Center for Economic and Po",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta5acacc989cfd255/6b219898e36344f24e6fb379/GettyImages-480037280.jpg?branch=production"
     }
   ]
 }
