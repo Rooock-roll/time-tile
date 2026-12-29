@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d5cf6b5247bd03e3c78676abd7bd2e658342fc55/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 28, at 2 a.m., President Donald Trump ordered a large-scale attack on a Cuban military facility and a naval shipyard. The sites, he claimed, were being used…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d5cf6b5247bd03e3c78676abd7bd2e658342fc55/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 28, at 2 a.m., President Donald Trump ordered a large-scale attack on a Cuban military facility and a naval shipyard. The sites, he claimed, were being used to build and test drones that could “ directly threaten ” the United States. At a press conference just hours later, Trump admitted that Cuba posed no imminent threat to the U.S. The Cuban regime is odious and repressive. In January, Cuban soldiers died protecting Nicolas Maduro of Venezuela during the …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d5cf6b5247bd03e3c78676abd7bd2e658342fc55/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the purchaser. Come one, come all to a new year bursting at the seams with stellar fiction and nonfiction, a book to satisfy the palate of any reader. Among the upcoming fiction offerings are Kazuo Ishiguro’s homage to Hitchcock; Percival Everett’s Jazz-Age satire; a taut literary thriller by Ottessa Moshfe…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Why Trump Would Risk a …</text>
+      <text hint-style="caption">The 36 Most Anticipated…</text>
     </binding>
   </visual>
 </tile>
