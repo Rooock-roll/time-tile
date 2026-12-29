@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@862b3d702545c2f887fe903a033cf4635ddcac92/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@862b3d702545c2f887fe903a033cf4635ddcac92/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@862b3d702545c2f887fe903a033cf4635ddcac92/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the purchaser. Come one, come all to a new year bursting at the seams with stellar fiction and nonfiction, a book to satisfy the palate of any reader. Among the upcoming fiction offerings are Kazuo Ishiguro’s homage to Hitchcock; Percival Everett’s Jazz-Age satire; a taut literary thriller by Ottessa Moshfe…</text>
     </binding>
