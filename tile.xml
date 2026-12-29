@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@25d4661fc2322d070ecabbf94c827541d864507d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@25d4661fc2322d070ecabbf94c827541d864507d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">On Dec. 28, at 2 a.m., President Donald Trump ordered a large-scale attack on a Cuban military facility and a naval shipyard. The sites, he claimed, were being used…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@25d4661fc2322d070ecabbf94c827541d864507d/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5b750f03569cd7ffddbfd32af99c25bddb1028de/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Trump Would Risk a War to Win a News Cycle</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">On Dec. 28, at 2 a.m., President Donald Trump ordered a large-scale attack on a Cuban military facility and a naval shipyard. The sites, he claimed, were being used to build and test drones that could “ directly threaten ” the United States. At a press conference just hours later, Trump admitted that Cuba posed no imminent threat to the U.S. The Cuban regime is odious and repressive. In January, Cuban soldiers died protecting Nicolas Maduro of Venezuela during the …</text>
     </binding>
