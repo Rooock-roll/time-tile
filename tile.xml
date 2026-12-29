@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1d5e4d466038908b881cc985af537cce6f1bb68/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d8c93baacb927fd491a4560e6f93357b9a2a9728/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1d5e4d466038908b881cc985af537cce6f1bb68/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d8c93baacb927fd491a4560e6f93357b9a2a9728/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Some of America's closest allies are questioning the legality of President Donald Trump's military strikes on Cuba , as international condemnation of the attacks mo…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d1d5e4d466038908b881cc985af537cce6f1bb68/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the purchaser. Come one, come all to a new year bursting at the seams with stellar fiction and nonfiction, a book to satisfy the palate of any reader. Among the upcoming fiction offerings are Kazuo Ishiguro’s homage to Hitchcock; Percival Everett’s Jazz-Age satire; a taut literary thriller by Ottessa Moshfe…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d8c93baacb927fd491a4560e6f93357b9a2a9728/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Some of America's closest allies are questioning the legality of President Donald Trump's military strikes on Cuba , as international condemnation of the attacks mounts. “We haven’t seen the evidence that would justify this military action in international law, and that’s why we can’t support it as a government,” British Foreign Secretary Ed Miliband said Tuesday morning in response to the strikes. Miliband said that the United Kingdom supports political and econom…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 36 Most Anticipated…</text>
+      <text hint-style="caption">‘We Can’t Support It’: …</text>
     </binding>
   </visual>
 </tile>
