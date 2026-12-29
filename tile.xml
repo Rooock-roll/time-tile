@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a5a144ff6d1d3e077984bef9c6af2db4865671c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a5a144ff6d1d3e077984bef9c6af2db4865671c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young prote…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2f74a959f45fc29214b16e0298ba8b3cd77409e2/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The 36 Most Anticipated Books of 2027</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">These are independent reviews of the products mentioned, but TIME receives a commission when purchases are made through affiliate links at no additional cost to the purchaser. Come one, come all to a new year bursting at the seams with stellar fiction and nonfiction, a book to satisfy the palate of any reader. Among the upcoming fiction offerings are Kazuo Ishiguro’s homage to Hitchcock; Percival Everett’s Jazz-Age satire; a taut literary thriller by Ottessa Moshfe…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a5a144ff6d1d3e077984bef9c6af2db4865671c5/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young protesters around the world, particularly in Asia, coalescing their political movements around memes and shared pop culture references. In Asia, youth-led protests over the past two years have shaped elections and forced ministers from office. Nepal elected a new Prime Minister in March after last year’s upri…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">The 36 Most Anticipated…</text>
+      <text hint-style="caption">The Memes That Shaped P…</text>
     </binding>
   </visual>
 </tile>
