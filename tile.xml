@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ad3ed82ab2b9a652bb045e0abfe1dbf23f2baef8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35ae5d74e7630e5eaca017b3f40ac84224b0c588/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ad3ed82ab2b9a652bb045e0abfe1dbf23f2baef8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35ae5d74e7630e5eaca017b3f40ac84224b0c588/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young prote…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ad3ed82ab2b9a652bb045e0abfe1dbf23f2baef8/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@35ae5d74e7630e5eaca017b3f40ac84224b0c588/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">The Memes That Shaped Political Movements Across Asia in 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">“Cockroaches” revolting against the government or a pirate crew toppling a prime minister may sound like fiction. But they’re part of a growing trend of young protesters around the world, particularly in Asia, coalescing their political movements around memes and shared pop culture references. In Asia, youth-led protests over the past two years have shaped elections and forced ministers from office. Nepal elected a new Prime Minister in March after last year’s upri…</text>
     </binding>
