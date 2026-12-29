@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ed418ec224af9959f8b0036442713e6558af9cf/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4663cf8d71bf5cebb9dad5fbd33c37f8505af255/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ed418ec224af9959f8b0036442713e6558af9cf/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4663cf8d71bf5cebb9dad5fbd33c37f8505af255/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensify…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@5ed418ec224af9959f8b0036442713e6558af9cf/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4663cf8d71bf5cebb9dad5fbd33c37f8505af255/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensifying. Elon Musk of SpaceXSI, Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Google, and Mark Zuckerberg of Meta have agreed to testify before the House Energy and Commerce Committee on Feb. 9. All of the men—among the richest in the world—have previously testified before Congress, with …</text>
     </binding>
