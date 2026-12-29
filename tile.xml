@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d06949066fbbe2cee7e3944cf574cb74a88bbf10/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f525c00f30311097b488c6a3c76ccb2d723cb5b1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why Is It So Hard for Americans to Take Time Off?</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d06949066fbbe2cee7e3944cf574cb74a88bbf10/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensify…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f525c00f30311097b488c6a3c76ccb2d723cb5b1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why Is It So Hard for Americans to Take Time Off?</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Winter holidays are a period for both celebration and a much-needed reset at the end of the calendar year—but that may be less true for Americans than it is for wor…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@d06949066fbbe2cee7e3944cf574cb74a88bbf10/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensifying. Elon Musk of SpaceXSI, Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Google, and Mark Zuckerberg of Meta have agreed to testify before the House Energy and Commerce Committee on Feb. 9. All of the men—among the richest in the world—have previously testified before Congress, with …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f525c00f30311097b488c6a3c76ccb2d723cb5b1/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why Is It So Hard for Americans to Take Time Off?</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Winter holidays are a period for both celebration and a much-needed reset at the end of the calendar year—but that may be less true for Americans than it is for workers from comparable developed nations around the globe. The Organization for Economic Cooperation and Development (OECD), founded in 1961, brings together 38 countries to cooperate on economic and social policy. The United States is the only one that does not guarantee workers paid vacation, according t…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Democrats Set Blockbust…</text>
+      <text hint-style="caption">Why Is It So Hard for A…</text>
     </binding>
   </visual>
 </tile>
