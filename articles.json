@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-30T08:01:18.391284+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-30T08:15:50.626677+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
     "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
     "What Universities Must Teach Students in the AI Era",
     "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
-    "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-    "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying"
+    "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes"
   ],
   "articles": [
+    {
+      "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
+      "summary": "Israel’s former Prime Minister Benjamin Netanyahu and his wife Sara are refusing to leave the official state-provided Prime Minister’s residence in Jerusalem, Israeli media reported, in his latest standoff with the new government led by Gadi Eisenkot . Local television network i24 News reported that Eisenkot, who took over the premiership from Netanyahu on Dec. 10, has stayed in “temporary accommodation.” The Times of Israel earlier reported that Eisenkot was staying in a Jerusalem hotel. Eisenkot’s main residence ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc07d55da97900d0e/6b34abd7268d412ac3e1a660/netanyahu.jpg?branch=production"
+    },
     {
       "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
       "summary": "While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed that the strike on a military facility and naval shipyard in the Port of Havana on Monday was carried out because Cuba “has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated.” Cuba has denied that ",
@@ -29,11 +34,6 @@
       "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
       "summary": "Some of America's closest allies are questioning the legality of President Donald Trump's military strikes on Cuba , as international condemnation of the attacks mounts. “We haven’t seen the evidence that would justify this military action in international law, and that’s why we can’t support it as a government,” British Foreign Secretary Ed Miliband said Tuesday morning in response to the strikes. Miliband said that the United Kingdom supports political and economic reform in Cuba, including “an end to the repress",
       "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
-    },
-    {
-      "title": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
-      "summary": "The top executives of five of the country’s leading AI companies have agreed to testify in Congress in February as calls for regulating the technology are intensifying. Elon Musk of SpaceXSI, Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Google, and Mark Zuckerberg of Meta have agreed to testify before the House Energy and Commerce Committee on Feb. 9. All of the men—among the richest in the world—have previously testified before Congress, with some having even testified on AI safety regulations",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa2f054b11e54ce/6b33d4d5e36344484570e350/GettyImages-2296353335.jpg?branch=production"
     }
   ]
 }
