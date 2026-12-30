@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-30T12:31:04.384239+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-30T12:45:47.103271+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "11 News Moments That Shaped 2026",
     "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
     "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
     "What Universities Must Teach Students in the AI Era",
-    "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
-    "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes"
+    "How Americans Feel About the U.S. Striking Cuba, According to Early Polls"
   ],
   "articles": [
+    {
+      "title": "11 News Moments That Shaped 2026",
+      "summary": "The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the helm of one of the world’s most influential companies . As 2027 grows ever nearer, here’s a look back at some of the news events that have defined 2026, and whose ripple effects will continue to be felt around the world for months and even years to come after it draws to a close. Just three days into 2026, U.S. forces infiltrated Caracas and captured then-",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltde8fdddab66cb623/6b259e8ce36344776d70aa9f/GettyImages-2269443368.jpg?branch=production"
+    },
     {
       "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
       "summary": "Israel’s former Prime Minister Benjamin Netanyahu and his wife Sara are refusing to leave the official state-provided Prime Minister’s residence in Jerusalem, Israeli media reported, in his latest standoff with the new government led by Gadi Eisenkot . Local television network i24 News reported that Eisenkot, who took over the premiership from Netanyahu on Dec. 10, has stayed in “temporary accommodation.” The Times of Israel earlier reported that Eisenkot was staying in a Jerusalem hotel. Eisenkot’s main residence ",
@@ -28,11 +33,6 @@
     {
       "title": "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
       "summary": "Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the majority of Americans are against it. About 58% of the more than 1,000 Americans who were polled by the Washington Post via text on Monday said they disapproved of the operation, while only 27% said they supported the military action and 15% said they were unsure how they felt about it. The Post found that Americans’ disapproval of the strike surpasses thei",
-      "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
-    },
-    {
-      "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-      "summary": "Some of America's closest allies are questioning the legality of President Donald Trump's military strikes on Cuba , as international condemnation of the attacks mounts. “We haven’t seen the evidence that would justify this military action in international law, and that’s why we can’t support it as a government,” British Foreign Secretary Ed Miliband said Tuesday morning in response to the strikes. Miliband said that the United Kingdom supports political and economic reform in Cuba, including “an end to the repress",
       "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
     }
   ]
