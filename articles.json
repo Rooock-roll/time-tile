@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-30T16:31:05.149775+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2026-12-30T16:45:45.287656+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
     "Five Predictions for a Pivotal Year in AI",
     "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
     "11 News Moments That Shaped 2026",
-    "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
-    "Trump’s Cuba Strikes Draw Mixed Responses from Republicans"
+    "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence"
   ],
   "articles": [
+    {
+      "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
+      "summary": "President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shared by several legal and human rights organizations ",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt45cafd86f4484e12/6b352cbda1cb0614860df5a7/GettyImages-2312015022.jpg?branch=production"
+    },
     {
       "title": "Five Predictions for a Pivotal Year in AI",
       "summary": "2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot twists. There were the AI agents who trolled their human owners on their own social network, Moltbook . A f ormer Anthropic employee set off a global reckoning over AI safety when he announced his resignation on X. And Nvidia CEO Jensen Huang’s reported affair with an alleged Chinese spy plunged the chip maker into a political crisis. But we here at TIME a",
@@ -29,11 +34,6 @@
       "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
       "summary": "Israel’s former Prime Minister Benjamin Netanyahu and his wife Sara are refusing to leave the official state-provided Prime Minister’s residence in Jerusalem, Israeli media reported, in his latest standoff with the new government led by Gadi Eisenkot . Local television network i24 News reported that Eisenkot, who took over the premiership from Netanyahu on Dec. 10, has stayed in “temporary accommodation.” The Times of Israel earlier reported that Eisenkot was staying in a Jerusalem hotel. Eisenkot’s main residence ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc07d55da97900d0e/6b34abd7268d412ac3e1a660/netanyahu.jpg?branch=production"
-    },
-    {
-      "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
-      "summary": "While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed that the strike on a military facility and naval shipyard in the Port of Havana on Monday was carried out because Cuba “has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated.” Cuba has denied that ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9af717e57b5cfd55/6b3429733bea4577c97e593b/Republican-Reax-Cuba-Strike.jpg?branch=production"
     }
   ]
 }
