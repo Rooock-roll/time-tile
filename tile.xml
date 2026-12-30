@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f3df8f3873243719387e2e8e1e7c05ab206aff14/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87b3901ba8d4b3d4543ba0072c4e0fcbd2431c10/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f3df8f3873243719387e2e8e1e7c05ab206aff14/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87b3901ba8d4b3d4543ba0072c4e0fcbd2431c10/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and int…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f3df8f3873243719387e2e8e1e7c05ab206aff14/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@87b3901ba8d4b3d4543ba0072c4e0fcbd2431c10/img/art-0.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shar…</text>
     </binding>
