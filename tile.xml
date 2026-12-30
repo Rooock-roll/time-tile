@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@65e6c9e97f85a8744320d6255659945e0b088bd5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What Universities Must Teach Students in the AI Era</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a1de36825153a279abded962f1ad4f0f68d5a93f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@65e6c9e97f85a8744320d6255659945e0b088bd5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What Universities Must Teach Students in the AI Era</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The approximately 19 million students currently enrolled in colleges and universities in the U.S. face an anxious future. Will the return on investment justify the …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a1de36825153a279abded962f1ad4f0f68d5a93f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the maj…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@65e6c9e97f85a8744320d6255659945e0b088bd5/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What Universities Must Teach Students in the AI Era</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The approximately 19 million students currently enrolled in colleges and universities in the U.S. face an anxious future. Will the return on investment justify the cost of their education? Will they find a job in their field of choice? Will they ever achieve the markers of adulthood that are most important to them, whether launching a business, buying a house, or starting a family? And now, adding to this anxiety is the influence of artificial intelligence on their…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a1de36825153a279abded962f1ad4f0f68d5a93f/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">How Americans Feel About the U.S. Striking Cuba, According to Early Polls</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the majority of Americans are against it. About 58% of the more than 1,000 Americans who were polled by the Washington Post via text on Monday said they disapproved of the operation, while only 27% said they supported the military action and 15% said they were unsure how they felt about it. The Post found that …</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">What Universities Must …</text>
+      <text hint-style="caption">How Americans Feel Abou…</text>
     </binding>
   </visual>
 </tile>
