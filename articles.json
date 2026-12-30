@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-30T15:31:07.579056+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-30T15:45:48.903653+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Five Predictions for a Pivotal Year in AI",
+    "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
     "11 News Moments That Shaped 2026",
     "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
-    "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
-    "What Universities Must Teach Students in the AI Era",
-    "How Americans Feel About the U.S. Striking Cuba, According to Early Polls"
+    "Trump’s Cuba Strikes Draw Mixed Responses from Republicans"
   ],
   "articles": [
+    {
+      "title": "Five Predictions for a Pivotal Year in AI",
+      "summary": "2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot twists. There were the AI agents who trolled their human owners on their own social network, Moltbook . A f ormer Anthropic employee set off a global reckoning over AI safety when he announced his resignation on X. And Nvidia CEO Jensen Huang’s reported affair with an alleged Chinese spy plunged the chip maker into a political crisis. But we here at TIME a",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt64c92616bdf48370/6b35236a72b8cd83af1e62b8/GettyImages-2264783534.jpg?branch=production"
+    },
+    {
+      "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
+      "summary": "President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge has ruled. In a verdict issued Tuesday, New York district judge Paul Oetken said Trump’s subscription plan, called Truth API, is “a system of preferential access to governmental information in violation of basic precepts of equal protection.” Oetken said that the paid early access “likely” violated the 1st and 5th amendment rights of the Intercept and the",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production"
+    },
     {
       "title": "11 News Moments That Shaped 2026",
       "summary": "The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the helm of one of the world’s most influential companies . As 2027 grows ever nearer, here’s a look back at some of the news events that have defined 2026, and whose ripple effects will continue to be felt around the world for months and even years to come after it draws to a close. Just three days into 2026, U.S. forces infiltrated Caracas and captured then-",
@@ -24,16 +34,6 @@
       "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
       "summary": "While Democrats have overwhelmingly condemned the U.S. strike against Cuba, Republicans have had more mixed reactions to the attack. President Donald Trump claimed that the strike on a military facility and naval shipyard in the Port of Havana on Monday was carried out because Cuba “has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated.” Cuba has denied that ",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9af717e57b5cfd55/6b3429733bea4577c97e593b/Republican-Reax-Cuba-Strike.jpg?branch=production"
-    },
-    {
-      "title": "What Universities Must Teach Students in the AI Era",
-      "summary": "The approximately 19 million students currently enrolled in colleges and universities in the U.S. face an anxious future. Will the return on investment justify the cost of their education? Will they find a job in their field of choice? Will they ever achieve the markers of adulthood that are most important to them, whether launching a business, buying a house, or starting a family? And now, adding to this anxiety is the influence of artificial intelligence on their prospects. Economist Erik Brynjolfsson and his tea",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9ec1fa97fcd83b35/6b3400d5cae7647436016e07/MIT-Campus.jpg?branch=production"
-    },
-    {
-      "title": "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
-      "summary": "Despite President Donald Trump’s insistence that the U.S. military strike against Cuba was “very popular within the United States,” early polling shows that the majority of Americans are against it. About 58% of the more than 1,000 Americans who were polled by the Washington Post via text on Monday said they disapproved of the operation, while only 27% said they supported the military action and 15% said they were unsure how they felt about it. The Post found that Americans’ disapproval of the strike surpasses thei",
-      "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
     }
   ]
 }
