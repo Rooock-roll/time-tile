@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c587bf187853d1a54a8daa61ca9d747b1588ac83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b61db78793c41f8e7047a1ee012075f714de838/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">11 News Moments That Shaped 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c587bf187853d1a54a8daa61ca9d747b1588ac83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b61db78793c41f8e7047a1ee012075f714de838/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">11 News Moments That Shaped 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the he…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c587bf187853d1a54a8daa61ca9d747b1588ac83/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@2b61db78793c41f8e7047a1ee012075f714de838/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">11 News Moments That Shaped 2026</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the helm of one of the world’s most influential companies . As 2027 grows ever nearer, here’s a look back at some of the news events that have defined 2026, and whose ripple effects will continue to be felt around the world for months and even years to come after it draws to a close. Just three days into 2026,…</text>
     </binding>
