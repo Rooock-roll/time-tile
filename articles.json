@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-31T16:45:51.970509+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-31T17:01:20.586852+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1",
     "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
     "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
     "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
-    "China Made Microdramas Popular. Now It Wants to Rein Them In",
-    "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say"
+    "China Made Microdramas Popular. Now It Wants to Rein Them In"
   ],
   "articles": [
+    {
+      "title": "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1",
+      "summary": "Starting in the new year, millions of Americans will be impacted by new work requirements for Medicaid recipients that were included in President Donald Trump ’s Big Beautiful Bill . Currently more than 65 million Americans rely on Medicaid for health insurance. Soon, many of them will have to provide proof related to their employment, including that they work a minimum number of hours each month and participate in certain activities outside of work, in order to keep or qualify for health coverage through the progr",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc7a37cba8603b199/6b367bb0b3584db3919e31de/GettyImages-2211872699.jpg?branch=production"
+    },
     {
       "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
       "summary": "Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The electoral calendar kickstarted with Spain’s snap election last month, which saw the conservative People's Party and the far-right Vox secure a combined parliamentary majority, bringing an end to Prime Minister Pedro Sánchez’s eight-year reign. In the aftermath, Sánchez, a vocal critic of U.S. President Donald Trump’s policies, resigned as leader of the Social",
@@ -29,11 +34,6 @@
       "title": "China Made Microdramas Popular. Now It Wants to Rein Them In",
       "summary": "Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to churn out. Global microdrama revenues are estimated to",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1629518dc160951e/6b35f003a1cb061d4c0df807/microdramas.jpg?branch=production"
-    },
-    {
-      "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-      "summary": "President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shared by several legal and human rights organizations ",
-      "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
     }
   ]
 }
