@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9002884223af51347da04135d184271732dc56be/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Five Predictions for a Pivotal Year in AI</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4314f7f61125d0a83ecd0471a503b74e16d9e89e/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9002884223af51347da04135d184271732dc56be/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Five Predictions for a Pivotal Year in AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot tw…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4314f7f61125d0a83ecd0471a503b74e16d9e89e/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge h…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@9002884223af51347da04135d184271732dc56be/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Five Predictions for a Pivotal Year in AI</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot twists. There were the AI agents who trolled their human owners on their own social network, Moltbook . A f ormer Anthropic employee set off a global reckoning over AI safety when he announced his resignation on X. And Nvidia CEO Jensen Huang’s reported affair with an alleged Chinese spy plunged the chip m…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@4314f7f61125d0a83ecd0471a503b74e16d9e89e/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge has ruled. In a verdict issued Tuesday, New York district judge Paul Oetken said Trump’s subscription plan, called Truth API, is “a system of preferential access to governmental information in violation of basic precepts of equal protection.” Oetken said that the paid early access “likely” violated the 1s…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Five Predictions for a …</text>
+      <text hint-style="caption">Trump ‘Likely’ Violated…</text>
     </binding>
   </visual>
 </tile>
