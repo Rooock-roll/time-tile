@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-31T15:01:14.650336+00:00",
-  "showing": 2,
-  "next": 3,
+  "updated": "2026-12-31T15:15:50.902781+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
     "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
     "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
     "China Made Microdramas Popular. Now It Wants to Rein Them In",
-    "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-    "Five Predictions for a Pivotal Year in AI"
+    "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say"
   ],
   "articles": [
+    {
+      "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
+      "summary": "Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The electoral calendar kickstarted with Spain’s snap election last month, which saw the conservative People's Party and the far-right Vox secure a combined parliamentary majority, bringing an end to Prime Minister Pedro Sánchez’s eight-year reign. In the aftermath, Sánchez, a vocal critic of U.S. President Donald Trump’s policies, resigned as leader of the Social",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfcc36f4a21009b2/6b36607f86f35f27cac4bcfa/GettyImages-2208351685.jpg?branch=production"
+    },
     {
       "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
       "summary": "Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other countries in the region for a change in governance after Monday’s U.S. strikes on Havana. Speaking on Radio Rebelde, Cuba’s state-run broadcast station, the Cuban President said that surrender following the attacks would “express weakness and cowardice” and “hand the country over to a power that would humiliate the nation and erase the benefits of the revolu",
@@ -29,11 +34,6 @@
       "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
       "summary": "President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shared by several legal and human rights organizations ",
       "image": "https://cdn.jwplayer.com/manifests/OUmuK5Wc.m3u8"
-    },
-    {
-      "title": "Five Predictions for a Pivotal Year in AI",
-      "summary": "2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot twists. There were the AI agents who trolled their human owners on their own social network, Moltbook . A f ormer Anthropic employee set off a global reckoning over AI safety when he announced his resignation on X. And Nvidia CEO Jensen Huang’s reported affair with an alleged Chinese spy plunged the chip maker into a political crisis. But we here at TIME a",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt64c92616bdf48370/6b35236a72b8cd83af1e62b8/GettyImages-2264783534.jpg?branch=production"
     }
   ]
 }
