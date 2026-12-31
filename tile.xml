@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0a9368ffbc501228d735f58e5e04645db3d59d87/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7f8063eccf99bba434634068e215622c517a845/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0a9368ffbc501228d735f58e5e04645db3d59d87/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7f8063eccf99bba434634068e215622c517a845/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other coun…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@0a9368ffbc501228d735f58e5e04645db3d59d87/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7f8063eccf99bba434634068e215622c517a845/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other countries in the region for a change in governance after Monday’s U.S. strikes on Havana. Speaking on Radio Rebelde, Cuba’s state-run broadcast station, the Cuban President said that surrender following the attacks would “express weakness and cowardice” and “hand the country over to a power that would humili…</text>
     </binding>
