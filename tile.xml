@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a91d0d7d17e9dfd8b7fe4b29e8b4d3c762c83e9f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c844d8d1c32ebf336777c53aaabd7afa717950ac/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a91d0d7d17e9dfd8b7fe4b29e8b4d3c762c83e9f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The elect…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c844d8d1c32ebf336777c53aaabd7afa717950ac/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other coun…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a91d0d7d17e9dfd8b7fe4b29e8b4d3c762c83e9f/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The electoral calendar kickstarted with Spain’s snap election last month, which saw the conservative People's Party and the far-right Vox secure a combined parliamentary majority, bringing an end to Prime Minister Pedro Sánchez’s eight-year reign. In the aftermath, Sánchez, a vocal critic of U.S. President Donald…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@c844d8d1c32ebf336777c53aaabd7afa717950ac/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other countries in the region for a change in governance after Monday’s U.S. strikes on Havana. Speaking on Radio Rebelde, Cuba’s state-run broadcast station, the Cuban President said that surrender following the attacks would “express weakness and cowardice” and “hand the country over to a power that would humili…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Why 2027 Is a Pivotal E…</text>
+      <text hint-style="caption">Cuban President Vows to…</text>
     </binding>
   </visual>
 </tile>
