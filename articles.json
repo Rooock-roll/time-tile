@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-31T14:15:42.666631+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-31T14:31:02.424660+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
     "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
     "China Made Microdramas Popular. Now It Wants to Rein Them In",
     "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-    "Five Predictions for a Pivotal Year in AI",
-    "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge"
+    "Five Predictions for a Pivotal Year in AI"
   ],
   "articles": [
+    {
+      "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
+      "summary": "Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other countries in the region for a change in governance after Monday’s U.S. strikes on Havana. Speaking on Radio Rebelde, Cuba’s state-run broadcast station, the Cuban President said that surrender following the attacks would “express weakness and cowardice” and “hand the country over to a power that would humiliate the nation and erase the benefits of the revolu",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltee850e65b0f6bea8/6b364adb5e5d8e823ec7d3f5/diaz-canel-surrender-cuba-dec31.jpg?branch=production"
+    },
     {
       "title": "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
       "summary": "The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the idea of keeping a household pet, let alone dressing it up, was far less common in China just a decade ago. Now, it’s fueling a roughly 811 billion yuan ($113 billion) “pet economy.” Pet owners are throwing elaborate weddings for their dogs, complete with bridal gowns and wedding cakes. Others are holding traditional funeral services for their pets. Last ye",
@@ -29,11 +34,6 @@
       "title": "Five Predictions for a Pivotal Year in AI",
       "summary": "2026 may have been the year that proved making predictions about the AI industry is a risky bet. This year, the tech industry delivered plenty of unexpected plot twists. There were the AI agents who trolled their human owners on their own social network, Moltbook . A f ormer Anthropic employee set off a global reckoning over AI safety when he announced his resignation on X. And Nvidia CEO Jensen Huang’s reported affair with an alleged Chinese spy plunged the chip maker into a political crisis. But we here at TIME a",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt64c92616bdf48370/6b35236a72b8cd83af1e62b8/GettyImages-2264783534.jpg?branch=production"
-    },
-    {
-      "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
-      "summary": "President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge has ruled. In a verdict issued Tuesday, New York district judge Paul Oetken said Trump’s subscription plan, called Truth API, is “a system of preferential access to governmental information in violation of basic precepts of equal protection.” Oetken said that the paid early access “likely” violated the 1st and 5th amendment rights of the Intercept and the",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production"
     }
   ]
 }
