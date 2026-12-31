@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-31T07:15:50.528412+00:00",
-  "showing": 1,
-  "next": 2,
+  "updated": "2026-12-31T07:31:02.465749+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
+    "China Made Microdramas Popular. Now It Wants to Rein Them In",
     "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
     "Five Predictions for a Pivotal Year in AI",
-    "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
-    "11 News Moments That Shaped 2026",
-    "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence"
+    "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge"
   ],
   "articles": [
+    {
+      "title": "Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.",
+      "summary": "The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the idea of keeping a household pet, let alone dressing it up, was far less common in China just a decade ago. Now, it’s fueling a roughly 811 billion yuan ($113 billion) “pet economy.” Pet owners are throwing elaborate weddings for their dogs, complete with bridal gowns and wedding cakes. Others are holding traditional funeral services for their pets. Last ye",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5bd90c408bc00d41/6b34cce5cae76406f10170ab/Dog_in_Shanghai.JPG?branch=production"
+    },
+    {
+      "title": "China Made Microdramas Popular. Now It Wants to Rein Them In",
+      "summary": "Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to churn out. Global microdrama revenues are estimated to",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1629518dc160951e/6b35f003a1cb061d4c0df807/microdramas.jpg?branch=production"
+    },
     {
       "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
       "summary": "President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shared by several legal and human rights organizations ",
@@ -24,16 +34,6 @@
       "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
       "summary": "President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge has ruled. In a verdict issued Tuesday, New York district judge Paul Oetken said Trump’s subscription plan, called Truth API, is “a system of preferential access to governmental information in violation of basic precepts of equal protection.” Oetken said that the paid early access “likely” violated the 1st and 5th amendment rights of the Intercept and the",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production"
-    },
-    {
-      "title": "11 News Moments That Shaped 2026",
-      "summary": "The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the helm of one of the world’s most influential companies . As 2027 grows ever nearer, here’s a look back at some of the news events that have defined 2026, and whose ripple effects will continue to be felt around the world for months and even years to come after it draws to a close. Just three days into 2026, U.S. forces infiltrated Caracas and captured then-",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltde8fdddab66cb623/6b259e8ce36344776d70aa9f/GettyImages-2269443368.jpg?branch=production"
-    },
-    {
-      "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
-      "summary": "Israel’s former Prime Minister Benjamin Netanyahu and his wife Sara are refusing to leave the official state-provided Prime Minister’s residence in Jerusalem, Israeli media reported, in his latest standoff with the new government led by Gadi Eisenkot . Local television network i24 News reported that Eisenkot, who took over the premiership from Netanyahu on Dec. 10, has stayed in “temporary accommodation.” The Times of Israel earlier reported that Eisenkot was staying in a Jerusalem hotel. Eisenkot’s main residence ",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc07d55da97900d0e/6b34abd7268d412ac3e1a660/netanyahu.jpg?branch=production"
     }
   ]
 }
