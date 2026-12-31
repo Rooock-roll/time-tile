@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@670e8b93aaee558d442e6fa0ff6b4b88db4eee99/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f27c67265116a12e9c57acd2d7bfda30d4185226/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">11 News Moments That Shaped 2026</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@670e8b93aaee558d442e6fa0ff6b4b88db4eee99/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge h…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f27c67265116a12e9c57acd2d7bfda30d4185226/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">11 News Moments That Shaped 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the he…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@670e8b93aaee558d442e6fa0ff6b4b88db4eee99/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump has probably violated the constitution by charging a fee of $100,000 per month for users to get early access to Truth Social posts, a judge has ruled. In a verdict issued Tuesday, New York district judge Paul Oetken said Trump’s subscription plan, called Truth API, is “a system of preferential access to governmental information in violation of basic precepts of equal protection.” Oetken said that the paid early access “likely” violated the 1s…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f27c67265116a12e9c57acd2d7bfda30d4185226/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">11 News Moments That Shaped 2026</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The start of a new war in the Middle East. Civilian deaths at the hands of federal immigration officers . A long-awaited trip back to the moon . A scandal at the helm of one of the world’s most influential companies . As 2027 grows ever nearer, here’s a look back at some of the news events that have defined 2026, and whose ripple effects will continue to be felt around the world for months and even years to come after it draws to a close. Just three days into 2026,…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Trump ‘Likely’ Violated…</text>
+      <text hint-style="caption">11 News Moments That Sh…</text>
     </binding>
   </visual>
 </tile>
