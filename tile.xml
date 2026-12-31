@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@92a9ec55fb2970f25a01a1fdf02aaee0a3e793f1/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74327b4dbc43481ae1cd110b66f54717692a4a0c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@92a9ec55fb2970f25a01a1fdf02aaee0a3e793f1/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74327b4dbc43481ae1cd110b66f54717692a4a0c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and int…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@92a9ec55fb2970f25a01a1fdf02aaee0a3e793f1/img/art-1.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to chu…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@74327b4dbc43481ae1cd110b66f54717692a4a0c/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Was the U.S. Strike on Cuba Legal? Here’s What Experts Say</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">President Donald Trump’s strikes against a Cuban military and naval facility have sparked outcry from a chorus of lawmakers on Capitol Hill, world leaders , and international organizations who have questioned the legality of the attack. Both Democrats and Republicans have argued that the action required congressional approval, while United Nations Secretary General António Guterres contended that the strikes were “in violation of international law”—a sentiment shar…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">China Made Microdramas …</text>
+      <text hint-style="caption">Was the U.S. Strike on …</text>
     </binding>
   </visual>
 </tile>
