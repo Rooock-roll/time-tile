@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@651abcc27ce0bdd6e7f6e69183a0a1e22d82a4c2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82a0eb799a783fdca07a73afb52dd58b951b626f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@651abcc27ce0bdd6e7f6e69183a0a1e22d82a4c2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82a0eb799a783fdca07a73afb52dd58b951b626f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@651abcc27ce0bdd6e7f6e69183a0a1e22d82a4c2/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@82a0eb799a783fdca07a73afb52dd58b951b626f/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to chu…</text>
     </binding>
