@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6bd6797996a74c60250e49285e991378b970eace/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61b1aa75f5be5ebf2abb4fcbe0ab095efb5acc4b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6bd6797996a74c60250e49285e991378b970eace/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61b1aa75f5be5ebf2abb4fcbe0ab095efb5acc4b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for The Twin. Having siblings is not always easy. Just ask identical twins Adam and Lee (both played by Jamie Dornan ) in Netfl…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6bd6797996a74c60250e49285e991378b970eace/img/art-2.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@61b1aa75f5be5ebf2abb4fcbe0ab095efb5acc4b/img/art-2.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for The Twin. Having siblings is not always easy. Just ask identical twins Adam and Lee (both played by Jamie Dornan ) in Netflix’s The Twin . The brothers haven’t seen each other in years and aren’t on speaking terms, until fate brings them together again, with devastating consequences. In the first episode, Lee goes to his brother’s house to ask for a place to stay. Tension is thick in the air as Adam’s wife Nicola ( Mackenzie…</text>
     </binding>
