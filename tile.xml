@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd5281e4d783b5459a80ada5dbd7ca624594c33b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a2ea37a10feeb005e9568cc7908ab39b68cdce81/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd5281e4d783b5459a80ada5dbd7ca624594c33b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the id…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a2ea37a10feeb005e9568cc7908ab39b68cdce81/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bd5281e4d783b5459a80ada5dbd7ca624594c33b/img/art-3.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the idea of keeping a household pet, let alone dressing it up, was far less common in China just a decade ago. Now, it’s fueling a roughly 811 billion yuan ($113 billion) “pet economy.” Pet owners are throwing elaborate weddings for their dogs, complete with bridal gowns and wedding cakes. Others are holding t…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@a2ea37a10feeb005e9568cc7908ab39b68cdce81/img/art-4.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to chu…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">Pet owners in China are…</text>
+      <text hint-style="caption">China Made Microdramas …</text>
     </binding>
   </visual>
 </tile>
