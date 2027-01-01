@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95318d4ae4815afcd7ce7adee79bb25757ff6476/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@580171831202ad88ae001c5fe70843eabdf00ee8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95318d4ae4815afcd7ce7adee79bb25757ff6476/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@580171831202ad88ae001c5fe70843eabdf00ee8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the id…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@95318d4ae4815afcd7ce7adee79bb25757ff6476/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@580171831202ad88ae001c5fe70843eabdf00ee8/img/art-3.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the idea of keeping a household pet, let alone dressing it up, was far less common in China just a decade ago. Now, it’s fueling a roughly 811 billion yuan ($113 billion) “pet economy.” Pet owners are throwing elaborate weddings for their dogs, complete with bridal gowns and wedding cakes. Others are holding t…</text>
     </binding>
