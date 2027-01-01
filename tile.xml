@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7015ddc4fa567a2d320d36e05098f6db2721ff9/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c7a5defc12f004950918dd58f897ffa2c07c995/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7015ddc4fa567a2d320d36e05098f6db2721ff9/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Many of the videos Sarah-Jane Hoadley shares on her social media platforms start with the same message. “POV: You’re a single woman with no kids &amp; no friends,” the …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c7a5defc12f004950918dd58f897ffa2c07c995/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@f7015ddc4fa567a2d320d36e05098f6db2721ff9/img/art-0.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Many of the videos Sarah-Jane Hoadley shares on her social media platforms start with the same message. “POV: You’re a single woman with no kids &amp; no friends,” the text on the screen reads. The videos go on to show a day in her life: getting ready in the morning, going to work, running errands, and coming home. All of which she does on her own. “When I posted, I thought I’d be lucky if 10 people would see it,” she says. “I certainly didn’t think it would take off l…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@8c7a5defc12f004950918dd58f897ffa2c07c995/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy Saturday without feeling guilty about everything you didn’t get done. Sound familiar? Therapists spend a lot of time helping people reconsider these self-imposed rules—and the start of a new year is a good time to question yours. “Somewhere along the way, a good habit becomes a requirement,” says Somer W…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">‘Alone But Not Lonely’:…</text>
+      <text hint-style="caption">11 Rules You’re Allowed…</text>
     </binding>
   </visual>
 </tile>
