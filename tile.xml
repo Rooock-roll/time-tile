@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3debb26eb93ebef8979ae4e87ce4529251c57841/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4fbb13f7ac1e8d05134828d7d38d40900de013/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3debb26eb93ebef8979ae4e87ce4529251c57841/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4fbb13f7ac1e8d05134828d7d38d40900de013/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Starting in the new year, millions of Americans will be impacted by new work requirements for Medicaid recipients that were included in President Donald Trump ’s Bi…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@3debb26eb93ebef8979ae4e87ce4529251c57841/img/art-4.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">China Made Microdramas Popular. Now It Wants to Rein Them In</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Vertical, short-form episodic series made for mobile consumption may have seemed like a bust idea when American streaming service Quibi , which specialized in these “quick bites” or microdramas, shut down less than eight months after launch in 2020. But the microdrama medium and industry have only soared in the years since, in large part due to a production and consumption boom in China , and then advances in AI that made making the short-form content easier to chu…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6e4fbb13f7ac1e8d05134828d7d38d40900de013/img/art-0.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Starting in the new year, millions of Americans will be impacted by new work requirements for Medicaid recipients that were included in President Donald Trump ’s Big Beautiful Bill . Currently more than 65 million Americans rely on Medicaid for health insurance. Soon, many of them will have to provide proof related to their employment, including that they work a minimum number of hours each month and participate in certain activities outside of work, in order to ke…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">China Made Microdramas …</text>
+      <text hint-style="caption">What to Know About the …</text>
     </binding>
   </visual>
 </tile>
