@@ -1,15 +1,20 @@
 {
-  "updated": "2027-01-01T12:31:02.807628+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2027-01-01T12:45:48.770151+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement",
     "11 Rules You’re Allowed to Break This Year, According to Therapists",
     "Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin",
     "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1",
-    "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
-    "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory"
+    "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch"
   ],
   "articles": [
+    {
+      "title": "‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement",
+      "summary": "Many of the videos Sarah-Jane Hoadley shares on her social media platforms start with the same message. “POV: You’re a single woman with no kids & no friends,” the text on the screen reads. The videos go on to show a day in her life: getting ready in the morning, going to work, running errands, and coming home. All of which she does on her own. “When I posted, I thought I’d be lucky if 10 people would see it,” she says. “I certainly didn’t think it would take off like it has.” She now has more than 400,000 follower",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd1661aaec3ea1b57/6b2c2fab5e5d8eb658c7ab18/Loneliness-Influencers.jpg?branch=production"
+    },
     {
       "title": "11 Rules You’re Allowed to Break This Year, According to Therapists",
       "summary": "For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy Saturday without feeling guilty about everything you didn’t get done. Sound familiar? Therapists spend a lot of time helping people reconsider these self-imposed rules—and the start of a new year is a good time to question yours. “Somewhere along the way, a good habit becomes a requirement,” says Somer Welch, a licensed clinical social worker in Corpus C",
@@ -29,11 +34,6 @@
       "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
       "summary": "Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The electoral calendar kickstarted with Spain’s snap election last month, which saw the conservative People's Party and the far-right Vox secure a combined parliamentary majority, bringing an end to Prime Minister Pedro Sánchez’s eight-year reign. In the aftermath, Sánchez, a vocal critic of U.S. President Donald Trump’s policies, resigned as leader of the Social",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfcc36f4a21009b2/6b36607f86f35f27cac4bcfa/GettyImages-2208351685.jpg?branch=production"
-    },
-    {
-      "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
-      "summary": "Cuban President Miguel Díaz-Canel vowed Wednesday that his country would “never” surrender following continued pressure from the Trump Administration and other countries in the region for a change in governance after Monday’s U.S. strikes on Havana. Speaking on Radio Rebelde, Cuba’s state-run broadcast station, the Cuban President said that surrender following the attacks would “express weakness and cowardice” and “hand the country over to a power that would humiliate the nation and erase the benefits of the revolu",
-      "image": "https://cdn.jwplayer.com/manifests/Q7Nx8iu6.m3u8"
     }
   ]
 }
