@@ -1,15 +1,20 @@
 {
-  "updated": "2027-01-01T19:30:58.449636+00:00",
-  "showing": 3,
-  "next": 4,
+  "updated": "2027-01-01T19:45:56.314841+00:00",
+  "showing": 0,
+  "next": 1,
   "titles": [
+    "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
     "‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement",
     "11 Rules You’re Allowed to Break This Year, According to Therapists",
     "Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin",
-    "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1",
-    "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch"
+    "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1"
   ],
   "articles": [
+    {
+      "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
+      "summary": "A powerful storm is battering Southern California today and the region is at high risk of significant flooding, according to the National Weather Service. An El Niño-fueled atmospheric river is expected to bring heavy downpours and strong winds to Southern California throughout the afternoon. The National Weather Service has warned of life-threatening conditions, with little to no break on Friday. A flood watch is in effect for a portion of Southeast California—which includes Death Valley—until 4 A.M. Saturday, wit",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production"
+    },
     {
       "title": "‘Alone But Not Lonely’: Meet the Influencers Behind the Solo Living Movement",
       "summary": "Many of the videos Sarah-Jane Hoadley shares on her social media platforms start with the same message. “POV: You’re a single woman with no kids & no friends,” the text on the screen reads. The videos go on to show a day in her life: getting ready in the morning, going to work, running errands, and coming home. All of which she does on her own. “When I posted, I thought I’d be lucky if 10 people would see it,” she says. “I certainly didn’t think it would take off like it has.” She now has more than 400,000 follower",
@@ -29,11 +34,6 @@
       "title": "What to Know About the New Medicaid Work Requirements Taking Effect on Jan. 1",
       "summary": "Starting in the new year, millions of Americans will be impacted by new work requirements for Medicaid recipients that were included in President Donald Trump ’s Big Beautiful Bill . Currently more than 65 million Americans rely on Medicaid for health insurance. Soon, many of them will have to provide proof related to their employment, including that they work a minimum number of hours each month and participate in certain activities outside of work, in order to keep or qualify for health coverage through the progr",
       "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc7a37cba8603b199/6b367bb0b3584db3919e31de/GettyImages-2211872699.jpg?branch=production"
-    },
-    {
-      "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
-      "summary": "Europe is heading into a supercycle of elections in 2027 that could reshape the political landscape as far-right parties gather pace across the continent. The electoral calendar kickstarted with Spain’s snap election last month, which saw the conservative People's Party and the far-right Vox secure a combined parliamentary majority, bringing an end to Prime Minister Pedro Sánchez’s eight-year reign. In the aftermath, Sánchez, a vocal critic of U.S. President Donald Trump’s policies, resigned as leader of the Social",
-      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfcc36f4a21009b2/6b36607f86f35f27cac4bcfa/GettyImages-2208351685.jpg?branch=production"
     }
   ]
 }
