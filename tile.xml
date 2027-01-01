@@ -2,16 +2,16 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f390c5ee9577199a0ae941603558c93ef2e0127/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bdefcdec651f0f3ad40abadb2def418067512d67/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="base" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f390c5ee9577199a0ae941603558c93ef2e0127/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bdefcdec651f0f3ad40abadb2def418067512d67/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="caption" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
       <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy …</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6f390c5ee9577199a0ae941603558c93ef2e0127/img/art-1.jpg" placement="background" hint-crop="none"/>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@bdefcdec651f0f3ad40abadb2def418067512d67/img/art-1.jpg" placement="background" hint-crop="none"/>
       <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
       <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy Saturday without feeling guilty about everything you didn’t get done. Sound familiar? Therapists spend a lot of time helping people reconsider these self-imposed rules—and the start of a new year is a good time to question yours. “Somewhere along the way, a good habit becomes a requirement,” says Somer W…</text>
     </binding>
