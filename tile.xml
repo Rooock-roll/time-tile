@@ -2,21 +2,21 @@
 <tile>
   <visual branding="logo">
     <binding template="TileMedium">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6cde3646fafdd91905110c9daac0b530c72b7af9/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="base" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ed7749a93b9cc4001f5a39644fe5a9d09510d26e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="base" hint-maxlines="2" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
     </binding>
     <binding template="TileWide">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6cde3646fafdd91905110c9daac0b530c72b7af9/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
-      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy …</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ed7749a93b9cc4001f5a39644fe5a9d09510d26e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="caption" hint-maxlines="2" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
+      <text hint-style="captionSubtle" hint-maxlines="4" hint-wrap="true">Warning: This post contains spoilers for The Twin. Having siblings is not always easy. Just ask identical twins Adam and Lee (both played by Jamie Dornan ) in Netfl…</text>
     </binding>
     <binding template="TileLarge">
-      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@6cde3646fafdd91905110c9daac0b530c72b7af9/img/art-2.jpg" placement="background" hint-crop="none"/>
-      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">11 Rules You’re Allowed to Break This Year, According to Therapists</text>
-      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">For reasons you can’t quite remember, you decided you couldn’t go to bed with dishes in the sink. Or turn down an invitation without a good excuse. Or enjoy a lazy Saturday without feeling guilty about everything you didn’t get done. Sound familiar? Therapists spend a lot of time helping people reconsider these self-imposed rules—and the start of a new year is a good time to question yours. “Somewhere along the way, a good habit becomes a requirement,” says Somer W…</text>
+      <image src="https://gcore.jsdelivr.net/gh/Rooock-roll/time-tile@ed7749a93b9cc4001f5a39644fe5a9d09510d26e/img/art-3.jpg" placement="background" hint-crop="none"/>
+      <text hint-style="subtitle" hint-maxlines="3" hint-wrap="true">Breaking Down the Twisty Ending of Netflix's Fraternal Thriller The Twin</text>
+      <text hint-style="captionSubtle" hint-maxlines="8" hint-wrap="true">Warning: This post contains spoilers for The Twin. Having siblings is not always easy. Just ask identical twins Adam and Lee (both played by Jamie Dornan ) in Netflix’s The Twin . The brothers haven’t seen each other in years and aren’t on speaking terms, until fate brings them together again, with devastating consequences. In the first episode, Lee goes to his brother’s house to ask for a place to stay. Tension is thick in the air as Adam’s wife Nicola ( Mackenzie…</text>
     </binding>
     <binding template="TileSmall">
-      <text hint-style="caption">11 Rules You’re Allowed…</text>
+      <text hint-style="caption">Breaking Down the Twist…</text>
     </binding>
   </visual>
 </tile>
